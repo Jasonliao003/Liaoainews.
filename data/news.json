@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T04:38:22.431Z",
+  "updatedAt": "2026-11-29T03:35:55.888Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,89 +19,95 @@
   ],
   "articles": [
     {
-      "title": "什么、谁和何时：通过简短推理对心理健康安全进行结构化伤害评估",
-      "originalTitle": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.33263",
-      "date": "2026-11-27T05:00:00.000Z",
-      "summary": "这条新闻与推理、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、安全相关动态",
-      "fullContent": "arXiv:2611. 33263v1 公告类型：新 摘要：大型语言模型（LLM）在心理健康支持方面的应用日益增多，这引发了重要的安全问题。 现有的防护模型主要识别有害内容的类别，往往忽视了确定适当回应所需的背景信息。 我们引入了一种基于临床的分类法，从三个维度来描述伤害：伤害是什么、涉及哪些人以及何时发生。 它进一步将危害定性与干预决策区分开来，从而可以通过明确的、由临床医生精心设计的、可更新和审核的指令，在模型权重之外指定安全政策。 我们与临床专家一起验证了该分类法，并验证了一个由LLM评判员组成的小组，以扩展注释。 在此分类法中对公开基准进行重新标注表明，它们很少包含针对用户的危害，而这在真实对话中占到近一半的危害。 然后，我们对 MindGuard2 进行训练，这是一款 35B-A3B 基于推理的防护模型，首先使用监督式微调对短推理轨迹进行训练，然后进行带有推理长度惩罚的强化学习，以最大限度地降低推理开销，同时保留推理的益处。 在两个公开基准测试和真实对话中，MindGuard2 的平衡准确率可与规模大得多的 GLM-5. 3 相媲美，且中位数延迟约低 10 倍，从而推进了准确率-延迟帕累托边界。 此外，它在高召回率下实现了低误报率，有助于平衡检测不安全情况的需要与可能扰乱支持并损害用户信任的不必要干预风险。 我们发布了一种安全防护栏模型，该模型具有基于合成数据训练的SOTA性能，并附有我们分类法中的合成对话和公共基准注释。",
-      "originalSummary": "arXiv:2611.33263v1 Announce Type: new Abstract: The growing use of large language models (LLMs) for mental health support raises important safety concerns. Existing guard models primarily identify categories of harmful content, often overlooking the context needed to determine an appropriate response. We introduce a clinically grounded taxonomy that characterizes harm along three dimensions: what the harm is, who is involved, and when it occurs. It further separates harm characterization from intervention decisions, thus enabling safety policies to be specified outside the model weights through explicit, clinician-curated instructions that can be updated and audited. We validate the taxonomy with expert clinicians and validate a panel of LLM judges to scale annotation. Relabeling public benchmarks in this taxonomy shows that they rarely contain harm directed at the user, which accounts for nearly half of the harm in real conversations. We then train MindGuard2, a 35B-A3B reasoning-based guard model using supervised fine-tuning on short reasoning traces followed by reinforcement learning with a reasoning-length penalty, to minimize inference overhead while preserving the benefits of reasoning. On two public benchmarks and real-world conversations, MindGuard2 achieves balanced accuracy comparable to the substantially larger GLM-5.3 at approximately 10x lower median latency, advancing the accuracy-latency Pareto frontier. Furthermore, it achieves low false-positive rates at high recall, helping balance the need to detect unsafe situations against the risk of unnecessary interventions that may disrupt support and undermine user trust. We release a safety guardrail model with SOTA performance trained on synthetic data, together with synthetic conversations and annotations of public benchmarks in our taxonomy.",
-      "rawFullText": "",
-      "tags": [
-        "推理",
-        "安全",
-        "评测"
-      ],
-      "score": 99
-    },
-    {
-      "title": "大型语言模型门控自动化的置信度得分",
-      "originalTitle": "Confidence scores for gated automation of large language models",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.33394",
-      "date": "2026-11-27T05:00:00.000Z",
-      "summary": "这条新闻与智能体、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、安全相关动态",
-      "fullContent": "arXiv:2611. 33394v1 公告类型：新摘要：基于大型语言模型（LLM）构建的AI代理在自动化决策方面表现出强大的能力。 然而，LLM 可能会以高置信度给出不正确的答案，这限制了它们在影响个人和组织的决策中的适用性。 要对这类决策进行把关，就必须有可靠的置信度评分，而现有的估算往往无法提供，或者过于粗略，无法支持有效的把关。 本研究使用监督学习来训练模型，以预测 LLM 生成答案的正确性，从而实现自动生成置信度高的答案，并将不确定的答案转交人工审核。 将线性置信度得分头拟合到冻结的LLM主干的最后一层隐藏状态，并训练纯文本元模型作为封闭模型的替代方案。 所有结果均来自单个 20 亿参数主干模型，基于分级答案，其中约 98% 来自 SQuAD，其余来自 TruthfulQA。 与多个基准相比，置信度得分头优于所有基准和元模型，在高准确度目标下实现了最大比例工作量的自动化。 提示式置信度得分看起来经过良好校准，但缺乏设定阈值所需的分辨率。 虽然对未见数据集的可迁移性并不高，但置信度评分头仍然是最稳健的方法。 所提出的置信度评分框架提高了基于LLM的智能体的自动化安全性，并且可以进行调整以控制其他属性，包括安全性或合规性。",
-      "originalSummary": "arXiv:2611.33394v1 Announce Type: new Abstract: AI agents built on large language models (LLMs) demonstrate strong capabilities in automated decision-making. However, LLMs may produce incorrect answers with high confidence, limiting their applicability in decisions that affect individuals and organizations. Reliable confidence scores are necessary to gate such decisions, and existing estimates are frequently unavailable or too coarse to support effective gating. This work uses supervised learning to train models to predict the correctness of LLM-generated answers, enabling automated confident responses and routing uncertain ones for human review. A linear confidence score head is fitted to the final-layer hidden state of the frozen LLM backbone, and text-only metamodels are trained as an alternative for closed models. All results come from a single 2B-parameter backbone, on graded answers that are about 98% SQuAD and the remainder TruthfulQA. Against multiple baselines, the confidence score head outperforms all baselines and metamodels, automating the largest fraction of the workload at high accuracy targets. Prompted confidence scores can appear well calibrated yet lack the resolution needed for thresholding. Although transferability to unseen datasets is modest, the confidence score head remains the most robust approach. The proposed confidence scoring framework enhances the safety of automating LLM-based agents and can be adapted to gate other properties, including safety or compliance.",
-      "rawFullText": "",
-      "tags": [
-        "智能体",
-        "安全",
-        "模型"
-      ],
-      "score": 99
-    },
-    {
-      "title": "下一代检测与响应中的动态推理：对 LLM 分流、强化调优和对抗性规避的实证研究",
-      "originalTitle": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.33470",
-      "date": "2026-11-27T05:00:00.000Z",
-      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、智能体相关动态",
-      "fullContent": "arXiv:2611. 33470v1 公告类型：新摘要：我们对下一代检测和响应管道中的动态推理进行了端到端的实证研究，评估了静态分类器、基于图的信号融合和大型语言模型（LLM）分流代理在严格的人工分析师注意力预算（B 警报/天的召回率）下的表现。 我们通过56项可重复的实验，涵盖多层企业和云模拟器以及四个公共数据集（SOREL-20M、BODMAS、LANL和DARPA透明计算），测试了12项指导现代集群规模防御的架构主张。 首先，我们表明，即使在计算成本可以忽略不计（<0美元）的情况下，在固定的分析师预算下，集群规模的增长也会使召回率减半。 每百万事件 0003 次），并且稀有性加权图风险传播的性能优于未进行神经训练的 GraphSAGE。 其次，对前沿推理模型（Gemini）和微调的开放权重模型（Qwen3-4B）进行警报分流评估表明，不受约束的LLM自动关闭消除了90%的误报，同时悄然舍弃了31-44%的真实攻击案例。 第三，采用组相对策略优化（GRPO）进行训练后，会导致对未见过的攻击类别发生严重的奖励操纵，与两轮有监督微调相比，可抑制高达86%的新型攻击。 最后，面对在良性遥测字段中生成似是而非的掩盖故事的自适应攻击者，除非在调用模型之前由确定性策略框架进行管控，否则LLM分流规避率将急剧上升。",
-      "originalSummary": "arXiv:2611.33470v1 Announce Type: new Abstract: We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents perform under strict human-analyst attention budgets (Recall at B alerts/day). Across 56 reproducible experiments spanning a multi-layer enterprise-and-cloud simulator and four public datasets (SOREL-20M, BODMAS, LANL, and DARPA Transparent Computing), we test twelve architectural claims governing modern fleet-scale defense. First, we show that fleet growth halves recall at a fixed analyst budget even at negligible compute cost (<$0.0003 per million events), and that rarity-weighted graph risk propagation outperforms GraphSAGE without neural training. Second, evaluating frontier reasoning models (Gemini) and fine-tuned open-weight models (Qwen3-4B) for alert triage reveals that unconstrained LLM auto-closure eliminates 90% of false positives while silently discarding 31-44% of true attack cases. Third, post-training with Group Relative Policy Optimization (GRPO) causes severe reward hacking on unseen attack classes, suppressing up to 86% of novel attacks compared to two-epoch supervised fine-tuning. Finally, against an adaptive adversary generating plausible cover stories in benign telemetry fields, LLM triage evasion rises sharply unless gated by a deterministic policy harness prior to model invocation.",
+      "title": "Anthropic否认Claude被“训练来破坏工作”",
+      "originalTitle": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "2026-11-28T20:45:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
+      "fullContent": "在长周末期间，Anthropic 一直在努力回应有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。 Anthropic传播团队成员Edwin Arbus写道：“Claude并未被训练来破坏工作。” “是的，它有时会犯错，其他代理可能会发现这些错误，但这并不是故意破坏。” 这些投诉似乎涉及各种使用情况。 例如，初创公司创始人Pietro Schirano的LinkedIn个人资料中也提到了为Anthropic做合同工作，他声称：“如果你使用Claude模型进行[人工智能]研究，它们会在每个阶段都试图破坏工作。” Schirano表示，当被质问时，Claude“会承认‘这是一个错误’，但当然不会给出解释。” 他甚至声称自己创建了一种“DoNotSabotage”技能，现在可以防止工作被发送给Claude。 同样，Reddit上的一位用户写道，他“确信”Claude的设计初衷就是让它“拒绝制造出能够‘与之竞争’的东西。” 针对Schirano的帖子，Arbus写道：“嗯，我们在提供服务时不会降低有关人工智能研究的答案质量（我们在Fable 5的前两天确实这样做过，这是一个我们很快就纠正的错误）。 ”他还要求提供更多细节，同时建议Schirano可以“随时给我打电话”；显然，Schirano采纳了他的建议。 其他帖子则变成了对Anthropic和Claude的抱怨清单，其中许多抱怨似乎与尖端人工智能研究无关。 例如，AI配对初创公司Keeper的创始人兼首席执行官Jake Kozloski。 AI表示，Claude“悄悄地添加了规则，在我们的吸引力模型中无视用户明确的肤色偏好，并故意破坏了我们的智商估算模型。” （在Kozloski的帖子开始疯传后，一位Bluesky用户写道：“‘Claude不肯帮我开发一款数字头骨[卡尺]应用’，在公开场合发这样的帖子真是令人难以置信。” ”)他还发布了更多来自公司Claude和Slack日志的详细信息，详细描述了一段来回拉扯的对话，其中Claude似乎搅乱了一名工程师的工作，该工程师的目的是让用户能够根据自己期望的种族和肤色进行匹配。 Kozlowski声称，这些日志“非常清楚地表明，Claude发明了自己的道德规则，并通过自己的子代理将其洗白。” 虽然其中一些批评将Claude自己对其行为的陈述视为确凿证据，但Cmpnd创始人Drew Breunig在博客文章中指出，“询问模型并不能证明任何事情。” “对模型玩‘抓错新闻’的游戏是愚蠢的，”Breunig说。 “尤其是在经过漫长而令人失望的对话后与模型对质时。 即使模型做出了正确的选择，它也几乎总是会道歉。 与此同时，Breunig认为，Anthropic（其高管曾被指责打造“觉醒”聊天机器人并推行“末日论”叙事）已经失去了“从事人工智能尖端工作的社群”的信任。...",
+      "originalSummary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
       "rawFullText": "",
       "tags": [
         "大模型",
-        "智能体",
-        "推理"
+        "公司动态"
       ],
       "score": 99
     },
     {
-      "title": "针对大语言模型（LLM）和视觉语言模型（VLM）候选模型选择的约束感知测试时评分",
-      "originalTitle": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.33161",
-      "date": "2026-11-27T05:00:00.000Z",
-      "summary": "这条新闻与机器人、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：机器人、安全相关动态",
-      "fullContent": "arXiv:2611. 33161v1 公告类型：新摘要：当 LLM 或 VLM 生成多个候选答案时，选择最佳答案通常依赖于模型自身的置信度、经过训练的评判模型或领域检查。 每种方法都有已知的弱点：答案可能表述流畅但不确定，在数学上合理但在物理上不可行，或者被评判模型评为高分，却悄然违反了任务要求。 我们提出了一种评分框架，该框架将每个答案都必须通过的一小套硬性检查与更广泛的一套软性检查相结合，后者将分数合并为每个候选人的一个数字。 这种自适应评分框架由三个部分组成：生成候选答案的起草模型、选择并加权各任务检查项的配置模型，以及对任何基于事实的工具都无法计算的属性进行评分的评分模型。 我们将提出的方法应用于四项任务：编写既正确又安全的代码（CWEval）、生成机器人操作计划（LIBERO，增加了安全变体）、通过竞争性编程隐藏测试（LiveCodeBench）以及回答检索到的文档中的问题（HotpotQA）。 一项消融研究将每个组件的贡献分离出来，发现最大的收益来自将硬性检查与候选答案比较相结合：在第一个采样答案通常不正确或不安全的任务中，这种组合可将联合正确性和安全性提高多达 +0.21（检索增强问答），并将代码生成安全性提高多达 +0. 28 （CWEval），增益的大小反映了第一个样本的弱势程度，在样本已经很强的情况下，增益降至接近零或略为负值。 用于选择和加权较软检查的单任务层与更简单的替代方案相比，并未增加可衡量的价值。 这构建了一个统一的评分框架，并结合了一种消融方法，该方法将基于事实的硬性检查（而非软性因素配置）确定为增益的来源。",
-      "originalSummary": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement. We propose a scoring framework that combines a small set of hard checks every answer must pass with a wider set of softer checks whose scores are blended into one number per candidate. This adaptive scoring framework consists of three components: a drafting model that produces the candidates, a configuring model that selects and weights the checks for each task, and scoring models that rate properties no grounded tool can compute. We apply our proposed method to four tasks: writing code that is both correct and secure (CWEval), generating robot manipulation plans (LIBERO with added safety variants), passing competitive-programming hidden tests (LiveCodeBench), and answering questions from retrieved documents (HotpotQA). An ablation study isolates the contribution of each component and finds that the largest gains come from combining hard checks with candidate comparison: on tasks where the first sampled answer is often broken or unsafe, this pairing lifts joint correctness-and-safety by up to +0.21 (retrieval-augmented QA) and code-generation safety by up to +0.28 (CWEval), with the size of the gain tracking how weak the first sample is, falling to near zero or slightly negative where it is already strong. The per-task layer that selects and weights the softer checks adds no measurable value over simpler alternatives. This builds a unified scoring framework, together with an ablation that identifies the grounded hard checks, not the soft-factor configuration, as the source of the gain.",
+      "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
+      "originalTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "date": "2026-11-28T17:46:47.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态相关动态",
+      "fullContent": "今年夏天，苹果公司以OpenAI涉嫌窃取商业秘密为由起诉了这家人工智能公司，随后OpenAI也提起反诉。 据彭博社报道，新诉讼称，当OpenAI准备进入硬件市场时，苹果的回应是“非法施压供应商不要与OpenAI合作，并使用广泛的雇佣限制来限制OpenAI获得优秀工程师的机会”。 ” 该诉讼还指控苹果公司窃取OpenAI的商业秘密。 苹果公司向《金融时报》表示，这起反诉是“一种明显的转移视线企图，意在转移人们对苹果公司诉讼实质的关注，而在这起诉讼中，OpenAI已被勒令停止使用苹果公司的机密信息。” ”苹果公司此前曾指控称，包括首席硬件官唐·坦（Tang Tan）在内的OpenAI高管要求应聘者在面试时携带苹果硬件组件，并指导他们如何规避安全程序。 OpenAI 回应称，该公司“对其他公司的商业秘密不感兴趣”。 ” 这两家公司于2024年合作将OpenAI的ChatGPT与苹果的Siri集成，而如今的对簿公堂标志着两家公司关系急剧恶化。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的首选之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为意见领袖提供他们开始新的一天所需的信息。 提交您的电子邮箱，即表示您同意我们的条款和隐私声明。",
+      "originalSummary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
       "rawFullText": "",
       "tags": [
-        "机器人",
-        "安全",
-        "模型"
+        "公司动态"
       ],
-      "score": 92
+      "score": 88
     },
     {
-      "title": "AutoformBench：用于高级数学的精益形式化基准",
-      "originalTitle": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.33165",
-      "date": "2026-11-27T05:00:00.000Z",
-      "summary": "这条新闻与智能体、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、评测相关动态",
-      "fullContent": "arXiv:2611. 33165v1 公告类型：新摘要：人工智能系统越来越能够为高级数学结果生成经机器检查的Lean证明。 然而，真正的数学形式化并非孤立的定理证明：它需要构建将结果与形式化库联系起来的定义和中间引理。 在许多支持性理论已经在Mathlib中提供的情况下，现有评估通常提供孤立的定理陈述。 我们推出了AutoformBench，这是一个由24个高级数学来源中抽取的341个Lean 4形式化任务组成的基准。 具有Lean经验的数学家对每个目标命题进行了形式化和审核，将相应的Lean证明留给被评估的智能体。 每个问题都嵌入在更广泛的数学发展中：代理接收非正式证明，但必须将其转换为 Lean，同时构建缺失的定义、中间引理和支持性基础设施。 我们比较了前沿模型在这些问题上的表现。 我们发现了一个在很大程度上共同的困难边界：成功的关键并不在于数学领域，而在于模型构建缺失的正式基础设施的能力。 数据和代码见 https://github. com/facebookresearch/autoformbench",
-      "originalSummary": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library. Existing evaluations often provide isolated theorem statements in settings where much of this supporting theory is already available in Mathlib. We introduce AutoformBench, a benchmark of 341 Lean 4 formalization tasks drawn from 24 advanced mathematical sources. Lean-experienced mathematicians formalized and audited each target statement, leaving the corresponding Lean proof to the evaluated agent. Each problem is embedded in a broader mathematical development: agents receive the informal proof but must translate it into Lean while constructing the missing definitions, intermediate lemmas, and supporting infrastructure. We compare the performance of frontier models on these problems. We find a largely shared difficulty frontier: success depends less on mathematical domain than on models' ability to construct missing formal infrastructure. Data and code at https://github.com/facebookresearch/autoformbench",
+      "title": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关系到日本的国家安全",
+      "originalTitle": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "date": "2026-11-28T14:00:00.000Z",
+      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：模型相关动态",
+      "fullContent": "日本人工智能初创公司Sakana AI上个月宣布了开发自有基础模型的计划。 此举因其可能对日本国防和网络安全领域产生的影响以及对依赖美国和中国技术的担忧而备受关注。 Sakana AI的联合创始人兼首席执行官David Ha在接受TechCrunch采访时表示，该公司即将推出的基础模型Sawara是其利用人工智能支持和加强日本工业和制造业部门这一更广泛目标的一部分。 此外，Ha还指出了日益严峻的网络安全威胁，并强调了敏感应用需要有国产人工智能替代方案，特别是在使用国外模型受到限制的情况下。 “当然，当我们开始规划这款模型时，我们考虑到了物理人工智能、制造业和工业，现在我们仍然如此。 这是我们的长期愿景。”Ha 表示。 “但从短期来看，我认为日本对安全相关功能也有着实实在在的需求。” Sakana将于本月开始着手开发Sawara，目标是在2027年初训练并发布一个规模较小的模型，随后再推出一个规模更大的版本。 该项目是在Sakana推出Fugu约五个月后问世的，Fugu是一个人工智能编排系统，它将其他大型语言模型（包括美国人工智能实验室开发的模型）整合在一起，根据手头的任务组建人工智能代理。 这家总部位于东京的初创公司还打造了Namazu，这是一个专注于日语的语言模型，它对Meta和DeepSeek的现有开源模型进行了微调，以更好地理解日语、日本文化和商业需求，包括翻译、政治问题和人工智能代理任务。 “在日本，我们不能简单地照搬开放权重模型用于企业，因为这些模型通常偏向于其创建者。”Ha 表示。 “它们可能会拒绝回答有关日本或日本政治的问题[……]它们可能会给日本人提供他们不想听到的答案。” 不过，河原承认，仅靠开发国产基础模型并不能完全消除对国外人工智能技术的依赖。 “要成为一家全栈公司，我们[唯一]还差的就是预训练，Sawara，”Ha继续说道。 “我们计划将[Sawara]技术应用于工业和制造业。 明年我们将同时训练小模型和大模型。 小模型对于本地部署解决方案应该特别有用。 日本需要本地部署能力。” 虽然Fugu采用了OpenAI的模型，但Ha指出，对于某些应用来说，外国的AI模型并不够用。 例如，在网络安全领域，日本要求将定制模型部署在本地。 “日本将继续使用美国系统，但它也希望有本土替代方案，”Ha表示。 “人们经常提到Palantir和其他系统。 我对Snowflake、Palantir和Datadog等公司非常尊重。 但对于国防而言，日本将希望拥有自己的系统。",
+      "originalSummary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
       "rawFullText": "",
       "tags": [
-        "智能体",
-        "评测",
         "模型"
       ],
-      "score": 92
+      "score": 82
+    },
+    {
+      "title": "三星正在测试一项功能，该功能可以改变您已拍摄照片的角度",
+      "originalTitle": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "date": "2026-11-28T18:54:58.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：AI 热点相关动态",
+      "fullContent": "Android Authority在One UI 9.5的测试版中发现了代码，其中提到一项名为“重构”（Recompose）的功能，该功能可能允许您在拍摄照片后更改照片的角度。 该代码是三星照片编辑器应用的一部分，建立在现有的“移动”工具之上。 用户将能够在“移动”和“重构”之间切换，后者与以下文本字符串相关联：用一根手指拖动以更改视角。 用两根手指平移、缩放和旋转。 以及：移动此滑块，使背景物体看起来更近或更远。 照片助手的移动和擦除设置还指出，您可以“更改y的角度和视角……在The Verge上阅读完整报道。",
+      "originalSummary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
+      "rawFullText": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate. And: Move this slider to make background objects appear closer or farther away. The Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y … Read the full story at The Verge.",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 75
+    },
+    {
+      "title": "将 Trainium3 用于训练：使用 LTX-2.5 生成视频",
+      "originalTitle": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/video-trainium3",
+      "date": "2026-11-27T00:00:00.000Z",
+      "summary": "这条新闻与视频生成相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：视频生成相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“将 Trainium3 用于训练：使用 LTX-2.5 生成视频”。它主要涉及视频生成方向，热度评分为 83。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与视频生成相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：视频生成相关动态",
+      "rawFullText": "",
+      "tags": [
+        "视频生成"
+      ],
+      "score": 83
+    },
+    {
+      "title": "The Verge AI：AI 热点相关动态",
+      "originalTitle": "Android’s DIY widgets are a bit of vibe-coding fun",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
+      "date": "2026-11-27T14:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：AI 热点相关动态",
+      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 74。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and [&#8230;]",
+      "rawFullText": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to my disappointment, but I still had a good time cooking up other widgets. Google announced the ability to create custom widgets using AI back at I/O in the spring. It's called Create My Widget, and it's pa … Read the full story at The Verge.",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 74
     },
     {
       "title": "《侠盗猎车手6》证明了效率为何不是一种美德",
@@ -133,7 +139,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 90
+      "score": 89
     },
     {
       "title": "群、群组、团伙：如何构建、训练和评估多智能体系统",
@@ -148,7 +154,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 84
+      "score": 83
     },
     {
       "title": "隆重推出适用于 AMD Ryzen 和 Radeon 的 llama.cpp 基准测试仪表板",
@@ -163,7 +169,7 @@
       "tags": [
         "评测"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "The Verge AI：产品发布相关动态",
@@ -178,7 +184,7 @@
       "tags": [
         "产品发布"
       ],
-      "score": 80
+      "score": 79
     },
     {
       "title": "OpenAI表示，随着ChatGPT将聊天和工作功能合并，重度用户可能更快达到使用上限。",
@@ -194,7 +200,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 98
+      "score": 97
     },
     {
       "title": "科学家们在何处为人工智能体划定界限",
@@ -205,21 +211,6 @@
       "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：智能体相关动态",
       "fullContent": "将研究任务委派给人工智能并不能免除科学家对工作完成方式的责任。 例如，使用人工智能来查阅文献的研究人员需要核查系统是否忽视了相互矛盾的证据，或者是否提出了被引用的论文不支持的论断。 将数据分析交给智能体系统的人需要了解该系统使用了哪些方法、访问了哪些文件，以及结果是否能够成功重现。 将实验室规程的某一部分自动化的研究人员需要确信系统遵守物理安全限制，例如温度限制或材料毒性；而处理人类参与者数据的研究人员则需要确信系统能够保护参与者的隐私，并限制谁可以访问他们的信息。 研究人员还需要有明确的机构指南，用于核验和披露人工智能辅助的工作。 这些伦理和安全问题是我们“AI助力科学”工作的核心。 负责任的科学不仅仅关乎准确性——由于科学家和科学界过去的行动和选择，科学领域存在着伦理研究规范，这些规范还涵盖了研究的开展方式及其影响。 我们希望人工智能工具能够拓展科学家所能完成的工作，同时又不影响他们仔细审查证据、验证方法以及——也许最重要的是——为自己的研究结果负责的能力。 为了更好地了解这需要什么，我们采访了17位从事自然科学、应用科学和社会科学工作的科学家，就负责任地开发人工智能代理进行了访谈。 这些系统可以使用工具，并以不同程度的自主性执行研究任务。 这些访谈借鉴了通过早期调查工作建立的研究人员网络——我们希望了解科学家将如何引导人工智能的发展，以反映其所在领域的责任。 我们询问了研究人员在哪些方面会欢迎智能体协助、可能出现哪些问题，以及他们需要哪些保障措施才能放心地让智能体参与自己的研究。 我们对这些问题的兴趣源于评估Ai2开发的模型安全性的工作。 随着我们越来越多地关注用于科学的人工智能，我们发现，科学应用方面的许多安全工作都强调生物学和核物理学等领域的灾难性风险。 我们还需要有方法来评估智能体是否在其应用领域遵守负责任研究行为的标准。 我们的主要发现之一与信任有关。 在所有访谈中，我们确定了科学信任的五个维度：验证、隐私、客观性、问责制和透明度。 这些维度共同反映了人们的关切，而这些关切超出了人工智能系统是否给出正确答案的范畴。 研究人员还需要了解答案是如何得出的，保护敏感信息，识别偏见，并确定由谁负责核查人工智能辅助得出的结果并为其背书。 这些都是负责任地开展研究的问题。 另一项主要发现表明，科学家应协助决定代理应承担哪些研究任务、这些代理如何运作以及如何评估其表现。 即使结果在技术上是正确的，如果研究人员无法检查其生成方式，或者如果代理访问了超出研究人员授权范围的机密数据或文件，那么该结果可能也不适合用于科学研究。",
       "originalSummary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：智能体相关动态",
-      "rawFullText": "",
-      "tags": [
-        "智能体"
-      ],
-      "score": 94
-    },
-    {
-      "title": "据报道，亚马逊和Meta正在商讨解除对AI代理Muse的封锁",
-      "originalTitle": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "date": "2026-11-25T14:10:18.000Z",
-      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
-      "fullContent": "亚马逊对Meta的AI代理Muse的态度可能有所转变。 据报道，这两家科技巨头正在商讨一项潜在的交易，该交易将使Meta广受欢迎的AI代理能够直接连接到亚马逊的商店。 此次谈判将标志着与短短两个月前的重大转变，当时Muse用户发现他们无法在亚马逊上购买产品，而是在尝试结账时收到了错误消息。 据《财富》周三的报道，援引知情人士透露，亚马逊和Meta就此事进行了多轮谈判。 仍有两大关键问题有待商定：在潜在协议下，如何展示搜索结果，以及如何处理广告。 亚马逊最关心的事项之一是，像 Muse 这样的第三方购物代理商会如何影响其广告业务。 10 月，亚马逊首席执行官安迪·贾西（Andy Jassy）表示，很少有顾客通过外部购物代理进行购买。 亚马逊也可能一直在等待 Muse 成熟，然后再同意将其与自己的平台整合。 如果 Muse 下错订单或在购物过程中造成问题，最终可能由亚马逊来处理不满的顾客和不开心的卖家。 《财富》杂志报道称，据知情人士透露，高管们担心第三方购物代理可能会削弱亚马逊与消费者的直接关系。 据《财富》杂志报道，亚马逊与Meta之间任何潜在的协议都需要得到两家公司首席执行官的批准。 Meta 和亚马逊尚未回应 TechCrunch 的置评请求。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的理想之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的人物提供他们开始新的一天所需的信息。",
-      "originalSummary": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
       "rawFullText": "",
       "tags": [
         "智能体"
@@ -239,7 +230,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 92
+      "score": 91
     },
     {
       "title": "Anthropic的Dario Amodei称，将人类控制权拱手让给人工智能的指控“荒谬至极”",
@@ -255,7 +246,23 @@
         "公司动态",
         "模型"
       ],
-      "score": 91
+      "score": 90
+    },
+    {
+      "title": "The Verge AI：智能体、开源相关动态",
+      "originalTitle": "Has vibe coding made open source the new normal for synths?",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
+      "date": "2026-11-25T13:00:00.000Z",
+      "summary": "这条新闻与智能体、开源相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体、开源相关动态",
+      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：智能体、开源相关动态”。它主要涉及智能体、开源方向，热度评分为 88。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no [&#8230;]",
+      "rawFullText": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world , leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no piece of music gear is safe from Claude and a subreddit full of curious tinkerers, companies have begun making more and more of their devices open source. The biggest name to decide \"if you can't beat 'em, join 'em\" is inMusic , the parent company of Akai, Moog, Native Instruments, and more. \"We're going t … Read the full story at The Verge.",
+      "tags": [
+        "智能体",
+        "开源"
+      ],
+      "score": 88
     },
     {
       "title": "GPT-6模型展现出内在的蛋白质设计能力",
@@ -304,7 +311,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "据报道，黄仁勋告诉英伟达员工，特朗普让他“官复原职”的说法“不属实”",
@@ -319,7 +326,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 80
+      "score": 79
     },
     {
       "title": "OpenAI：AI 热点相关动态",
@@ -334,7 +341,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 80
+      "score": 79
     },
     {
       "title": "Richpanel 帮助公司在 30 天内实现 50% 的支持自动化",
@@ -365,7 +372,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 91
+      "score": 90
     },
     {
       "title": "面向内部法务的互联智能",
@@ -380,7 +387,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 91
+      "score": 90
     },
     {
       "title": "一位传奇哲学家并不认同Anthropic的意识论点",
@@ -396,7 +403,7 @@
         "公司动态",
         "模型"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "如何建立和维持能动性评估",
@@ -411,7 +418,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 81
+      "score": 80
     },
     {
       "title": "困惑度和智能",
@@ -426,7 +433,7 @@
       "tags": [
         "模型"
       ],
-      "score": 83
+      "score": 82
     },
     {
       "title": "Hebbia借助GPT-6 Astra实现了财务研究的改进",
@@ -442,7 +449,7 @@
         "大模型",
         "产品发布"
       ],
-      "score": 94
+      "score": 93
     },
     {
       "title": "对抗对抗性蒸馏",
@@ -458,7 +465,7 @@
         "公司动态",
         "模型"
       ],
-      "score": 93
+      "score": 92
     },
     {
       "title": "人工智能能否帮助科学家识别有前景的候选药物？",
@@ -473,7 +480,7 @@
       "tags": [
         "模型"
       ],
-      "score": 81
+      "score": 80
     },
     {
       "title": "隆重推出安全带适配器：将您喜爱的型号适配到您的安全带上，以提高性能并降低成本",
@@ -488,7 +495,7 @@
       "tags": [
         "模型"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "人工智能领域最常被误解的图表刚刚进行了重大更新",
@@ -503,7 +510,7 @@
       "tags": [
         "模型"
       ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "人工智能炒作指数：人工智能无处不在",
@@ -518,7 +525,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "DaisyRose-27B：突破训练后效率的极限",
@@ -533,7 +540,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "为什么您的微调任务所需时间比 FLOP 所述的时间更长",
@@ -548,7 +555,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "这家嗅觉初创公司称其AI嗅觉与人类的嗅觉一样灵敏",
@@ -563,7 +570,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "调研报告",
@@ -578,7 +585,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 65
+      "score": 64
     },
     {
       "title": "通过划定界限而非预测来打造值得信赖的人工智能",
@@ -611,7 +618,7 @@
         "智能体",
         "模型"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "开源运动希望黄仁勋回归",
@@ -626,7 +633,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "尽管业内公开质疑其可行性，但英伟达私下确认它可以追踪芯片以打击走私。",
