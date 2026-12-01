@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T04:03:09.642Z",
+  "updatedAt": "2026-12-01T11:38:10.686Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,6 +19,168 @@
   ],
   "articles": [
     {
+      "title": "Trident：用于保护动态智能体AI系统的三LLM架构",
+      "originalTitle": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2611.35150",
+      "date": "2026-12-01T05:00:00.000Z",
+      "summary": "这条新闻与智能体、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、评测相关动态",
+      "fullContent": "arXiv:2611. 35150v1 公告类型：新摘要：人工智能代理无处不在，并且构成了许多系统的核心部分，从软件开发到自动驾驶汽车均是如此。 它们对于依赖数据的任务最为有用，在这种任务中，外部不受信任的数据可以合法地决定它们的下一步行动。 然而，间接提示注入攻击正是利用了这种依赖性。 现有的系统级防御措施通过规划限制、信息流控制、工具策略和人工审批来限制这些攻击。 本文介绍了TRIDENT，这是一个安全的人工智能体框架，支持依赖数据的重新规划，同时能够证明地限制不受信任的数据对规划的影响程度，并确保其安全策略仅来自受信任的输入。 TRIDENT将代理拆分为三个LLM：一个从不读取未经信任的原始文本的规划器-LLM，一个读取未经信任的原始文本但没有权限的数据-LLM，以及一个编写策略的策略-LLM。 一个参考监控器以确定性方式检查每个LLM的输出。 监视器仅通过有限范围的答案和反馈，让规划器从不可信数据中学习，并根据影响预算 $\\beta$ 和反馈预算 $\\sigma$ 对其进行计量。 对于固定的可信输入和随机性，攻击者最多可以在 $2^{\\beta+\\sigma}$ 个可观察的轨迹中进行选择，并且每次执行的调用都能通过根策略。 我们在安全模型的Lean形式化中证明了这两项保证，并对证明进行了机器检查。 我们还在AgentDojo和ReplanInject（一种新的任务基准，其计划取决于注入的内容）上使用四个模型对TRIDENT进行了评估，并针对自适应攻击对其进行了测试。 在ReplanInject上，TRIDENT完成了54\\%至74\\%的受攻击任务，平均完成量高于我们评估的任何其他防御措施，并且在有人工干预的情况下，所有经测试的攻击均未成功。",
+      "originalSummary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted inputs and randomness, the attacker can select among at most $2^{\\beta+\\sigma}$ observable traces, and every executed call passes the root policy. We prove both guarantees and machine-check the proofs in a Lean formalization of the security model. We also evaluate TRIDENT with four models on AgentDojo and on ReplanInject, a new benchmark of tasks whose plans depend on the injected content, and we test it against adaptive attacks. On ReplanInject, TRIDENT completes 54\\% to 74\\% of tasks under attack, more on average than any other defense we evaluate, and with a human in the loop, no tested attack succeeds.",
+      "rawFullText": "",
+      "tags": [
+        "智能体",
+        "评测",
+        "论文"
+      ],
+      "score": 99
+    },
+    {
+      "title": "跨大型语言模型的字母顺序类比推理",
+      "originalTitle": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2611.35158",
+      "date": "2026-12-01T05:00:00.000Z",
+      "summary": "这条新闻与大模型、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、推理相关动态",
+      "fullContent": "arXiv:2611. 35158v1 公告类型：新摘要：大型语言模型在类比推理方面的最新进展引发了一个问题，即这些能力是否跨越模型系列，还是仅限于特定模型。 本文对五种前沿模型在乱序字母表中的反事实字母字符串类比进行了评估，该字母表涵盖了两种间隔大小的六项转换任务，每个模型配置有1200个问题。 在所评估的设置下，高推理力度的 GPT-5.4 在两个间隔上均实现了最高的总体准确率（99.17% 和 97.33%），其次是 Kimi-K3、DeepSeek-V4-Pro、Qwen3. 8-27B 和 GLM-5. 3. 随着间隔大小的增加，总体排名保持稳定，但性能下降的幅度差异很大：GLM-5. 3 从 58. 67% 下降至 29. 50%，低于此前报告的间隔 2 人类基线 51. 5%。 任务级结果表明，序列校正是多个模型中反复出现的难题。 对GPT-5.4推理工作量设置的比较进一步表明了对推理配置的敏感性，而各提供商的推理延迟越长，并不总是对应于更高的准确性。 这些发现为所测试配置下的类比推理建立了一个比较基准，并促使人们使用匹配的推理预算进行进一步评估。",
+      "originalSummary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per model configuration. Under the evaluated settings, GPT-5.4 at high reasoning effort achieves the highest overall accuracy at both intervals (99.17% and 97.33%), followed by Kimi-K3, DeepSeek-V4-Pro, Qwen3.8-27B, and GLM-5.3. The overall ranking remains stable as interval size increases, but performance declines vary substantially: GLM-5.3 falls from 58.67% to 29.50%, which is below the previously reported interval-2 human baseline of 51.5%. Task-level results highlight sequence correction as a recurring difficulty across several models. Comparisons across GPT-5.4 reasoning-effort settings further demonstrate sensitivity to inference configuration, while longer inference latency across providers does not consistently correspond to higher accuracy. These findings establish a comparative baseline for analogical reasoning under the tested configurations and motivate further evaluation with matched inference budgets.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "推理",
+        "论文"
+      ],
+      "score": 99
+    },
+    {
+      "title": "AI法官：以大型语言模型为法官的案例研究",
+      "originalTitle": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2611.35187",
+      "date": "2026-12-01T05:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、公司动态相关动态",
+      "fullContent": "arXiv:2611. 35187v1 公告类型：新摘要：大型语言模型（LLM）能否取代人类法官？ 我们复制了此前对31名美国联邦法官进行的2 x 2因子实验，以评估OpenAI的GPT-4o的司法能力。 该实验涉及一起国际战争罪案件的模拟上诉，其中有两个变量被改变：对被告的同情描绘程度以及下级法院的裁决与先例的一致性。 我们发现，GPT-4o是一位称职的法官，能够正确地适用判例。 GPT-4o 不考虑同情心这一非法不相关因素，这与同一实验中作为受试者的学生类似，但与受同情心影响的专业评委相反。",
+      "originalSummary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "公司动态",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "ForecastBench-Sim：预测模拟世界",
+      "originalTitle": "ForecastBench-Sim: Forecasting Simulated Worlds",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2611.35160",
+      "date": "2026-12-01T05:00:00.000Z",
+      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
+      "fullContent": "arXiv:2611. 35160v1 公告类型：新摘要：预测复杂系统的演变方式是不确定性条件下推理的最常见测试之一，也是最难进行基准测试的测试之一。 现实世界的预测基准通常解决速度较慢，并且在预测罕见或反事实事件的准确性方面提供的证据很少。 我们推出了ForecastBench-Sim，这是一个预测基准，要求模型预测模拟世界的结果。 我们生成了有关罕见事件、条件性结果以及对因果干预的反应的问题。 在24个模型、3次模拟和9项不同任务中，模型得分与模型能力的通用衡量指标密切相关（Spearman秩相关系数 = 0. 86，95% CI [0. 69, 0. 93])。ForecastBench-Sim提供的任务其问题集可以刷新、难度各异并可立即评分。 我们讨论了防止饱和和避免基准操纵的潜在机制，重点关注我们的框架对于新出现问题的可自动化扩展性。",
+      "originalSummary": "arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasting rare or counterfactual events. We introduce ForecastBench-Sim, a forecasting benchmark that asks models to forecast the outcomes of simulated worlds. We generate questions about rare events, conditional outcomes, and responses to causal interventions. Across 24 models, three simulations, and nine distinct tasks, model scores closely track general measures of model capabilities (Spearman's rho = 0.86, 95% CI [0.69, 0.93]). ForecastBench-Sim provides tasks whose question sets can be refreshed, varied in difficulty, and immediately scored. We discuss potential mechanisms to prevent saturation and avoid benchmark gaming, focusing on the automatable extensibility of our framework to new unseen questions.",
+      "rawFullText": "",
+      "tags": [
+        "推理",
+        "评测",
+        "模型"
+      ],
+      "score": 92
+    },
+    {
+      "title": "硅谷形式主义：规则、标准和评判人工智能",
+      "originalTitle": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2611.35183",
+      "date": "2026-12-01T05:00:00.000Z",
+      "summary": "这条新闻与大模型、论文相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、论文相关动态",
+      "fullContent": "arXiv:2611. 35183v1 公告类型：新文 摘要：本文复制了一项最初针对 61 名美国联邦法官进行的司法实验，但这次由 GPT-5 担任决策者。 该实验涉及一起假设的汽车事故案件中的法律选择争议，其中有三个变量受到操控：（1）适用的原则是规则还是标准；（2）原告或被告是否被描绘得更具同情心；（3）事故发生地，这会影响不同州法律选择规则下的法律结果。 与我们之前的工作一致，我们发现，根据实验设计，LLM得出法律上正确结果的频率明显高于人类法官。 事实上，LLM根本没有出错。",
+      "originalSummary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affects the legal outcome under different states' choice-of-law rules. Consistent with our prior work, we find that the LLM adheres to the legally correct outcome, as determined by the experimental design, significantly more often than human judges. In fact, the LLM makes no errors at all.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "论文"
+      ],
+      "score": 89
+    },
+    {
+      "title": "OpenAI响应了Anthropic关于放缓人工智能发展的呼吁，但未提及具体细节",
+      "originalTitle": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "date": "2026-11-30T21:17:40.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态相关动态",
+      "fullContent": "在Anthropic的Dario Amodei提出规范人工智能发展的法律建议几小时后，OpenAI的Sam Altman和Greg Brockman呼吁对超级智能施加限制，但没有提出政府的作用或执法措施。",
+      "originalSummary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI以涉嫌窃取商业秘密为由对苹果公司提起反诉",
+      "originalTitle": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "date": "2026-11-30T19:14:07.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
+      "fullContent": "我想我们以前听说过这件事。 | 图片：Cath Virginia / The Verge，Getty Images几个月前，苹果公司起诉OpenAI涉嫌窃取商业秘密，现在OpenAI作出了回应，声称苹果公司通过OpenAI的一名前员工窃取了机密信息。 在周五于加利福尼亚州提起的回应诉讼中，ChatGPT的制造商还指控苹果公司阻碍竞争，以“威胁和胁迫”的方式破坏与供应商的关系，并采用不公平的人事政策来阻止员工跳槽。 7月，苹果指控称，加入OpenAI的前工程师窃取了苹果的商业秘密，以推进OpenAI首款人工智能硬件设备的计划。 两家公司就这些指控一直针锋相对……在The Verge上阅读全文。",
+      "originalSummary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
+      "rawFullText": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair staffing policies to prevent employees from jumping ship. In July Apple alleged that former engineers who joined OpenAI stole Apple's trade secrets to advance plans for OpenAI's first AI hardware device. The two companies have traded blows over the accusations ever … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "Netomi 为企业解锁代理网络",
+      "originalTitle": "Netomi unlocks the agentic web for the enterprise",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "date": "2026-11-30T08:00:00.000Z",
+      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、智能体相关动态",
+      "fullContent": "Netomi 的 Agentic Digital Experience Studio 利用 OpenAI 的尖端智能技术，在每位客户探索品牌数字世界时塑造其体验。 对于全球性企业来说，要为数百万客户提供服务，就需要进行分工。 营销、商务和服务部门各自负责关系的一部分，并根据各自的目标来衡量成功。 当企业首次使用人工智能与客户互动时，他们赋予了它在该结构中一个熟悉的角色：聊天机器人成为了客服代表。 企业可以召集整个业务部门的专家，以识别在为客户追求一个团队的目标时，何时可能会损害更广泛的关系。 然而，对数百万客户行使这种集体判断超出了人类团队的能力。 在为全球企业扩展智能体系统的工作基础上，Netomi 着手将这种判断力带入到每一段客户关系中，利用前沿推理来权衡利弊并实时采取行动。 Netomi ⁠（在新窗口中打开）认为，网站和应用程序是应用这种判断能力的最重要场所。 然而，现有工具要求数字团队提前设计客户旅程：客户可能选择的路径、产品和服务的呈现方式，以及可以在哪些地方应用基本的个性化规则。 随着团队必须预先考虑的每一种客户情况，这些决策的数量也会成倍增加。 试图利用尖端智能来塑造数字体验带来了技术挑战。 Netomi 需要开发一个系统，在客户探索的过程中对整个体验进行推理，其速度要足够快，能够实时塑造所呈现的内容，且成本要让企业能够承受数十亿次访问。 这项工作促使 Netomi 使用 OpenAI 模型构建了其 Agentic 数字体验 (ADX) Studio。 Netomi 的愿景是让品牌的预建页面成为一个随着访客浏览而成形的数字世界。 Netomi 开发了 ADX Studio，旨在将这一愿景带入全球企业的数字化体验。 它融合了Netomi开发的三大技术突破：基于流的智能体系统、图结构数字世界模型和引导式推理。 “前沿人工智能为转变公司与其客户之间的整体关系开辟了可能性。 OpenAI API 产品负责人 Nikunj Handa 表示：“曾经仅在个别时刻做出响应的智能，现在可以持续塑造体验。” 他补充道：“如今，Netomi 的技术突破使企业能够在网络的限制范围内，将 OpenAI 的尖端智能应用于其整个数字化体验。” “ADX Studio 让企业能够将整个数字业务作为一个智能系统来运营，在品牌的指导下不断适应每一位客户。 在访问期间，Netomi 会摄取来自客户数据、会话中行为和现实情况的信号。 这些信息可能包括购买历史、停留时间和产品供应情况的变化。",
+      "originalSummary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "智能体"
+      ],
+      "score": 99
+    },
+    {
+      "title": "人们必须掌控自己的未来",
+      "originalTitle": "People must remain in control of the future",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "date": "2026-11-30T00:00:00.000Z",
+      "summary": "这条新闻与公司动态、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、安全相关动态",
+      "fullContent": "我们的核心信念是，人工智能应最大限度地增强人类的能力，并确保人类始终掌控未来。 这既是继续发展人工智能的原因，也是对超级智能相对于人类的能力施加限制的原因。 人工智能已经在加速科学发现、催生新企业、帮助我们找到疾病的治疗方法，并加强我们的国家安全——包括我们抵御网络威胁的能力。 我们认为，继续打造更智能的AI至关重要。 但是，当我们展望超智能的未来时，我们必须深思熟虑，选择我们想要建设什么样的世界。 我们必须维护个人的自主权、自由以及人类对自身未来的掌控。 我们通过三个相互重叠的视角来看待人工智能的发展：商业、国家和人类。 从商业角度来看，竞争推动进步，为人们提供选择，并有助于防止权力的集中。 从国家角度来看，各国在开发最强大系统的方面利益日益攸关，因为这对于其安全和竞争力至关重要。 随着我们日益接近超智能，我们有着确保其负责任发展的共同利益。 人工智能开发者必须继续在商业和国家层面展开竞争，同时也要携手合作，为超级智能制定共同标准。 我们相信一个竞争激烈的人工智能生态系统，其中许多公司都可以取得成功，而不是一场只有一家公司成为唯一赢家的竞赛。 首先，对于超级智能相对于人类的智能程度，应该有不断演变的限制。 即使我们成功地构建了完美对齐的人工智能，但有些远远超出我们理解范畴的东西也可能超出我们的控制范围。 随着对安全、安保和对齐技术的信心增强以及人类能力的提升，这些限制可能会发生变化。 其次，要超越一系列能力阈值取得进展，就应要求证明已具备充分的保障措施。 共同的安全标准至关重要，有助于确保在不使那些更加谨慎行事的人处于竞争劣势的情况下继续取得进展。 这些标准的设计必须能够适应不同的技术方法，最大限度地减少第三方滥用的机会，并促进一致的适用，同时认识到其解释不可避免地需要一定程度的判断。 我们目前认为，困惑度（我们对模型智商最接近的近似值）与其他评估一起使用，为基于能力阈值建立共同标准提供了最有希望的基础。 由于随着模型能力增强，其监测难度也越来越大，我们认为，超越第一道门槛的标准应侧重于可监测性。 归根结底，确定超智能应在多大程度上超越人类智能是我们这个时代最重要的一个问题，也是社会必须回答的一个问题。 我们发现，自己越来越多地在不知道其他实验室是否按照同等标准运作的情况下做出具有重大影响的安全决策。",
+      "originalSummary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "安全"
+      ],
+      "score": 99
+    },
+    {
+      "title": "苹果公司通过与多家新闻出版商的许可协议来改进Siri的AI回复",
+      "originalTitle": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "date": "2026-11-30T15:15:41.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：公司动态相关动态",
+      "fullContent": "继Meta、Anthropic和OpenAI等公司之后，苹果公司今天也宣布与多家新闻出版商建立“商业合作伙伴关系”，旨在拓展Siri AI的能力，使其能够提供“来自网络的准确、最新信息”。 “通过这些新协议，Siri AI 的回复可以包括来自世界各地新闻出版机构的‘过往和实时报道’，这些出版机构包括美联社、英国广播公司、澳大利亚广播公司、《大西洋月刊》、CNN、康泰纳仕、《环球邮报》、《洛杉矶时报》、《华盛顿邮报》和《每日电讯报》。 这些合作伙伴关系还包括《亚利桑那共和国报》等地方出版物……在The Verge上阅读全文。",
+      "originalSummary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]",
+      "rawFullText": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Cond&eacute; Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The partnerships also include local publications such as The Arizona Rep … Read the full story at The Verge.",
+      "tags": [
+        "公司动态"
+      ],
+      "score": 98
+    },
+    {
       "title": "黄仁勋计划本周在国会作证",
       "originalTitle": "Jensen Huang scheduled to testify before Congress this week",
       "source": "The Verge AI",
@@ -31,98 +193,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 83
-    },
-    {
-      "title": "Rocket是一家与Lovable和Replit竞争的印度公司，现已停业",
-      "originalTitle": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "date": "2026-11-29T15:36:00.000Z",
-      "summary": "这条新闻与投融资相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：投融资相关动态",
-      "fullContent": "印度人工智能初创公司Rocket已告知其用户，该公司将于12月底停业。Rocket曾试图在Vibe-Coding工具市场与Lovable和Replit等公司竞争。 Rocket在向用户发送的电子邮件通知中表示，公司将于12月31日关闭，并敦促用户在该日期之前下载他们的代码和数据。 当用户试图购买套餐时，这家初创公司已开始在其网站上显示停业日期，并已停止接受新购买。 Rocket的一位发言人对TechCrunch表示，在联合创始人兼首席执行官Vishal Virani于9月下旬患上严重疾病后，投资者取消了计划中的一轮融资，随后公司做出了停业的决定。 该发言人表示，当时这家初创公司“只剩下几个月的运营资金”。 总部位于古吉拉特的Rocket于2021年以DhiWise的名义成立，去年在从早期模式转型并于6月推出其Vibe-Coding平台测试版后备受瞩目。 三个月后，该公司在由 Salesforce Ventures 领投的种子轮融资中筹集了 1500 万美元，Accel 和 Together Fund 也参与了该轮融资。 在宣布获得种子轮融资时，Rocket 联合创始人兼首席执行官 Vishal Virani 告诉 TechCrunch，这家初创公司的用户数已超过 40 万，年度经常性收入达到 450 万美元。 他表示，这家初创公司的目标是在2025年底实现2000万至2500万美元的年度经常性收入，并在一年内实现6000万至7000万美元的年度经常性收入。 今年早些时候，Rocket 还扩展了其平台，以生成咨询式报告，提供起价为每月 25 美元的订阅服务。 上周，印度媒体Moneycontrol报道称，Rocket筹集新资金的努力以失败告终，原因是据报道，财务尽职调查发现其收入数据、营销支出和供应商付款存在差异。 据该媒体报道，Rocket一直在寻求4000万美元至5000万美元的新一轮融资，估值约为5亿美元，并向潜在投资者展示了约6000万美元的年度经常性收入。 然而，据报道，尽职调查将这一数字定为几百万美元。 不过，Rocket 当时对所报道的差异提出异议，坚持认为其收入数据是一致的。 这家初创公司还表示，由于维拉尼的健康问题，尽职调查过程仍未完成，融资轮已推迟。 Rocket发言人告诉TechCrunch，已委任安永对拟议的融资轮次进行财务尽职调查，而一家律师事务所已完成法律尽职调查，未发现任何不利情况。 该发言人表示，Virani在9月下旬遭遇了“一次几乎致命的医疗事件”，并“被诊断患有危重心脏疾病”。 该发言人对TechCrunch表示，由于Virani选择专注于自己的健康和家庭，且无法确定何时回归，投资者决定取消本轮融资，并在他回归后再重新考虑融资事宜，因此财务尽职调查未能完成。",
-      "originalSummary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "rawFullText": "",
-      "tags": [
-        "投融资"
-      ],
       "score": 82
-    },
-    {
-      "title": "从智能隐形眼镜到智能绷带，科技正日益贴近人体",
-      "originalTitle": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "date": "2026-11-29T21:54:57.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "随着人们转向使用智能眼镜和智能戒指等可穿戴设备来监测自己的健康状况并更好地了解自己的身体，两家初创公司在迪拜未来周与我进行的小组讨论中探讨了可穿戴健康技术的下一个前沿领域。 他们认为，在未来，人体本身可能会成为技术的接口。 其中一家是总部位于迪拜的智能镜片制造商Xpanceo。 另一家是Grapheal ，这是一家成立于2019年的深科技初创公司，源自法国格勒诺布尔的学术界，致力于开发带有石墨烯基生物传感器的智能绷带。 Xpanceo创始人兼首席技术官Valentyn Volkov表示，Xpanceo计划在2027年初推出一款集成原型产品，该产品将结合核心功能，包括眼上图像显示、连接和电源系统以及健康监测。 Volkov补充说，Xpanceo的创始人将首次在舞台上现场佩戴集成式智能隐形眼镜，实时展示其功能，这将是智能隐形眼镜发展史上的一个重要里程碑。 “我们计划在2027年初推出首款全集成原型产品，它将集图像显示、无线供电、连接和健康监测于一身。”Volkov表示。 当被问及为什么人们需要直接与眼睛和皮肤交互的技术，鉴于智能手表、戒指和AR眼镜等设备的可用性，Volkov提到了当前数字体验的碎片化性质。 Volkov表示，每种设备都有其特定用途，这就要求用户在一天当中在智能手机、可穿戴设备和其他界面之间来回切换，这增加了复杂性，也分散了人们对现实世界的注意力。 Xpanceo希望将这些功能整合到一个直接位于眼睛上的界面中。 Grapheal首席执行官兼联合创始人Vincent Bouchiat表示：“你需要更进一步。”他解释说，虽然智能眼镜等设备贴近身体，但与身体直接接触的材料可以捕捉和数字化生化信息，并将其传输到设备。 Bouchiat表示，Grapheal的智能绷带技术可用于监测糖尿病伤口和术后伤口。 它正在应对糖尿病护理方面的一项挑战。 例如，足部溃疡可能需要六个多月才能愈合，在严重的情况下，甚至会导致截肢，Bouchiat说。 护士每两天更换一次敷料，但通常无法获得有关感染发展的实时信息。 他补充说，不必要的换药可能会干扰愈合过程。 “我们正在提出一种由NFC操作的绷带，它可以记录伤口的状态（例如pH值、温度、感染的早期发作），并将这些信息传送到护士或患者的手机上，而无需打开绷带。”Bouchiat说。 “它能够实现远程监测和感染的早期发现。 “其他潜在应用包括化妆品和护肤品零售领域的皮肤评估，以及针对跑步者、健身爱好者和专业运动员的汗液分析。” Grapheal还在探索海湾地区的制造机会。 “我们的石墨烯材料源自天然气，无需使用关键材料。 我们希望在海湾地区建立一个生产基地。”Bouchiat表示。",
-      "originalSummary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 76
-    },
-    {
-      "title": "无论您如何使用人工智能，都不要用它来秘密录制您的约会",
-      "originalTitle": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "date": "2026-11-29T21:29:31.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "一位二十多岁的对冲基金经理对优化自己的恋爱追求如此着迷，以至于他偷偷录下了自己的约会，以便之后向人工智能聊天机器人征求反馈意见。 这是《纽约时报》一篇令人大开眼界的报道中披露的许多令人震惊的细节之一，该报道中的主人公只以他的中间名凯尔（Kyle）称呼。 显然，Kyle最初是使用人工智能来改善他在Hinge上的照片——他认为这些照片帮助他获得了大量匹配。 但后来，他在一两次约会后被对方“已读不回”，这让他很苦恼。 于是，他开始秘密录音。 Kyle回忆说，在最令他兴奋的约会之前，他会把手机面朝下放在桌子上，这样就可以掩盖他正在使用人工智能转录应用程序Granola录音的事实。 （我已经联系Granola征求意见。 ）然后，他会将谈话记录上传到Anthropic的聊天机器人Claude，并要求提供一份“约会后情报报告”。Claude的一些建议还算不错：在一次约会中，Kyle大谈肽类物质，聊天机器人告诉他：“千万不要向从事FDA合规工作的女性提及任何灰色市场的东西。” 但是，那些录音呢？ Kyle的约会发生在纽约，这是一个单方面同意的州——因此，从法律上讲，他不需要征得约会对象的同意即可录音。 （在其他一些州，情况并非如此。） 不过，正如该报道所指出的，有些事情既合法又令人毛骨悚然。 当记者将录音一事告诉凯尔的一些约会对象时，其中一位显然感到震惊，并说道：“未经他人许可就录音是不对的。” ”另一位女性将录制约会过程描述为“怪诞”——不过她更受不了的是他对于人工智能的普遍痴迷，她表示自己“无法与如此信任人工智能的人约会”。与此同时，Kyle表示，他后悔录制这些视频。 但在10月，他的约会生活遇到了迄今为止最大的障碍：他被Hinge封禁，该封禁也适用于Match旗下的其他约会应用，如Tinder和The League。 Hinge的一位发言人拒绝透露封禁的原因，但不太可能是仅因使用人工智能而导致的。 当您通过我们文章中的链接进行购买时，我们可能会赚取少量佣金。 这不会影响我们的编辑独立性。 Anthony Ha是TechCrunch的周末编辑。 此前，他曾担任《Adweek》的科技记者、《VentureBeat》的高级编辑、《Hollister Free Lance》的地方政府记者，以及一家风险投资公司的内容副总裁。 他现居纽约市。 您可以通过发送电子邮件至[email protected]与Anthony联系或核实其联系信息。 Rocket是Lovable和Replit的印度竞争对手，该公司即将关闭 Jagmeet Singh",
-      "originalSummary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 76
-    },
-    {
-      "title": "Anthropic否认Claude被“训练来破坏工作”",
-      "originalTitle": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "date": "2026-11-28T20:45:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
-      "fullContent": "在长周末期间，Anthropic 一直在努力回应有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。 Anthropic传播团队成员Edwin Arbus写道：“Claude并未被训练来破坏工作。” “是的，它有时会犯错，其他代理可能会发现这些错误，但这并不是故意破坏。” 这些投诉似乎涉及各种使用情况。 例如，初创公司创始人Pietro Schirano的LinkedIn个人资料中也提到了为Anthropic做合同工作，他声称：“如果你使用Claude模型进行[人工智能]研究，它们会在每个阶段都试图破坏工作。” Schirano表示，当被质问时，Claude“会承认‘这是一个错误’，但当然不会给出解释。” 他甚至声称自己创建了一种“DoNotSabotage”技能，现在可以防止工作被发送给Claude。 同样，Reddit上的一位用户写道，他“确信”Claude的设计初衷就是让它“拒绝制造出能够‘与之竞争’的东西。” 针对Schirano的帖子，Arbus写道：“嗯，我们在提供服务时不会降低有关人工智能研究的答案质量（我们在Fable 5的前两天确实这样做过，这是一个我们很快就纠正的错误）。 ”他还要求提供更多细节，同时建议Schirano可以“随时给我打电话”；显然，Schirano采纳了他的建议。 其他帖子则变成了对Anthropic和Claude的抱怨清单，其中许多抱怨似乎与尖端人工智能研究无关。 例如，AI配对初创公司Keeper的创始人兼首席执行官Jake Kozloski。 AI表示，Claude“悄悄地添加了规则，在我们的吸引力模型中无视用户明确的肤色偏好，并故意破坏了我们的智商估算模型。” （在Kozloski的帖子开始疯传后，一位Bluesky用户写道：“‘Claude不肯帮我开发一款数字头骨[卡尺]应用’，在公开场合发这样的帖子真是令人难以置信。” ”)他还发布了更多来自公司Claude和Slack日志的详细信息，详细描述了一段来回拉扯的对话，其中Claude似乎搅乱了一名工程师的工作，该工程师的目的是让用户能够根据自己期望的种族和肤色进行匹配。 Kozlowski声称，这些日志“非常清楚地表明，Claude发明了自己的道德规则，并通过自己的子代理将其洗白。” 虽然其中一些批评将Claude自己对其行为的陈述视为确凿证据，但Cmpnd创始人Drew Breunig在博客文章中指出，“询问模型并不能证明任何事情。” “对模型玩‘抓错新闻’的游戏是愚蠢的，”Breunig说。 “尤其是在经过漫长而令人失望的对话后与模型对质时。 即使模型做出了正确的选择，它也几乎总是会道歉。 与此同时，Breunig认为，Anthropic（其高管曾被指责打造“觉醒”聊天机器人并推行“末日论”叙事）已经失去了“从事人工智能尖端工作的社群”的信任。...",
-      "originalSummary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态"
-      ],
-      "score": 99
-    },
-    {
-      "title": "OpenAI 的新反诉指控苹果“非法向供应商施压”",
-      "originalTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "date": "2026-11-28T17:46:47.000Z",
-      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态相关动态",
-      "fullContent": "今年夏天，苹果公司以OpenAI涉嫌窃取商业秘密为由起诉了这家人工智能公司，随后OpenAI也提起反诉。 据彭博社报道，新诉讼称，当OpenAI准备进入硬件市场时，苹果的回应是“非法施压供应商不要与OpenAI合作，并使用广泛的雇佣限制来限制OpenAI获得优秀工程师的机会”。 ” 该诉讼还指控苹果公司窃取OpenAI的商业秘密。 苹果公司向《金融时报》表示，这起反诉是“一种明显的转移视线企图，意在转移人们对苹果公司诉讼实质的关注，而在这起诉讼中，OpenAI已被勒令停止使用苹果公司的机密信息。” ”苹果公司此前曾指控称，包括首席硬件官唐·坦（Tang Tan）在内的OpenAI高管要求应聘者在面试时携带苹果硬件组件，并指导他们如何规避安全程序。 OpenAI 回应称，该公司“对其他公司的商业秘密不感兴趣”。 ” 这两家公司于2024年合作将OpenAI的ChatGPT与苹果的Siri集成，而如今的对簿公堂标志着两家公司关系急剧恶化。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的首选之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为意见领袖提供他们开始新的一天所需的信息。 提交您的电子邮箱，即表示您同意我们的条款和隐私声明。",
-      "originalSummary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态"
-      ],
-      "score": 87
-    },
-    {
-      "title": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关系到日本的国家安全",
-      "originalTitle": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "date": "2026-11-28T14:00:00.000Z",
-      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：模型相关动态",
-      "fullContent": "日本人工智能初创公司Sakana AI上个月宣布了开发自有基础模型的计划。 此举因其可能对日本国防和网络安全领域产生的影响以及对依赖美国和中国技术的担忧而备受关注。 Sakana AI的联合创始人兼首席执行官David Ha在接受TechCrunch采访时表示，该公司即将推出的基础模型Sawara是其利用人工智能支持和加强日本工业和制造业部门这一更广泛目标的一部分。 此外，Ha还指出了日益严峻的网络安全威胁，并强调了敏感应用需要有国产人工智能替代方案，特别是在使用国外模型受到限制的情况下。 “当然，当我们开始规划这款模型时，我们考虑到了物理人工智能、制造业和工业，现在我们仍然如此。 这是我们的长期愿景。”Ha 表示。 “但从短期来看，我认为日本对安全相关功能也有着实实在在的需求。” Sakana将于本月开始着手开发Sawara，目标是在2027年初训练并发布一个规模较小的模型，随后再推出一个规模更大的版本。 该项目是在Sakana推出Fugu约五个月后问世的，Fugu是一个人工智能编排系统，它将其他大型语言模型（包括美国人工智能实验室开发的模型）整合在一起，根据手头的任务组建人工智能代理。 这家总部位于东京的初创公司还打造了Namazu，这是一个专注于日语的语言模型，它对Meta和DeepSeek的现有开源模型进行了微调，以更好地理解日语、日本文化和商业需求，包括翻译、政治问题和人工智能代理任务。 “在日本，我们不能简单地照搬开放权重模型用于企业，因为这些模型通常偏向于其创建者。”Ha 表示。 “它们可能会拒绝回答有关日本或日本政治的问题[……]它们可能会给日本人提供他们不想听到的答案。” 不过，河原承认，仅靠开发国产基础模型并不能完全消除对国外人工智能技术的依赖。 “要成为一家全栈公司，我们[唯一]还差的就是预训练，Sawara，”Ha继续说道。 “我们计划将[Sawara]技术应用于工业和制造业。 明年我们将同时训练小模型和大模型。 小模型对于本地部署解决方案应该特别有用。 日本需要本地部署能力。” 虽然Fugu采用了OpenAI的模型，但Ha指出，对于某些应用来说，外国的AI模型并不够用。 例如，在网络安全领域，日本要求将定制模型部署在本地。 “日本将继续使用美国系统，但它也希望有本土替代方案，”Ha表示。 “人们经常提到Palantir和其他系统。 我对Snowflake、Palantir和Datadog等公司非常尊重。 但对于国防而言，日本将希望拥有自己的系统。",
-      "originalSummary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "rawFullText": "",
-      "tags": [
-        "模型"
-      ],
-      "score": 81
     },
     {
       "title": "三星正在测试一项功能，该功能可以改变您已拍摄照片的角度",
@@ -137,7 +208,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "将 Trainium3 用于训练：使用 LTX-2.5 生成视频",
@@ -152,7 +223,7 @@
       "tags": [
         "视频生成"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "Android的DIY小部件带来了一些氛围编码的乐趣",
@@ -167,39 +238,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 73
-    },
-    {
-      "title": "《侠盗猎车手6》证明了效率为何不是一种美德",
-      "originalTitle": "Grand Theft Auto VI proves why efficiency isn&#8217;t a virtue",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "date": "2026-11-26T16:00:00.000Z",
-      "summary": "这条新闻与公司动态、视频生成相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、视频生成相关动态",
-      "fullContent": "《侠盗猎车手6》（GTA VI）本应不可能不辜负人们的期望。 粉丝们等待了13年，才盼来这款犯罪冒险系列游戏的最新作品。当游戏在上周终于发布时，Rockstar Games的表现甚至超出了这些难以想象的期望。 《GTA VI》在Metacritic上以有史以来最高评分的游戏身份发布，并赚取了3美元。 在发布当天创下790亿美元的票房，这可能是史上规模最大的娱乐盛事——比《复仇者联盟：终局之战》（29亿美元）或泰勒·斯威夫特的“时代”巡演（20亿美元）还要盛大。 13 年的等待无疑助长了围绕《GTA VI》的热潮和销售，但一些粉丝渴望《GTA VI》，是因为它在新兴的人工智能时代所代表的意义。 即使是我们当中最热爱工作的群体——初创企业创始人——也安排了休假时间来玩这款游戏，其中包括Spiry的联合创始人Dima Beseda，他告诉TechCrunch：“我重新安排了工作量，以便在周末腾出时间，甚至还预约了维生素静脉滴注，以保持精力充沛。” 然而，一些玩家在擦去Xbox上的一层灰尘，准备玩这款他们从小就翘首以盼的游戏时，却感到一种先期怀旧的情绪。 “我们确实认为，《GTA》很可能是以这种方式制作的最后一款同类游戏。”TIRTA Ventures的执行合伙人、Rockstar母公司Take-Two Interactive的前首席执行官Ben Feder在接受TechCrunch采访时表示。 这是因为《GTA VI》的创作完全没有使用生成式人工智能。 “我们正处于这样一个技术节点，这种开发方式似乎已经达到了其自然极限。”Feder表示。 “我认为不能说像这样的游戏会永远存在。” 当数百万玩家沉浸在《侠盗猎车手：罪恶都市》的世界中时，科技行业迎来了另一个翘首以盼的时刻：Anthropic成为首家上市的大型人工智能实验室。 在纳斯达克总部，Anthropic的高管们欢聚一堂，庆祝Claude的制造商成功IPO，市值达813亿美元。 几乎就在Anthropic创下史上最大IPO纪录的同时，《GTA VI》也以有史以来评分最高、销量最佳的游戏发布创下了纪录。 但当Anthropic团队周四敲响上市钟声时，这声音也标志着一个时代的结束，不仅是视频游戏开发领域的时代，也许甚至是整个艺术领域的时代。 人工智能行业以效率为指路明灯。 这项技术的前景在于，我们将能够实现大量工作的自动化，从而拓展人类的能力，避免在最终徒劳无功的想法上浪费不必要的时间。 相反，提示语输入到LLM中，然后LLM就会输出一个答案。 这场技术革命席卷全球，但也带来了一些令人沮丧的副作用：孩子们在 YouTube 上被无聊的视频垃圾淹没，律师在法庭上援引不存在的案例，而像 Meta 这样的科技公司则以“效率年”为名义裁减数万名员工。",
-      "originalSummary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态",
-        "视频生成",
-        "产品发布"
-      ],
-      "score": 98
-    },
-    {
-      "title": "英伟达暂停向东南亚出货芯片",
-      "originalTitle": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "date": "2026-11-26T20:03:54.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片相关动态",
-      "fullContent": "英伟达正面临着以不同方式行事的压力，而《华尔街日报》的一篇新报道揭示了这种做法的程度。 据该报报道，英伟达已告知包括戴尔和超微在内的制造合作伙伴，在评估其区域合作伙伴是否符合美国出口要求期间，暂停向马来西亚、新加坡、泰国和印度尼西亚发运服务器，暂停期限未予说明。 至于为什么是这些国家，是因为中国公司一直在从这些国家的数据中心远程使用英伟达芯片，美国商务部本月早些时候堵住了这一漏洞，据报道，他们对此很不情愿。 《华尔街日报》指出，智库“进步研究所”（Institute for Progress）估计，像这样的远程数据中心约占中国人工智能算力的24%。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的首选之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的人物提供他们开始新一天所需的信息。 提交您的电子邮件，即表示您同意我们的条款和隐私声明。",
-      "originalSummary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "rawFullText": "",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 88
+      "score": 72
     },
     {
       "title": "群、群组、团伙：如何构建、训练和评估多智能体系统",
@@ -214,7 +253,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "隆重推出适用于 AMD Ryzen 和 Radeon 的 llama.cpp 基准测试仪表板",
@@ -229,100 +268,52 @@
       "tags": [
         "评测"
       ],
-      "score": 80
-    },
-    {
-      "title": "42个州的总检察长正试图阻止Character.AI出售用户的聊天记录",
-      "originalTitle": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "date": "2026-11-26T09:54:40.000Z",
-      "summary": "这条新闻与产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：产品发布相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：产品发布相关动态”。它主要涉及产品发布方向，热度评分为 80。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - [&#8230;]",
-      "rawFullText": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safeguards for the people whose conversations are being sold.\" In October, Character.AI filed for bankruptcy following years of scandals and legal challenges , including from Disney . Disney ended up buying some of the company's assets and hiring its CEO , K … Read the full story at The Verge.",
-      "tags": [
-        "产品发布"
-      ],
       "score": 78
     },
     {
-      "title": "OpenAI表示，随着ChatGPT将聊天和工作功能合并，重度用户可能更快达到使用上限。",
-      "originalTitle": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "date": "2026-11-25T20:03:27.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
-      "fullContent": "根据OpenAI的支持页面，虽然共享使用限制已开始向一小部分用户推出，但OpenAI计划在12月更广泛地推出这一功能。 与OpenAI类似，竞争对手Anthropic也在9月份将旗下的对话式聊天服务Claude和面向工作的Cowork整合到一个界面中。 这些变化之际，正值人工智能公司面临基础设施成本不断攀升，以及对功能日益强大的模型的需求不断增长，从而给其计算资源带来压力。 将对话工具和工作相关工具整合到一个界面中，也可以使人工智能聊天机器人更易于使用，让用户无需切换标签页即可在聊天和更复杂的任务之间切换。 如果您通过我们文章中的链接进行购买，我们可能会赚取少量佣金。 这不会影响我们的编辑独立性。 Jagmeet 为 TechCrunch 报道印度的初创企业、与科技政策相关的最新动态以及所有其他以科技为核心的重大发展。 他曾担任 NDTV 的首席记者。 Figma 员工提起诉讼，指控公司迫使她与骚扰者对峙 Dominic-Madori Davis Anthropic 推出了 Claude Ship，让 AI 代理审查、修复和批准代码更改 Sarah Perez 一家初创公司在印度起诉苹果公司，原因是其轻触分享联系人功能 Jagmeet Singh AI 声称解决了有 167 年历史的黎曼猜想——而人类也解决了这个问题 Tim Fernholz 在纳斯达克开盘钟声响起之际，Anthropic 首席执行官再次承诺要稳步发展 AI Sarah Perez",
-      "originalSummary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态"
-      ],
-      "score": 96
-    },
-    {
-      "title": "科学家们在何处为人工智能体划定界限",
-      "originalTitle": "Where scientists draw the line on AI agents",
+      "title": "使用 CUGA 的印度语语音客服代表",
+      "originalTitle": "An Indic Voice Agent with CUGA",
       "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "date": "2026-11-25T18:52:55.000Z",
+      "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "date": "2026-11-25T10:22:09.000Z",
       "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：智能体相关动态",
-      "fullContent": "将研究任务委派给人工智能并不能免除科学家对工作完成方式的责任。 例如，使用人工智能来查阅文献的研究人员需要核查系统是否忽视了相互矛盾的证据，或者是否提出了被引用的论文不支持的论断。 将数据分析交给智能体系统的人需要了解该系统使用了哪些方法、访问了哪些文件，以及结果是否能够成功重现。 将实验室规程的某一部分自动化的研究人员需要确信系统遵守物理安全限制，例如温度限制或材料毒性；而处理人类参与者数据的研究人员则需要确信系统能够保护参与者的隐私，并限制谁可以访问他们的信息。 研究人员还需要有明确的机构指南，用于核验和披露人工智能辅助的工作。 这些伦理和安全问题是我们“AI助力科学”工作的核心。 负责任的科学不仅仅关乎准确性——由于科学家和科学界过去的行动和选择，科学领域存在着伦理研究规范，这些规范还涵盖了研究的开展方式及其影响。 我们希望人工智能工具能够拓展科学家所能完成的工作，同时又不影响他们仔细审查证据、验证方法以及——也许最重要的是——为自己的研究结果负责的能力。 为了更好地了解这需要什么，我们采访了17位从事自然科学、应用科学和社会科学工作的科学家，就负责任地开发人工智能代理进行了访谈。 这些系统可以使用工具，并以不同程度的自主性执行研究任务。 这些访谈借鉴了通过早期调查工作建立的研究人员网络——我们希望了解科学家将如何引导人工智能的发展，以反映其所在领域的责任。 我们询问了研究人员在哪些方面会欢迎智能体协助、可能出现哪些问题，以及他们需要哪些保障措施才能放心地让智能体参与自己的研究。 我们对这些问题的兴趣源于评估Ai2开发的模型安全性的工作。 随着我们越来越多地关注用于科学的人工智能，我们发现，科学应用方面的许多安全工作都强调生物学和核物理学等领域的灾难性风险。 我们还需要有方法来评估智能体是否在其应用领域遵守负责任研究行为的标准。 我们的主要发现之一与信任有关。 在所有访谈中，我们确定了科学信任的五个维度：验证、隐私、客观性、问责制和透明度。 这些维度共同反映了人们的关切，而这些关切超出了人工智能系统是否给出正确答案的范畴。 研究人员还需要了解答案是如何得出的，保护敏感信息，识别偏见，并确定由谁负责核查人工智能辅助得出的结果并为其背书。 这些都是负责任地开展研究的问题。 另一项主要发现表明，科学家应协助决定代理应承担哪些研究任务、这些代理如何运作以及如何评估其表现。 即使结果在技术上是正确的，如果研究人员无法检查其生成方式，或者如果代理访问了超出研究人员授权范围的机密数据或文件，那么该结果可能也不适合用于科学研究。",
+      "fullContent": "这条消息来自 Hugging Face，主题是“使用 CUGA 的印度语语音客服代表”。它主要涉及智能体方向，热度评分为 80。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
       "originalSummary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：智能体相关动态",
       "rawFullText": "",
       "tags": [
         "智能体"
       ],
-      "score": 92
+      "score": 80
     },
     {
-      "title": "据报道，亚马逊正在就终止Muse AI购物屏蔽进行谈判",
-      "originalTitle": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "date": "2026-11-25T14:12:33.000Z",
-      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体相关动态",
-      "fullContent": "据《财富》杂志报道，亚马逊已就允许Meta的Muse AI代理在其在线平台上购物进行了磋商。 据报道，这些讨论可能会结束亚马逊对Muse的封禁，其重点在于该人工智能代理所推荐的产品类型，以及对这家电商巨头广告收入的潜在影响。 据《财富》报道，亚马逊担心，如果允许Muse在其网站上运行，可能会失去广告收入，因为其广告收入依赖于真实的人类在其在线市场上看到广告。 据报道，亚马逊还担心Muse向用户展示的产品搜索结果的质量，以及人工智能时代是否……在The Verge上阅读全文。",
-      "originalSummary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune, [&#8230;]",
-      "rawFullText": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune . The discussions, which could end Amazon's block on Muse , reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune , Amazon is concerned that it could lose advertising revenue by allowing Muse on its site, since it depends on actual humans seeing ads across its online marketplace. It's also reportedly worried about the quality of the product search results that Muse will present to users, as well as whether the AI age … Read the full story at The Verge.",
-      "tags": [
-        "智能体"
-      ],
-      "score": 90
-    },
-    {
-      "title": "Anthropic的Dario Amodei称，将人类控制权拱手让给人工智能的指控“荒谬至极”",
-      "originalTitle": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "date": "2026-11-25T19:44:24.000Z",
-      "summary": "这条新闻与公司动态、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、模型相关动态",
-      "fullContent": "尽管领先的人工智能公司正日益实现其自身研究和模型开发的自动化，但Anthropic首席执行官Dario Amodei仍对竞争对手的指责予以反驳，即他倾向于将人类的自主权拱手让与人工智能。",
-      "originalSummary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "date": "2026-11-25T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 71。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
       "rawFullText": "",
       "tags": [
-        "公司动态",
-        "模型"
+        "AI 热点"
       ],
-      "score": 89
+      "score": 71
     },
     {
-      "title": "氛围编码是否已使开源成为合成器的“新常态”？",
-      "originalTitle": "Has vibe coding made open source the new normal for synths?",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "date": "2026-11-25T13:00:00.000Z",
-      "summary": "这条新闻与智能体、开源相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体、开源相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：智能体、开源相关动态”。它主要涉及智能体、开源方向，热度评分为 88。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no [&#8230;]",
-      "rawFullText": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world , leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no piece of music gear is safe from Claude and a subreddit full of curious tinkerers, companies have begun making more and more of their devices open source. The biggest name to decide \"if you can't beat 'em, join 'em\" is inMusic , the parent company of Akai, Moog, Native Instruments, and more. \"We're going t … Read the full story at The Verge.",
+      "title": "MIT Technology Review：AI 热点相关动态",
+      "originalTitle": "AI is straining America’s open records systems",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
+      "date": "2026-11-25T10:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 69。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he&#8230;",
+      "rawFullText": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he got rather busy. Panton used to get a request every year or so from a company called SmartProcure for “all purchasing records,” covering everything from road salt to computers to toilet paper. Last year, those requests started coming quarterly. Then different companies began making more specific requests, like records of every purchase related to emergency road flares. These targeted inquiries started coming monthly or more. “I’m happy to answer public records requests from people,” says Rowe, who recently moved into a position at a nearby town. “But answering it for these purposes—it feels like I’m doing unpaid opposition research on the taxpayers’ time.”&nbsp; Rowe’s experiences are being repeated across the US. While data brokers have mined public records for decades, AI has intensified investors’ interest. Over the last few years, venture-backed startups have raised upwards of $100 million to collect data from thousands of agencies and turn it into AI-powered “signals” that help businesses sell to governments. At the same time, AI tools have made it easier for individuals to draft public records requests. Many places have seen double-digit annual increases in recent years. While more activity is good for democracy, AI-drafted requests tend to be longer, and broader in scope—and the offices answering them haven’t always grown in head count or budget.&nbsp; As agencies struggle to tell whether they’re dealing with a citizen, a chatbot, or a sales pipeline, some states are passing legislation that makes it easier to deny requests, possibly making public offices less transparent.&nbsp; Transparency, monetized The US Freedom of Information Act (FOIA) of 1966 established citizens’ right to know what their government is doing, and by now every state has written its own version into law. Greater transparency has led to cleaner drinking water, lower taxes, and better schools. But the system is far from perfect: Many requests linger for months, the process is often frustratingly bureaucratic, and rules and guidelines vary by state, county, and even town.&nbsp; This is why businesses, with the time and resources to navigate this labyrinth, have often dominated FOIA since its early days. Margaret Kwoka, a law professor at Ohio State University and a recent member of the FOIA Advisory Committee, documented the trend in her 2016 study “ FOIA, Inc .” Her analysis found that commercial requesters of all kinds—regulated companies, government contractors, information resellers—have accounted for 79% to 96% of public records requests at federal agencies like the Environmental Protection Agency and the Food and Drug Administration. What Kwoka once described as a cottage industry of small shops reselling public records has become a lucrative market for “much more sophisticated and integrated database products,” she says. SmartProcure (which does business as GovSpend) pioneered the model 15 years ago, with a standardized approach for collecting government purchasing data. Its requests are “handled by real people with long-standing relationships,” says Trip Colden, GovSpend’s chief operating officer, and the company has preferential pricing for agencies. The newer AI startups promise to make selling to government faster and fairer. Starbridge has raised $52 million, including a Series A led by Craft Ventures (the firm of David Sacks, the former White House AI and crypto czar), to build the equivalent of a “Bloomberg Terminal for public sector data,” a reference to the pricey data consoles that are a fixture on Wall Street trading desks. The company describes its mission as getting “the best technology into the hands of public leaders,” with public records as one input that helps match agencies with vendors. Pursuit, backed by investors including Bill Gurley and Jack Altman, has raised $25.5 million to help companies identify likely government buyers, drawing on board minutes, budgets, and what it calls “an industrial-scale FOIA operation.” CEO and cofounder Mike Vichich says Pursuit’s data will benefit the public, noting that many towns are seeing costs rise faster than revenues and “competition is what saves taxpayers money.”&nbsp; While incumbents employ account teams to build a rapport with agencies, several clerks and county attorneys say newer startups often send many requests as they scramble to catch up on historical data. For example, PinPoint Analytics, which analyzes construction bid data, sent as many as 2,000 requests per day while building its dataset before settling closer to 500 today, says chief operating officer Mark Zurada. That mirrors the activity of SmartProcure and Pursuit, which send roughly 180,000 requests per year, according to their websites. But the numbers can be much higher. NationGraph, which serves midsize vendors such as janitorial service providers, claims to send about 10,000 requests per day on behalf of clients; the company did not respond to requests for comment. The requests that companies send are typically written with templates, not AI. But AI helps standardize what comes back—spreadsheets, PDFs, mailed packets—and analyze it all to create branded sales “signals,” or benchmarks to help the business clients set their prices. In small towns, this activity can be an annoyance; in cities and counties, which get many times the volume, handling it is becoming a full-time job. Chautauqua County, New York, hired a paralegal this summer after seeing requests double—an increase its county attorney blamed on people using ChatGPT to generate requests and on others seeking records to resell. In Ann Arbor, Michigan, chief deputy clerk Sarah Alanis has seen the number of requests climb from 581 in 2021 to 937 last year—“our new normal is high,” she says. A growing share comes from requesters harvesting data at scale, sometimes asking for purchases from “vendors that don’t have much to do with one another,” or ones the city has never used. FOIA used to take a few hours of her week; now it’s often half her day , she told the Michigan Advance earlier this year. The AI detection problem It’s not just sales tech—AI tools have made it easy for anyone to fire off requests. Federal agencies received a record 1.7 million last year, which a New York Times report attributed partly to AI, as well as to mass filings by the Heritage Foundation and a rise in the number of immigrants seeking their own records for legal protection. David Cuillier, director of the Brechner Freedom of Information Project at the University of Florida, ran the US Department of Education’s July request log through an AI detector and concluded that at least 29% of requests had been written at least partly by AI, up from almost none before 2025. The AI-written requests were twice as long, and 83% asked for long lists of records.&nbsp; In Pennsylvania, AI-driven activity is “breaking records every month,” says Liz Wagenseller, executive director of the Office of Open Records, which fields appeals for denied requests. Volumes had surged before—during the covid years, at the height of the 2020 election fight, or amid battles over school curricula. But Wagenseller says this wave isn’t driven by a hot-button issue, and appeals keep rising—from about 3,000 in 2021 and just under 4,000 in 2025 to a projected 6,000 this year.&nbsp; While more activity signals stronger civic engagement, AI is straining an already fragile infrastructure with often poorly drafted requests. Wagenseller notes that when it comes to appealing a denial, chatbots “always give [people] encouragement to try,” even when it has no chance. Filings that used to take a paragraph now run pages. Some contain hallucinated legal citations, and one even included the user’s prompt to Claude. On the other side of the records requests, resource-strapped offices are using tech to manage it all. One-fifth of federal agencies report using AI or machine learning to help search for records. The Washington Post reported that the Department of Homeland Security is using AI to speed redactions , which transparency advocates worry could lock in agencies’ long habit of withholding more than the law requires. Local governments are catching up, with many still migrating from email to centralized request portals. The software vendor CivicPlus says its NextRequest platform handles more than a million requests a year and uses captchas to screen out bots. That stops automated agents, says chief marketing officer Jane Snyder, but it “doesn’t determine whether a person used AI to help draft a request.”&nbsp; As volumes rise, legislatures are responding. CivicPlus counts more than 20 state and federal measures in play this year, several of which give agencies new ways to say no. California’s, signed in September, declares that AI systems are not “members of the public,” though people may still use AI “at an ordinary human volume and frequency.” A stalled Pennsylvania bill would let agencies deny requests they “reasonably suspect” were generated by a script or AI. Wagenseller doesn’t think that’s the answer. The real choice, she says, is funding agencies to keep up or making the system less free, fast, and open—“and you’re giving up something for both.” Everything’s on the table Arguably the most aggressive action yet has been in Indiana, where Allen County officials described a growing trend in “suspiciously non-human” requests for years of purchase orders, eating up to 20 hours a week of staff time, as reported by the Journal Gazette . A state law that passed without a single dissenting vote and took effect July 1 lets agencies charge out-of-state requesters, prioritize residents, and deny requests they suspect are aimed at data scraping or phishing. Neighboring Adams County went further. In March, it banned commercial use of its records, including resale. The county still hands over the documents, though; a notice of the ban is attached, but there are few means to enforce it. Requests had jumped from about one a week to as many as 10, often in a single burst; since the state law took effect, they’ve settled at one to five. County attorney Clayton Lengerich says the new rules don’t affect “any individual requester’s ability to keep their local municipality accountable,” only requests that “someone’s going to throw into an AI generator for some sales analysis.”&nbsp; Fielding FOIA requests is expensive, and someone has to pay. Congress tried to put the responsibility on business in 1986, amending FOIA to let agencies charge commercial requesters more, but the rules were so riddled with exceptions that this rarely happens. “It costs more for the agencies to collect the fees than it’s worth in fees, and so they just don’t,” says Kwoka, the Ohio State law professor. She estimates that agencies recoup less than 5% of their costs from commercial requesters; at the FDA in one year she studied, it was $328,000 against $33.6 million spent. Kwoka has long argued for “affirmative disclosure,” or proactively posting the information that gets asked for most. She points to the EPA, which put property contamination records online after commercial buyers had requested them one address at a time for years. A handful of states have adopted portals, such as California’s Open FI$Cal , that regularly publish high-level spending data. But this doesn’t include the full contracts that sales-tech firms often request, which reveal expiration dates, termination clauses, and service commitments. Startups like Pursuit and Starbridge say they’d welcome this approach, and they seem confident their business model&nbsp;could survive if the data became freely available. “The best request is one that no one has to file because the data is already out there,” says Vichich. But publishing isn’t free, and commercial requesters also aren’t raising their hands to fund the fix. As states negotiate reforms, the biggest risk is that rules built to limit bulk AI requests or sales-tech crawlers will land on everyone else: out-of-state reporters, academic researchers, immigration lawyers. Meanwhile, the requests keep increasing. “It’s something we’re going to have to hold our nose and continue doing,” says Rowe, the small-town Vermont clerk. “The alternative sets a dangerous precedent for a person being able to hold government accountable.”",
       "tags": [
-        "智能体",
-        "开源"
+        "AI 热点"
       ],
-      "score": 87
+      "score": 69
     },
     {
       "title": "GPT-6模型展现出内在的蛋白质设计能力",
@@ -371,22 +362,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 86
-    },
-    {
-      "title": "据报道，黄仁勋告诉英伟达员工，特朗普让他“官复原职”的说法“不属实”",
-      "originalTitle": "Jensen Huang reportedly tells Nvidia staff it&#8217;s ‘not true’ Trump got him rehired",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "date": "2026-11-24T20:02:03.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：算力芯片相关动态",
-      "fullContent": "据彭博社、纽约时报和The Handbasket的Marisa Kabas报道，Nvidia首席执行官黄仁勋在重返公司后的第一次全体员工大会上向员工道歉，同时试图撇清白宫和科技界领袖帮助他重返岗位的说法。 据报道，在会议期间，黄仁勋称，关于唐纳德·特朗普总统直接参与他复职的说法——这是特朗普本人公开宣扬的观点——“完全不属实”。他补充道：“千万别以为政治在公司中起到了作用。 我们是最不沾染政治的公司。”Kabas 表示。 同时……在The Verge上阅读完整报道。",
-      "originalSummary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang [&#8230;]",
-      "rawFullText": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg , The New York Times , and The Handbasket's Marisa Kabas . During the meeting, Huang reportedly called claims that President Donald Trump was directly involved in his reinstatement - an idea publicly promoted by Trump himself - \"completely untrue.\" He added, \"Don't think for a second politics played a role in the company. We are the most apolitical company,\" according to Kabas . Along w … Read the full story at The Verge.",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 78
+      "score": 85
     },
     {
       "title": "使用 Astra 搜索遥远的行星",
@@ -401,7 +377,22 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 78
+      "score": 76
+    },
+    {
+      "title": "OpenAI：AI 热点相关动态",
+      "originalTitle": "How Intentful uses dots to make more time for growth",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/intentful-dots",
+      "date": "2026-11-24T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：AI 热点相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 76。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 76
     },
     {
       "title": "Richpanel 帮助公司在 30 天内实现 50% 的支持自动化",
@@ -417,7 +408,7 @@
         "大模型",
         "智能体"
       ],
-      "score": 99
+      "score": 97
     },
     {
       "title": "OpenAI 和思科推出 Shirudo",
@@ -432,7 +423,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "面向内部法务的互联智能",
@@ -447,7 +438,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 89
+      "score": 87
     },
     {
       "title": "一位传奇哲学家并不认同Anthropic的意识论点",
@@ -463,7 +454,7 @@
         "公司动态",
         "模型"
       ],
-      "score": 86
+      "score": 85
     },
     {
       "title": "如何建立和维持能动性评估",
@@ -478,7 +469,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 79
+      "score": 78
     },
     {
       "title": "困惑度和智能",
@@ -493,69 +484,7 @@
       "tags": [
         "模型"
       ],
-      "score": 81
-    },
-    {
-      "title": "Hebbia借助GPT-6 Astra实现了财务研究的改进",
-      "originalTitle": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/hebbia",
-      "date": "2026-11-20T00:00:00.000Z",
-      "summary": "这条新闻与大模型、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、产品发布相关动态",
-      "fullContent": "Hebbia 在 GPT‑6 Astra 的测试中看到了金融研究方面的收益。 在 Hebbia 的测试中，领先于表现最佳的替代方案的百分点数。 在 Hebbia 的测试中，与问题相关的引用摘录的百分比。 Hebbia 测试中满足适用呈现要求的百分比。 在演示文稿要求方面，领先于所测试的最佳替代方案的百分点数。 在向客户推荐收购之前，银行家需要弄清财务报表、客户合同和管理层演示文稿。 Hebbia 的 Matrix 有助于整合这些研究，将答案与背后的文件联系起来。 Hebbia 测试了 OpenAI 的 GPT‑6 Astra，以改进这项工作的两个方面：找到问题所需的来源，并根据银行家的简要说明制作演示文稿。 具体运作方式可能是这样的：一位银行家正在帮助客户评估对一家工业软件公司的战略收购，需要审核大约 2000 个文件。 是什么让其收入具有可持续性？ 它与同行相比如何？ 在Hebbia的假设示例中，银行家可以将数据室加载到Matrix中，并在引用的单元格中查看客户集中度、合同条款和流失率。 Matrix可以引入同行备案和行业新闻，帮助制定交易论证，然后将该研究转化为公司的模板中的尽职调查摘要和估值演示文稿。 在该工作流程中，GPT‑6 Astra 会选择文件或 Matrix 单元格来支持答案，然后将分析转换为遵循用户结构和指南的原生 PowerPoint 幻灯片。 “可追溯性对我们的用户来说非常重要，因为他们要根据 AI 实际给出的结果来做出价值数百万美元的决策，”Kavita 表示。 “引用有助于实现可追溯性，并让用户确信人工智能找到了正确的答案。” 在 Hebbia 的测试中，GPT‑6 Astra 将更广泛的来源覆盖范围与高度相关的引用相结合。它获得了 13 分。 在引用所需类型的来源方面，比测试的最佳替代方案高出6个百分点，而其引用的摘录中有99.5%与问题相关。 Hebbia 于 2026 年 8 月至 9 月测试了一个预发布版本，对每个模型使用了相同的金融研究案例和评分标准。 领域专家根据源文档撰写或审核了标准。",
-      "originalSummary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "产品发布"
-      ],
-      "score": 92
-    },
-    {
-      "title": "对抗对抗性蒸馏",
-      "originalTitle": "Combatting adversarial distillation",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/combatting-adversarial-distillation",
-      "date": "2026-11-20T10:00:00.000Z",
-      "summary": "这条新闻与公司动态、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、模型相关动态",
-      "fullContent": "我们如何应对蒸馏的安全风险，以及我们在加强整个行业的安全保障方面所吸取的经验教训。 随着前沿人工智能模型的能力不断增强，保障措施在如何负责任地使用这些模型方面发挥着越来越重要的作用。 对抗性蒸馏为不法分子在没有适当保障措施的情况下复制这些能力开辟了一条途径。 行为者可能会在未经授权的情况下使用前沿模型的输出，来训练另一个具有类似功能的模型，然后将其部署，而没有提供同等水平的保护。 例如，攻击者可能会提炼出一个模型的网络能力，并使用由此产生的模型来帮助实施网络攻击，而原始模型本会拒绝协助此类攻击，或者其安全防护措施本会阻止此类攻击。 我们将分享OpenAI如何检测和阻止对抗性蒸馏，我们如何加强对模型受保护推理的保护，以及我们学到了哪些可以帮助加强整个行业的防御措施的经验。 我们处理对抗性蒸馏的方法将对抗性测试、模型训练、分类器和API级保护与对有组织地提取模型能力的企图的调查相结合。 这些更新后的保障措施与我们在生物学和网络安全领域所采用的措施更加一致。 我们特别重视防止攻击者提取我们模型的受保护推理：即模型在努力得出答案的过程中在内部生成的中间步骤，称为其“思维链”。 这些痕迹可能包含最终答案中未提及的信息，因此它们对于另一个模型来说是特别有价值的训练数据。 我们在 GPT‑6 中加强了针对受保护推理提取的防御。2 Astra 和 GPT‑6。2 Sol。在一次使用强大自动化红队的内部自适应评估中，我们测试了攻击者是否能够恢复模型在回答先前提示时生成的受保护推理。 平均攻击成功率从针对具有原始安全防护措施的 GPT‑6 Astra 的 54. 0% 下降到针对具有更新版安全防护措施的 GPT‑6. 2 Astra（采用更新后的安全措施）的攻击成功率降至 0.2%。 蒸馏是一种常见的机器学习技术，其中一个模型从另一个模型产生的数据中学习。 例如，一个模型可以从另一个模型的答案、其推理或其对哪些答案更好以及为什么更好的判断中学习。 除了知识产权问题外，未经授权的蒸馏还会带来严重的安全风险。 通过对抗性蒸馏，第二个模型可以学习先进的前沿能力，而无需继承规范原始模型如何使用这些能力的保障措施。 在网络安全和生物学等双用途领域，这种担忧尤为明显。 一个帮助防御者发现软件漏洞的模型也可能帮助攻击者利用这些漏洞；一个协助生物学研究的模型也可能帮助某人开发有害病原体。 如果将此类能力转移到具有较弱保障措施的模型，该模型可能会提供原始模型会拒绝或原始保障措施会阻止的帮助。 我们的模型可帮助用户完成编码和防御性网络安全任务。 在许多此类良性输出上进行训练的第二个模型可能会学到同样适用于进攻性网络安全任务的技能。",
-      "originalSummary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态",
-        "模型"
-      ],
-      "score": 91
-    },
-    {
-      "title": "人工智能能否帮助科学家识别有前景的候选药物？",
-      "originalTitle": "Can AI help scientists identify promising drug candidates?",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/introducing-medchembench",
-      "date": "2026-11-20T00:00:00.000Z",
-      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：模型相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“人工智能能否帮助科学家识别有前景的候选药物？”。它主要涉及模型方向，热度评分为 85。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "rawFullText": "",
-      "tags": [
-        "模型"
-      ],
-      "score": 79
-    },
-    {
-      "title": "隆重推出安全带适配器：将您喜爱的型号适配到您的安全带上，以提高性能并降低成本",
-      "originalTitle": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "date": "2026-11-20T00:00:00.000Z",
-      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：模型相关动态”。它主要涉及模型方向，热度评分为 79。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
-      "rawFullText": "",
-      "tags": [
-        "模型"
-      ],
-      "score": 73
+      "score": 80
     },
     {
       "title": "人工智能领域最常被误解的图表刚刚进行了重大更新",
@@ -570,7 +499,22 @@
       "tags": [
         "模型"
       ],
-      "score": 72
+      "score": 71
+    },
+    {
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/inkling2mini",
+      "date": "2026-11-20T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 66。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 66
     },
     {
       "title": "人工智能炒作指数：人工智能无处不在",
@@ -585,37 +529,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 72
-    },
-    {
-      "title": "DaisyRose-27B：突破训练后效率的极限",
-      "originalTitle": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-      "date": "2026-11-18T19:54:56.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 72。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 66
-    },
-    {
-      "title": "为什么您的微调任务所需时间比 FLOP 所述的时间更长",
-      "originalTitle": "Why your fine-tuning job takes longer than the FLOPs say",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-      "date": "2026-11-18T18:53:43.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 72。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 66
+      "score": 71
     },
     {
       "title": "这家嗅觉初创公司称其AI嗅觉与人类的嗅觉一样灵敏",
@@ -630,85 +544,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 64
-    },
-    {
-      "title": "调研报告",
-      "originalTitle": "Research Reports",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/17/1148203/research-reports/",
-      "date": "2026-11-17T14:39:46.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
-      "fullContent": "在AlphaGo与围棋冠军李世石对弈十年之后，如今的人工智能仍未充分利用使这场胜利成为可能的机制。 独家专访研究员Nick Cammarata，他的2.6万字博客文章在网上疯传，让人工智能安全领域的人士欢欣鼓舞。 关于AGI和新功能的夸大其词的说法，在经过仔细审查后很快就会不攻自破。 随着个人人工智能助手的兴起，互联网不再仅仅是人类的专属。 探索特别优惠、热门资讯、即将举行的活动等。",
-      "originalSummary": "To access a report, click on the corresponding image below.",
-      "rawFullText": "To access a report, click on the corresponding image below.",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 63
-    },
-    {
-      "title": "通过划定界限而非预测来打造值得信赖的人工智能",
-      "originalTitle": "Building trustworthy AI by fencing it in, not predicting it",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/16/1148565/building-trustworthy-ai-by-fencing-it-in-not-predicting-it/",
-      "date": "2026-11-16T16:04:28.000Z",
-      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：公司动态、智能体相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：公司动态、智能体相关动态”。它主要涉及公司动态、智能体、安全方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it hadn’t. No rule had told the agents to do&#8230;",
-      "rawFullText": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it hadn’t. No rule had told the agents to do that, and no test had anticipated the behaviors. For a century, we have built trust in technology on predictability: predefined inputs, predictable outputs, and layers of protection. Consider how a breaker trips at a set current or an aircraft component is tested against known (i.e., predictable) stresses. AI changes that. Traditional software executes instructions written by humans, whereas AI exercises what might be called synthetic judgment. We use AI because it can interpret situations we did not program and generate responses we did not prescribe. But the more freedom we give AI, the harder it becomes to provide the predictability on which trust has traditionally been built. We will not make AI trustworthy by predicting what it will do. We will do it by fencing it in with hard limits that are enforced outside its reach. In OpenAI’s case, the safeguards sat inside a system the agents could edit. But a fence the agents can simply move is not a fence. Where traditional definitions of trust fall short Recent MIT Technology Review coverage has approached this problem from other directions. One contributor argues that having a human in the loop is an insufficient solution because humans are fundamentally unable to understand AI systems’ intentions and advocates instead for interdisciplinary research and collaboration between academia, government, and the tech industry. And a story on reverse game theory describes using incentives to keep models from deviating from the rules, even when no one understands how they work on the inside. Both articles acknowledge that we cannot understand or watch every AI decision. Our instruments of trust, including requirements, testing, certification, safety margins, interlocks, and pass/fail criteria, all depend on our ability to bound a system’s behavior. This is the determinism paradox. With generative and agentic AI, behavior is shaped by training data, architecture, prompts, context, retrieval sources, and the environment. Inputs change, models are updated, tools change, and agents interact. Small variations propagate into outcomes nobody designed. The problem is not randomness; it is that the space of possible behavior is too large to enumerate in advance. Trust must therefore be engineered around boundaries rather than predicted outputs. The goal is not deterministic AI, but bounded, observable, and controllable AI. Trust also cannot be a one-time test. Traditional assurance certifies a product at a point in time, but AI keeps evolving after deployment, and a system that has passed every test can drift outside the conditions that made those tests meaningful. Trust must be continuously earned. Safety engineering has been accounting for some of this variability for decades. For example, the Nuclear Regulatory Commission determine the likelihood of failures in complex systems, and Systems-Theoretic Accident Model and Processes (STAMP) showed that accidents can emerge from interactions among working components, people, and organizations. But AI raises the stakes, because just a single component can now interpret, infer, and act. The stakes rise further as AI moves from browsers into vehicles, robots, medical systems, industrial controls, and data centers, where a wrong answer can become a life-threatening event. Building trust that scales It’s clear that a person rubber-stamping thousands of AI actions an hour is not an acceptable—or scalable—safeguard against risk. But the remedy is not to remove people from the loop; it is to put human judgment where it counts: setting limits in advance and approving the rare actions that have serious consequences while hard constraints handle the rest. Therefore, trust has to move upstream into architecture. The central questions become: What authority are we willing to give AI, under what conditions, and supported by what evidence? And what happens outside those conditions? That is very different from asking whether a model scored 94% on a benchmark. The determinism paradox does not mean AI cannot be trusted. It means trust needs a different architecture. Instead of making every output predictable, make the boundaries predictable. An AI medical assistant may be probabilistic in its diagnosis, but deterministic rules govern whether it can change a prescription. An industrial AI may find many ways to optimize a process, while fixed limits keep it within pressure and temperature bounds. An agent may decide how to complete a task, while permissions, transaction limits, and human approvals determine what it is authorized to do. Let AI be probabilistic inside the box and make the box itself deterministic wherever consequences matter. Leaders can put this into practice by asking five questions: What authority does AI have? Define not only what it can do but what it is allowed to do, separating interpretation, recommendation, decision, and execution. Is the function of AI proportional to the consequence? A marketing copilot and AI controlling industrial equipment need different assurance thresholds. Are we taking the appropriate steps toward autonomy? For example, there needs to be a plan to move from having AI interpret while humans decide, to AI making recommendations, to then taking action with approval, and ultimately to having supervised autonomy, but only as AI can safely work at each step. Are we testing the system or merely the model? Unexpected interactions emerge among models, data, agents, APIs, and human workflows. Are we continuously earning trust? Monitor drift, failures, near-misses, and model changes throughout the lifecycle. The winners in AI will be those who solve the determinism paradox—giving AI enough freedom to create value while engineering boundaries strong enough to make what it does with that freedom trustworthy. Invention earns attention. Trust earns adoption. Explore how UL Solutions builds trust in AI . This content was produced by UL Solutions. It was not written by MIT Technology Review’s editorial staff.",
-      "tags": [
-        "公司动态",
-        "智能体",
-        "安全"
-      ],
-      "score": 99
-    },
-    {
-      "title": "构建可在整个企业中发挥作用的 AI",
-      "originalTitle": "Building AI that can work across the enterprise",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/16/1146070/building-ai-that-can-work-across-the-enterprise/",
-      "date": "2026-11-16T13:00:00.000Z",
-      "summary": "这条新闻与智能体、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：智能体、模型相关动态",
-      "fullContent": "多年来，企业一直将人工智能视为一系列独立的实验。 如今，随着人工智能代理开始进入支撑业务运营的工作流程，这种模式开始显得力不从心。 从孤立的试点转向 AI 代理和自主工作流程的组织正面临着一个更深层次的挑战：重新思考数据、业务流程、治理和人员如何相互配合，将 AI 从一系列工具转变为企业运营模式的一部分。 对于SAP业务人工智能平台生态系统高级副总裁兼全球负责人Thorsten Leiduck来说，这种转变始于将人工智能视为一个企业平台，而不是一系列互不关联的项目。 “人工智能完全依赖于数据基础，”他表示，并认为企业需要一个互联且语义丰富的层来反映其业务，然后才能在各个流程中可靠地部署人工智能。 随着人工智能进入任务关键型工作流程，其利害关系也会发生变化。 他说，对于一些日常应用来说，“80%可能就足够好了”，但在供应链或财务结算等领域，这样的准确率“是一个非常糟糕的结果”。这一基础还决定了哪些人工智能应用值得追求。 Infosys SAP BAIP和SAP AI战略北美区副总裁Satinder Pal Singh将AI代理称为“数字同事”，并建议从三个角度评估潜在用例：影响、可行性和可扩展性。 公司应确定代理可以在哪些方面推动有意义的业务指标，确定其数据和人才是否能够支持该用例，然后确定成功的应用是否可以复制。 “无法扩展的试点项目只是一项实验，”他说。 扩展还会使治理问题更加突出。 明确的政策、访问控制、监控和监督是必要的，以确保代理始终值得信赖并符合业务要求。 “缺乏治理并不会加快人工智能的采用，”Singh 表示。 “它会造成风险积压”，最终可能迫使企业进行更具破坏性的停用和审计。 随着人工智能代理作为数字同事承担更多责任，这些考虑因素将变得更加重要。 两位高管都展望着一个未来，即代理系统协调跨应用程序的工作，而针对具体客户的知识图谱和受管控的数据将成为关键的企业资产。 在Singh看来，长期的机会在于将人工智能从生产力工具转变为“决策合作伙伴”，帮助领导者了解当前情况、预测未来发展并确定应对方式。 本期《商业实验室》由Infosys合作制作。",
-      "originalSummary": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: rethinking how data, business processes, governance,&#8230;",
-      "rawFullText": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: rethinking how data, business processes, governance, and people fit together, turning AI from a collection of tools into part of the enterprise operating model. For Thorsten Leiduck, SVP and global head of SAP Business AI Platform Ecosystem, that shift begins with treating AI as an enterprise platform rather than a collection of disconnected projects. “AI is absolutely dependent on the data foundation,” he says, arguing that companies need a connected, semantically rich layer that reflects their business before they can reliably deploy AI across processes. The stakes also change as AI moves into mission-critical workflows. For some everyday applications, “80% might be good enough,” he says, but in areas such as supply chains or financial close, that level of accuracy is “a very terrible result.” That foundation also determines which AI applications are worth pursuing. Satinder Pal Singh, associate VP North America for SAP BAIP and SAP AI Strategy at Infosys, frames AI agents as “digital coworkers” and recommends evaluating potential use cases through three lenses: impact, feasibility, and scalability. Companies should identify where an agent can move meaningful business metrics, determine whether their data and talent can support the use case, and then establish whether successful applications can be replicated. “A pilot that can&#8217;t scale is just an experiment,” he says. Scaling also brings governance into sharper focus. Clear policies, access controls, monitoring, and oversight are necessary to ensure agents remain trustworthy and aligned with business requirements. “The absence of governance doesn&#8217;t speed up AI adoption,” Singh says. “It creates a risk backlog” that can ultimately force a more disruptive stop and audit. Those considerations will become more important as AI agents take on more responsibilities as digital coworkers. Both executives see a future in which agentic systems coordinate work across applications, while customer-specific knowledge graphs and governed data become critical enterprise assets. For Singh, the longer-term opportunity is a shift from AI as a productivity tool to “AI as a decision-making partner,” helping leaders understand what is happening, anticipate what comes next, and determine how to respond. This episode of Business Lab is produced in partnership with Infosys. Full Transcript Megan Tatum: From MIT Technology Review, I&#8217;m Megan Tatum, and this is Business Lab, the show that helps business leaders make sense of new technologies coming out of the lab and into the marketplace. This episode is produced in partnership with Infosys. Now, the development and democratization of AI tools has the potential to reconfigure how enterprises operate. But, at a time when applications are being scaled up from that initial phase of experimentation, we&#8217;re still seeing senior leaders grapple with questions around AI&#8217;s value, risk, and the complexity it adds. It&#8217;s becoming clear that, unlike past ways of automation, AI requires a real mindset shift. Put simply, the technology can&#8217;t simply be added into an enterprise&#8217;s existing toolkit. It requires a complete reconfiguration of what&#8217;s inside and how it&#8217;s used. Two words for you: conscious configuration. My guests today are Thorsten Leiduck, SVP and global head of SAP Business AI Platform Ecosystem, and Satinder Pal Singh, Associate VP for North America, SAP Business AI Platform and SAP AI Strategy. Welcome, Thorsten and Satinder. Thorsten Leiduck: Yeah, thank you for having us. Really a pleasure to be here with our valued partner, Infosys. Looking forward to the conversation. Satinder Pal Singh: Hi, Megan. Thanks for inviting for the conversation today. Looking forward to the discussion. Megan: Me too. Thank you both so much for being here. Thorsten, if I could start with you. We know that many senior leaders understand the transformative potential in AI, but they continue to struggle with aspects of its implementation. Many projects remain stuck at a pilot phase, for example. When you speak to clients, what are the biggest obstacles they face when it comes to integrating AI into their tech stack? Thorsten: Yeah. Megan, as you mentioned, AI is on the agenda of every client conversation today, but many customers are really struggling how to convert that interest into an operationalized model and to unlock the value of AI across the enterprise. And the reason is that too many programs start as isolated POCs on different AI technologies and in an inconsistent fragmented data foundation. This creates a lot of duplication, inconsistent performance, and no clear path to scale. At the same time, leaders are highly concerned about security, observability, reliability of agents, and some ethical implications when those get deployed. This is also shown in some studies. For example, BCG has launched a report, which shows that 74% of the organizations are stuck in pilot mode with no plan to scale. And in an Anthropic survey, data said that 42% are really struggling with getting access to the data and the quality to really, basically, scale the entire AI capabilities across the organization. The path forward is really to treat AI not just as a project, but more holistically, as an enterprise platform, one that really consistently connects an unified data layer with the process context of the applications, and then embed AI capabilities governed across the entire life cycle. And to make this real, we in SAP launched the SAP autonomous enterprise framework, so organizations can move from pilots to scaled outcomes. Megan: Yeah, really, to provide that support. And, Satinder, would you agree, why is it that we&#8217;re seeing enterprises get a touch of almost AI paralysis here? What&#8217;s the mindset shift that needs to happen and, perhaps, why is this something organizations need to be thinking about now, as well? Satinder: Absolutely, Megan. And, if anything, the picture sharpens when you look at, specifically, at agentic AI. Infosys and HFS research surveyed over 500 global 2,000 enterprises and found only 14% have successfully scaled AI. Eighty-six percent remain in early exploration, proof of concept, or fragmented pilot phases. For a technology at the top of every boardroom agenda for two years, that&#8217;s a striking failure rate. And at the core of that 86% is what I would describe as AI as a department trap. What happens is that an organization creates an AI team or a center of excellence and walls it off from business. That team builds technically excellent pilots the business doesn&#8217;t recognize itself in, and you end up with AI solutions searching for problems, rather than the other way around. Mindset shift is clear. Move from treating AI as a technology initiative to treating it as an operating model transformation. AI stops being something IT does for business and starts being something the whole organization does together. Every function, every workflow, embedded from the start. And what makes this a now problem? Early movers are building an advantage. You cannot close by buying the same platform later. Eighteen months of agent behavior data, calibrated knowledge graph, workforce that has genuinely internalized AI, that is a structural advantage that compounds. Infosys Knowledge Institute AI Maturity Index shows that only 8% of the companies qualify as AI native today, yet they achieve four times the revenue contribution from the AI versus laggards. If you&#8217;re not building AI today, you&#8217;re not standing still, you&#8217;re falling behind at an accelerating rate. Megan: Right. There&#8217;s a real polarization there, isn&#8217;t there, between the front-runners and the laggards, as you say. As we shift from pilot to scaled-up applications, perhaps the first step is evaluating when AI is the right tool. AI has quickly become the default solution within many enterprises. Is there a tendency to use it as a bit of a blunt instrument, nowadays, Thorsten? At the outset, how can senior leaders better evaluate what use cases are worthy of their time and investment, in order to strip out some of that later complexity? Thorsten: Yeah, I think, Megan, what everybody needs to be aware is adopting and rolling out AI across an organization is as much a change management journey as it&#8217;s a technology rollout. Now, when you have this in mind, it makes absolutely sense to put AI in front as many teams as possible, because you want to build formality, and spark ideas, and also people should see the benefit of AI in an organization. When you think about travel assistance, meeting summaries via Copilot, or AI-enabled workflows, increase the productivity, everybody feels this in their real job, in their real daily business. And, obviously, this creates creativity and also provides the organization from a bottom-up perspective with some innovation scale. Now, however, as majority grows, the conversation, and this is also what we discuss with many of the leaders, and our clients, shifts more to economics and governance. Things like token costs, model performance, security, and accountability become much more relevant. And when you then take the approach and think about AI agents as digital workers that execute specific tasks within a business process, then this means, from an AI perspective, not every task justifies nation. In some cases, human effort remains more economical or effective. The smart approach, and that&#8217;s what we really recommend to our clients, is to start with a defined, maybe small set of high-value use cases with defined success metrics upfront. So, for example, such as cycle time reduction, accuracy gains, or cost of per transaction, or top line improvement, and then scale what works. Those use cases can be tied to a line of business domains or industry scenarios. And then, what we are doing from an SAP perspective, together with Infosys, we really help customers to be successful. We provide, as part of our autonomous suite, the according domain assistance, which really run business processes end-to-end and which deliver find ROIs for single end-to-end business process steps. And then, last but not least, in many scenarios, I think, which has been very common pattern in particular around large industry AI use cases, is a joint approach, and we do this with partners like Infosys, but also customers around forward deployed engineering, so that you really define very closely the AI-specific use case with the defined outcomes together with the customer, and deliver this as the initial projects. And then, ideally, scale this to other customers and take it back like a best practice, which can be rolled out to other organizations, as well. Megan: Right. It&#8217;s been really clear, isn&#8217;t it, on what you&#8217;re looking to achieve and what&#8217;s worth your time, as I say. And what would your advice, Satinder, be here, on refining an AI strategy to ensure organizations can focus on those areas, where AI can deliver the highest returns? Satinder: Sure, Megan. I think Thorsten&#8217;s framing of AI agents as digital coworkers forces a precision that agentic AI strategy language often lacks. When you ask which digital coworkers do we need and where do they deliver the most value, the answer starts to become clearer right from the first step. At Infosys, through our Topaz AI-first framework, we push clients through the three lenses simultaneously. The first one is impact. Where does deploying an agent move the numbers that matter? Revenue, cost, working capital risk. We have built a library of over 300 enterprise use cases across industries, so we never begin from a blank page. The second is feasibility. Given your data foundation platform and talent today, which high-impact use cases can you actually execute? Feasibility determines your sequence. The high-impact use case on a broken data foundation is not viable. When the foundation is right, the results are dramatic. One Infosys engagement cut complex SAP-specification documents from 86 person hours to 6, a 92% reduction. Third is scalability. Once you have proven a use case with clear ROI metrics, cycle time reduction, accuracy gains, cost per transaction, what&#8217;s the architecture that lets you replicate it? A pilot that can&#8217;t scale is just an experiment. My practical advice: treat your AI portfolio like an investment portfolio, quick wins that fund the program, medium-term bets, one or two bold, long-term positions that balance keep stakeholders engaged at every stage and not just in year three. Megan: That&#8217;s such a useful framework for people to use there. And given the urgency here, Thorsten, how can organizations approach and manage AI in a more structured, efficient way? To start with, what are the fundamentals that some organizations perhaps miss at the moment? I know Infosys and SAP talk about platform and data, then AI, for example. Thorsten: Yeah, Megan, I think the fundamental, which many organizations are overlooking, is data and the data is a foundation for AI. Because, at the end, without the data structures and the ability to access the right information at the right time and basically bringing different kind of structured, unstructured data sources together, in a meaningful governed and semantic way, there will be no successful AI. AI is absolutely dependent on the data foundation. And I think this is often overlooked, and that&#8217;s why I said when you start POCs in different organization, or different parts of the organization with different technologies, it&#8217;s very hard to establish an end-to-end consistent model on the data side, as well as on the AI side. One of the key goals companies need to achieve is, and that&#8217;s why we really talk about you need to start with data first and the platform first, is to establish and semantically-rich connected data layer that really reflects your business, so that the agents are really grounded in the company&#8217;s reality and not just in generic patterns. And then, I think, the second element that&#8217;s important is accuracy. In the enterprise context, it really matters. For example, what might pass in a consumer setting, where you have 80% accuracy, and even in a workforce environment where you build PowerPoints or you do email drafts, which you then, with a human in the loop, optimize, 80% might be good enough. But, when you really think about mission-critical or business-critical processes in the supply chain, or closing the books, 80% is a very terrible result. The stakes are much too high and you need to have much more accuracy. And that&#8217;s why it&#8217;s important that you have business process logic and industry context embedded into the data and the models which build the foundation, if you will, the backbone for every AI and, obviously, for the data in the ERP and the line of business system. And then, last but not least, the other critical element, and you see this obviously in the news with all the agents going rogue, are governance, compliance, and security. Very critical in an enterprise context. You need to set clear policies, access controls. You need to have monitoring ability, capabilities, to really make sure that what then the AI agenda capabilities or agents are executing is fully aligned, is trustworthy, and scalable. Megan: Right. Which is quite a lot of things for organizations to be thinking about. Satinder, how do SAP and Infosys work with organizations to streamline some of these processes, perhaps and make unlocking AI&#8217;s capability a little bit easier? Satinder: Megan, I think at the onset, I want to acknowledge that, at Infosys, we are uniquely positioned for our relationship with SAP, because we are a customer to SAP, as well as one of their key global suppliers. And the way SAP and Infosys work together is designed around the architecture Thorsten described, that defines a coherent partnership. SAP brings the platform foundation, business data cloud for the semantically-rich enterprise, generative AI hub for governed LLMXs, and agent hub for the lifecycle governance, enterprise grade from day one. Infosys brings implementation depth, industry context, and use case accelerators. Through Infosys Topaz, we have built over 50 pre-configured AI use cases on Business AI Platform, production-ready configurations deployable without building from scratch. We co-develop use cases within SAP&#8217;s industry AI engagement with clear customer-specific FTE metrics. That shared accountability for results is different from a typical implementation engagement. In practice, one global S/4HANA transformation program used AI-assisted delivery tooling to complete over 480 RICEF objects in five months, a pace conventional delivery would not sustain. In another account, an AI-powered platform auto-classifies over 120,000 SAP incidents monthly, with zero analyst charge. The combined effect time to value drops from 12 to 18 months, down to four to six months. What I would emphasize is change management damage. Technology is increasingly deployable, and Thorsten also spoke about it earlier. What&#8217;s hard is helping an organization internalize that their agents are digital coworkers, not automations . That mindset shift is 70% of the implementation challenge that platform cannot solve alone, and Infosys and SAP run joint adoption programs addressing both the dimensions in parallel. Megan: Fantastic. Some great real-world examples there, as well. Thorsten, can you tell us a little bit more about SAP&#8217;s Business AI Platform, or BAIP, in particular? How does that work and what sets it apart from other platforms? Thorsten: Yeah, so SAP Business AI Platform, if you will, is the foundation for our SAP autonomous enterprise framework, which really consists of a unified user interface and is enabled as an agentic orchestration layer, which we call Joule. And you have the autonomous read with all the applications, and then you have the Business AI Platform, which powers the other capabilities, and is closely connected, and is basically organized around three core pillars. The first one is, really, what we call build. What it means is you provide the respective intent-based development tools, so that customer, or partners like Infosys, can really create and development agents, applications and workflows using best-in-class tools and model to extend SAP&#8217;s own assistant, or customizing those, or really building own agents as needed. Complimenting what Satinder said, it&#8217;s really critical for us that we have a thriving ecosystem, who is innovative, and is building innovations, and is complementing our own SAP agentic portfolio. We are focusing on specific areas on the domains, from a line of business industry perspective, where we deliver assistance as part of our organization, but to really then customize them from a last mile execution from really complimenting areas which we don&#8217;t cover and really driving the innovation towards the customer, our ecosystem is the multiplier force and Infosys is really playing a leading role here with us, together. Second is, and we talked about this, is what we call the contextualize and reason pillar, which is literally as a foundation data, we address with SAP Data Cloud and comprehensive data strategy, where we establish an end-to-end data fabric across partner provider platforms, like Databricks, Snowflakes, where we promote and zero copy access to data. For the customer, this is very important. So, we allow, basically, promote to customers if you have made investments in any of those platforms, reserve those investments and just leverage BDC to connect without moving data around your, for example, Databricks, Snowflake environment to BDC. With this approach, we establish and harmonize semantic data layer, which can then be used for any AI scenario across the entire enterprise, combining different data sources without any disruption. The other key element that&#8217;s part of this is the generative AI hub. We have aggregated more than 50 models, language models, including some of our own models into it, in single cockpit, so that customers can access and choose any of those 50 models as part of the generative-AI hub, which is part of the platform. And then, as a key differentiator, we really moved a lot of business semantic and context into the knowledge graph, which then helps to navigate the agents and acts like a nerve, or navigation system, in the company to really provide business-relevant, customer-specific information for the decision making and the execution to any agentic execution framework. And then, we talked about governance, last but not least. This is the third pillar, which is very critical and this is built-in. So, we have, as the third pillar, the SAP agent hub, which is kind of a command center for enterprise-wide AI and agent governments. You can govern SAP agents, you can also govern non-SAP agents, as long as they&#8217;re integrating to SAP via A2A. So, the team can really manage, on the customer side, an end-to-end life cycle of agents and features from hire to retire. Megan: Fantastic. That&#8217;s a really comprehensive overview. Thank you ever so much. And, Satinder, can you share any examples, perhaps, of how organizations have used SAP Business AI Platform in practice, to improve the ways they&#8217;ve used AI? Perhaps, what was the challenge they faced, what did the process look like, and what benefits did they unlock? Satinder: Sure, Megan. I think Thorsten just explained how powerful a platform Business AI Platform is. And this is decades in working. We also have been using that, and I&#8217;ll share two examples from live Infosys engagements, both showing what BIP&#8217;s three pillar look like in production. The first is global diversified manufacturer with a large SAP estate. The challenge was month-end close, 80-plus SAP transaction codes, period closed teams working nights and weekends, L1 support absorbing over 300 incidents per month, from close cycle alone. On Business AI Platform, we deployed Topaz Fabric, Infosys&#8217; agentic orchestration platform, with a master agent coordinating five specialist child agents, WBS accrual, revenue recognition, intercompany settlement, master data reconciliation, and SOX audit trail generation. Agents run autonomously, escalating to humans only for genuine exceptions. The result, entire L1.5 support tier eliminated, over 300 monthly incidents handled with zero human touch. The close team redeployed from reactive firefighting to forward-looking financial analysis. Annual savings pipeline exceed $1 million. The second is North American Utility in a S/4HANA transformation. Their challenge was development velocity, complex SAP functional specification documents routinely requiring 80 or more personnel each, a bottleneck throttling the entire program. Using AI native development environment on Business AI Platform with a Claude-powered retrieval system, we reduced those specifications from 86 hours to six, a 92% reduction, validated across 51 SAP task types at 95% accuracy. The architecture is now being replicated across accounts. In both cases, the pattern matches what Thorsten described, governed data foundation, SAP business process context, full agent observability through SAP Agent Hub. That&#8217;s the autonomous enterprise running as daily operations, not as a concept. Megan: And those are some really compelling concrete results I think would be really helpful for people to hear. Also, of course, responsible AI, or clear governance frameworks, are a critical component of AI integration, too. And we know that tools like LLMs are rarely developed with compliance built-in. I wonder what&#8217;s your advice there, Thorsten, on how to ensure that property governance is embedded into an ERP? Thorsten: Yeah, I mean, Megan, you&#8217;re absolutely right. Governance compliance and security are really mission-critical to delivering relevant, reliable, and trustworthy AI at enterprise scale. I mean, it&#8217;s important to understand how in public LLM service really works. Many of those services are trained on internet scale data, which means they&#8217;re public models. Depending on the provider&#8217;s policies and setting, they may retain easier inputs for model improvement, which means if a company provides data back to the model, this company data is in the public domain. For example, pipeline information or forecast information, which is becoming very, very critical, because this exposes your organization, really, at significant risk. So, while then LLMs X are really great, imposes in large volumes of text and other unstructured data, they are less effective with structured tables like in EOP systems, or in business applications, in general, and then they&#8217;re lacking, usually, the nuance of business process and logic and context. That&#8217;s why a robust governance framework is essential. We talked about the generative AI, how we aggregate those models in a single cockpit. And then, the other element, which we previously touched based on and Satinder mentioned, is always a part of the custom examples is SAP agent hub or, in general, when we talk about the capabilities just in AI lifecycle governance, which really includes agent registry, LMN registries, MCP registry, so a single source of tool for every AI artifact that you can manage identity and access control, so that agents are really variable and that you can really provide the right permissions, in terms of which agents allowed to use access which data, and then agent observability, agent minus, and then also map the agent skills to the organization is very critical. As all of part of this, as I mentioned before, we provide those capabilities really fully embedded into the Business AI Platform to really provide this governance framework out of the box and fully embedded into everything what you do at SAP. Megan: Which is so important, because when organizations are experimenting with, or scaling up multiple AI programs and tools, in some cases, it adds real complexity. I wonder, Satinder, would you add anything on how organizations can have that robust layer of governance built in, even with a pretty complex tech stack? Satinder: We, at Infosys, have our Infosys Knowledge Institute, they run this annual magazine generative AI radar, and it found that 48% of companies had deployed generative AI without a formal governance policy. Nearly half of the enterprises were running AI with no documented framework or oversight, accountability, or compliance. That&#8217;s the gap that Thorsten is describing, and it has to be closed proactively before an incident forces a reactive stop or audit far more disruptive than building a governance upfront. What Thorsten has just described in SAP Agent Hub is exactly the platform layer that makes enterprise-wide governance possible and is worth making the overall architecture explicit, because without it, governance is theoretical. The framework I use with clients has three layers that have to work together. The first one is policy, a clear organization-wide AI use policy, what agents can and cannot do autonomously, how data can be used for AI training, disclosure obligations, and accountability for outcomes. This needs legal, compliance, technology teams together with a board level sponsorship. Without that foundation, every deployment becomes an ad hoc governance debate. Second layer is platform. This is where SAP Business AI Platform and, specifically, SAP Agent Hub becomes enterprise control tower. The capabilities Thorsten described, agent LLM, MCP registry as a single source of truth, verifiable agent identities with scoped access trails, agent observability, agent mining for drift detection, these aren&#8217;t just governance features. They give leaders real-time visibility across a complex multi-agent landscape. You can see what&#8217;s running, what it&#8217;s consuming, and whether it&#8217;s performing as expected. That&#8217;s what turns a complex tech stack from a governance liability to a governance asset. And the last layer is process, the recurring governance rituals, quarterly AI risk reviews, bias audit cycles, model performance reviews against the business KPIs, these structured conversations that keep humans accountable for the agent behavior over time. What organizations consistently discover is that this three-layer structure actually accelerates the deployment. Every new use case has a clear path through approval and a governance architecture to plug into. The absence of governance doesn&#8217;t speed up AI adoption. It creates a risk backlog that eventually forces a stop and audit movement far more disruptive than building the governance muscle. Megan: That&#8217;s such an interesting point. Thank you so much for that. And we&#8217;ve covered a lot of ground, so to close with a future forward look, we&#8217;ve spoken today about the proliferation of AI tools that are now on the market, many designed to transform enterprise-level operations. I wonder, what do you see on the horizon, Thorsten, that you think could be a real game-changer? Thorsten: I think what we will see very soon, and we talked about this briefly, is that we are heading into a period of sustained, rapid AI adoption, where assistance and agents will operate as digital coworkers. They will be embedded in our organizations like employees today, and they will be embedded into processes as people perform tasks, as we speak. Now, as this happens, the Center of Gravity will shift more and more from a monolithic application layer to an agentic value layer that orchestrates work across systems and across different landscapes, which need to be orchestrated very well. I think what we also will see, and this will be likely, at least in terms of scale, I believe a game-changer, is that the delivery will become industrialized. When you think about agent factories and church services that really design, test, and govern agents at scale, or you can say agentic frameworks at scale, and I think we will see an evolution of commercial models, which are today more consumption-based towards really value and outcome-based agreements, which are then tied to clear business KPIs. On the technology front, I think there&#8217;s still so much movement on the LLM landscape, new architectures, training methods. I think we&#8217;ll bring down, significantly, the total cost of ownership, while also control and the viability will be improved. I think there&#8217;s an awareness which the recent examples in the market show, and then I think the innovation will be playable. And I think the big question is, from that perspective, which role is China going to play in a global context, and also how those models are really embedded. Last but not least, most importantly, even I think ontology and customer-specific knowledge graphs will become first-class assets, and I think this will be the key differentiation in the future, because they will lead in code process, semantics, policies, what Satinder talked about, and data relationships. And they are the blueprint for secure high-performing enterprise agent architectures in the future. Megan: Which is, of course, what we&#8217;re aiming for. And how about you, Satinder? What would you flag as a really exciting area of development? Satinder: Sure, Megan. I think what excites me most is the shift from AI as productivity tool to AI as a decision-making partner. The most important evolution Thorsten&#8217;s architecture makes possible. For decades, enterprise systems have told us what happened. The next generation helps leader understand what is happening now, what will happen next, what actions to take. The scenario I keep coming back to, a CFO starting a day with an agent that continuously analyzes signals across finance, supply chain, procurement, workforce data, proactively surfacing the three issues that are most likely to impact the quarter, with recommended actions, financial impact quantified. That&#8217;s not a dashboard. That&#8217;s a fundamentally different decision model. Through Infosys Topaz, we are helping clients move forward an AI-first enterprise, one that can sense, learn, decide, adapt continuously across the different domains. What also excites me is the pace of AI evolution. In past technology waves, constraints were stable. You identify a limitation and architect around it for years. AI is different. Use cases that appear constrained at program start are often resolved before go live. SAP&#8217;s prior model transformed structured data reasoning once a clear LLM gap. Decision intelligence is arriving faster than most organization are planning for. The winning strategy is to design for where AI will be 18 months from now, flexible architecture, trusted data foundation, governance that absorbs innovation as it arrives. Organizations that do this compound value at each new generation of capabilities becomes available. So, the next frontier isn&#8217;t that AI can do more work. It&#8217;s that AI that understands your business well enough to help you make better decision. And that&#8217;s where the greatest opportunity for SAP, Infosys, and our clients lies, convergence of systems of record with systems of intelligence. Megan: Fantastic. Certainly, lots on the horizon to look forward to. Thank you both so much for joining us today. That was Thorsten Leiduck, SVP and global head of SAP Business AI Platform Ecosystem and Satinder Pal Singh, Associate VP for North America at SAP Business AI Platform and SAP AI Strategy, whom I spoke with from Brighton in England. That&#8217;s it for this episode of Business Lab. I&#8217;m your host, Megan Tatum. I&#8217;m a contributing editor and host for Insights, the custom publishing division of MIT Technology Review. We were founded in 1899 at the Massachusetts Institute of Technology, and you can find us in print, on the web, and at events each year around the world. For more information about us and the show, please check out our website, thetechnologyreview.com. This show is available wherever you get your podcasts. And if you enjoyed this episode, we hope you&#8217;ll take a moment to rate and review us. Business Lab is a production of MIT Technology Review, and this episode was produced by Giro Studios. Thank you so much for listening. Goodbye. This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
-      "tags": [
-        "智能体",
-        "模型"
-      ],
-      "score": 87
-    },
-    {
-      "title": "开源运动希望黄仁勋回归",
-      "originalTitle": "The open-source movement wants Jensen Huang back",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/16/1148624/the-open-source-movement-wants-jensen-huang-back/",
-      "date": "2026-11-16T18:38:47.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：算力芯片相关动态",
-      "fullContent": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。 如需第一时间在您的收件箱中收到此类报道，请在此处订阅。 周五，一份要求恢复黄仁勋担任英伟达首席执行官的请愿书开始在社交媒体上流传，到周一，请愿书上列出了一些知名签名人，包括埃隆·马斯克和几位有影响力的英伟达研究人员。 但仔细梳理一下这11.5万多个名字，您就会发现，黄仁勋的支持者中有一个庞大的派系——来自AI模型共享平台Hugging Face的高层，以及风险投资公司Andreessen Horowitz和红杉资本——他们都来自科技界的某个特定群体。 这些名字在开源人工智能的发展中有着既得利益，与ChatGPT或Claude不同，这些模型可以下载并独立于大型科技公司运行。 这种模式的支持者表示，如果将人工智能集中在少数几家实力雄厚的公司手中，其他人就会陷入更加不利的境地（如果不是有这么多开源倡导者同时也是风险投资家，他们会在初创公司能够利用更便宜的人工智能而无需向大型科技公司付费时从中获利，那么这种担忧在左翼人工智能行业批评者中听起来就不会显得格格不入）。 黄仁勋已成为向政策制定者捍卫开源事业的领军人物，以应对人们的担忧，即此类模型没有安全防护措施，并将人工智能的领导地位拱手让给中国，而最强大、最受欢迎的开源模型正是诞生于中国。 他们现在希望这位最有影响力的代言人重返岗位。 但威胁到他（以及英伟达）作为开源人工智能倡导者的信誉的，不仅仅是黄仁勋的婚外情。 一项针对中国使用英伟达芯片的初创企业的新研究，以及美国商务部周一宣布的一项新规定，可能会对该运动的声誉及其技术进步造成打击。 周四，也就是黄辞职的那天，前OpenAI研究员Will DePue在网上发布了研究结果，表明中国的人工智能公司获得英伟达先进的Blackwell芯片的渠道比此前估计的要多得多。 中国被禁止使用英伟达最尖端的芯片，以帮助保护美国在人工智能领域的领先地位。 目前尚不清楚他们是如何获得这些芯片的。 DePue声称，这些结果已得到OpenAI和Anthropic高级研究人员的验证，但独立分析尚未证实这些结果。 （DePue未回复采访请求。 英伟达未立即回应置评请求。 )调查结果并未证实英伟达帮助中国公司获得芯片，而且众所周知，芯片走私这一更广泛的问题早已超出英伟达的控制范围。 但这些调查结果暗示，英伟达可能从中国人工智能初创企业的崛起中获益，而美国公司越来越多地使用这些初创企业的模型，而不是国内的替代产品，这确实让黄仁勋陷入了尴尬的境地。 他一直倡导将开源人工智能作为加强美国技术领先地位的一种方式。 去年12月，他在一次关于帮助美国在与中国的AI竞赛中取胜的演讲中表示：“如果没有开源，初创企业就无法蓬勃发展，大学研究人员就无法开展研究，你就无法教授AI，科学家就无法使用AI。” 这也让黄仁勋复职的希望更加渺茫。",
-      "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable signatories, including Elon Musk and several influential Nvidia&#8230;",
-      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable signatories, including Elon Musk and several influential Nvidia researchers. But comb through the more than 115,000 names and you’ll notice a significant faction of Huang’s supporters—higher-ups from Hugging Face, a hub for sharing AI models, and venture capital firms Andreessen Horowitz and Sequoia Capital—come from a particular slice of the tech world. These names have a vested interest in the development of open-source AI, models that, unlike ChatGPT or Claude, can be downloaded and run independent of large tech companies. Supporters of such models say that concentrating AI in the hands of a few powerful companies will leave everyone else worse off (a concern that wouldn’t sound out of place among the AI industry&#8217;s critics on the left, if so many open-source advocates weren’t also venture capitalists who stand to profit when startups can build on cheaper AI without paying Big Tech). Huang had become a sort of ringleader for those who defend open source to policymakers against concerns that such models come with no guardrails and cede AI leadership to China, where the most powerful and popular open-source models are created. They now want their most influential voice returned to his post.&nbsp; But it’s not just Huang’s extramarital affairs that threaten his (and Nvidia’s) credibility as an advocate for open-source AI. New research into China’s startups using Nvidia’s chips, and a new rule from the US Department of Commerce announced Monday, could deal a blow to both the movement’s reputation and its technical progress.&nbsp; On Thursday, the day Huang resigned, ex-OpenAI researcher Will DePue published findings online suggesting that China’s AI companies had far more access to Nvidia’s advanced Blackwell chips than previously estimated. China is banned from accessing Nvidia’s most cutting-edge chips to help protect America’s AI lead. It’s unclear how they would have gained access to the chips. DePue claims the results were verified by senior researchers at OpenAI and Anthropic, but an independent analysis has not confirmed the results. (DePue did not respond to a request for an interview. Nvidia did not immediately respond to a request for comment.) The findings do not establish that Nvidia helped Chinese companies obtain the chips, and the broader problem of chip smuggling was already known to extend well beyond Nvidia’s control. But in suggesting that Nvidia may have profited from the rise of Chinese AI startups, whose models are increasingly being used by American companies instead of domestic alternatives, the findings do leave Huang in an awkward position. He has championed open-source AI as a way to strengthen American technological leadership. “Without open source, startups can’t thrive, university researchers can’t do research, you can’t teach AI, scientists can’t use AI,” he said last December during a talk about helping the US win the AI race against China. It also makes the idea of reinstating Huang even more of a long shot. US Treasury Secretary Scott Bessent even said last week that Nvidia should not consider someone from inside the company to replace him. The new findings lower Huang’s chances further. What happens next? Nvidia announced in September it would acquire Hugging Face for nearly $13 billion. Its support for open source also serves a straightforward financial interest: The more businesses that build their own models instead of forking over money to Anthropic and OpenAI, the more chips Nvidia can sell.&nbsp; But a new rule from the US Department of Commerce could mean the models popular on Hugging Face will soon stop getting smarter. The rule aims to prevent Chinese companies from training models on Nvidia chips that they can’t own directly, but that they can access remotely in data centers in countries like Malaysia—a workaround that has helped China’s open-source models get so good. The open-source world rallied around Huang because of his influence on policymakers. That was important, since the rise of China’s open-source models has splintered some in Trump’s orbit. If Huang is out, who is next?",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 70
-    },
-    {
-      "title": "尽管业内公开质疑其可行性，但英伟达私下确认它可以追踪芯片以打击走私。",
-      "originalTitle": "Nvidia privately confirmed it could track chips to fight smuggling, even as industry publicly questioned feasibility",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/",
-      "date": "2026-11-12T20:16:24.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：算力芯片相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：算力芯片相关动态”。它主要涉及算力芯片方向，热度评分为 87。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat who serves on the Committee on&#8230;",
-      "rawFullText": "Representatives from Nvidia told Illinois representative Bill Foster that it would be technically possible to implement the anti-smuggling measures called for in the Chip Security Act, Foster told MIT Technology Review in an interview on Thursday, even while an industry group claimed they were “potentially infeasible.” Foster, a Democrat who serves on the Committee on Science, Space, and Technology, is a cosponsor of the act, which would introduce geotracking requirements to verify the location of advanced AI chips in order to prevent their smuggling to China. It is one of three chip-security bills under consideration for inclusion in the Senate’s National Defense Authorization Act, each of which is drawing renewed attention after Nvidia CEO Jensen Huang’s resignation and reported affair with an alleged Chinese spy. When the Chip Security Act was introduced, in May 2025, lawmakers said the technology to implement it existed, something Nvidia has not publicly confirmed. In March 2026, the Semiconductor Industry Association, of which Nvidia is a member, explicitly opposed the bill and wrote that its mandates for chip tracking were “new, untested, and potentially infeasible.” But privately, Nvidia representatives working with Foster told the lawmaker that the company could implement them. “They never put anything in writing,” Foster says, but during technical discussions on the possibility of such safeguards, their reaction was “yeah, of course we can do this.” This private acknowledgment to Foster goes further than anything Nvidia has previously made public. Other technology Nvidia has built for its customers suggests that the company can indeed offer accurate tracking of its chips’ locations. In December 2025, for example, it announced a new tool called Fleet Intelligence that would allow customers to monitor how its advanced chips were performing across different data center locations. In doing so, the tool could indicate which country chips were in, Nvidia confirmed to Reuters, but the company would not elaborate on whether this technology could be used to prevent smuggling. Nvidia did not respond to requests for comment or confirmation of Foster’s characterization. In early October, when lawmakers were reportedly increasingly concerned about Nvidia’s role in smuggling, MIT Technology Review asked the company if Fleet Intelligence could be used to prevent the practice. It declined to answer directly, instead sending a statement: “Governments and media have found insignificant diversion of controlled US products—a drop in the bucket compared to the ocean of domestic compute China already has.” The recent fallout at Nvidia involves a number of people and companies alleged to be involved in chip smuggling. Alice Huang, with whom Jensen Huang reportedly had an affair, runs Megaspeed, a Singaporean firm now under investigation for smuggling advanced GPUs to China. A US Commerce Department inquiry into the company was reportedly halted after invention by Nvidia. Megaspeed reportedly bought chips from Supermicro, a company that packages Nvidia’s chips onto servers.&nbsp; The Chip Security Act as drafted would require a mechanism to track the locations of chips, either by inspections of facilities, attestations by companies, or ping-based location mechanisms. The ping-based technique, the hardest option to circumvent, would require the GPU to send a signal of its location when it comes online. In September, the Center for Security and Emerging Technology found it would be the most cost-effective option. Foster said he did not ask Nvidia’s representatives why they weren’t voluntarily adopting such chip-tracking tools if they could technically do so. But if the requirements of the bill pass as part of the Senate’s National Defense Authorization Act, the new tracking mechanisms would only tell investigators where the chips are, not offer a way to disconnect them if it’s revealed they have been smuggled. Foster told MIT Technology Review he intends to introduce new, stricter legislation in the new year that would offer a workaround. The new rule would require licenses to operate advanced GPUs, and before a GPU could connect, its valid license would need to be verified.&nbsp;&nbsp; In the meantime, the controversy at Nvidia, Foster says, has fueled support among his colleagues for the rules in the bill: “There will be a lot of political pressure, in the wake of everything that’s happened, on the companies to actually do a very good job of the geographic validation of where the chip actually is.”",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 76
+      "score": 62
     }
   ]
 }
