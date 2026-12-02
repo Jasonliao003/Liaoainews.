@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:38:10.686Z",
+  "updatedAt": "2026-12-02T18:04:10.995Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,119 +19,162 @@
   ],
   "articles": [
     {
-      "title": "Trident：用于保护动态智能体AI系统的三LLM架构",
-      "originalTitle": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.35150",
-      "date": "2026-12-01T05:00:00.000Z",
-      "summary": "这条新闻与智能体、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、评测相关动态",
-      "fullContent": "arXiv:2611. 35150v1 公告类型：新摘要：人工智能代理无处不在，并且构成了许多系统的核心部分，从软件开发到自动驾驶汽车均是如此。 它们对于依赖数据的任务最为有用，在这种任务中，外部不受信任的数据可以合法地决定它们的下一步行动。 然而，间接提示注入攻击正是利用了这种依赖性。 现有的系统级防御措施通过规划限制、信息流控制、工具策略和人工审批来限制这些攻击。 本文介绍了TRIDENT，这是一个安全的人工智能体框架，支持依赖数据的重新规划，同时能够证明地限制不受信任的数据对规划的影响程度，并确保其安全策略仅来自受信任的输入。 TRIDENT将代理拆分为三个LLM：一个从不读取未经信任的原始文本的规划器-LLM，一个读取未经信任的原始文本但没有权限的数据-LLM，以及一个编写策略的策略-LLM。 一个参考监控器以确定性方式检查每个LLM的输出。 监视器仅通过有限范围的答案和反馈，让规划器从不可信数据中学习，并根据影响预算 $\\beta$ 和反馈预算 $\\sigma$ 对其进行计量。 对于固定的可信输入和随机性，攻击者最多可以在 $2^{\\beta+\\sigma}$ 个可观察的轨迹中进行选择，并且每次执行的调用都能通过根策略。 我们在安全模型的Lean形式化中证明了这两项保证，并对证明进行了机器检查。 我们还在AgentDojo和ReplanInject（一种新的任务基准，其计划取决于注入的内容）上使用四个模型对TRIDENT进行了评估，并针对自适应攻击对其进行了测试。 在ReplanInject上，TRIDENT完成了54\\%至74\\%的受攻击任务，平均完成量高于我们评估的任何其他防御措施，并且在有人工干预的情况下，所有经测试的攻击均未成功。",
-      "originalSummary": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted inputs and randomness, the attacker can select among at most $2^{\\beta+\\sigma}$ observable traces, and every executed call passes the root policy. We prove both guarantees and machine-check the proofs in a Lean formalization of the security model. We also evaluate TRIDENT with four models on AgentDojo and on ReplanInject, a new benchmark of tasks whose plans depend on the injected content, and we test it against adaptive attacks. On ReplanInject, TRIDENT completes 54\\% to 74\\% of tasks under attack, more on average than any other defense we evaluate, and with a human in the loop, no tested attack succeeds.",
-      "rawFullText": "",
-      "tags": [
-        "智能体",
-        "评测",
-        "论文"
-      ],
-      "score": 99
-    },
-    {
-      "title": "跨大型语言模型的字母顺序类比推理",
-      "originalTitle": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.35158",
-      "date": "2026-12-01T05:00:00.000Z",
-      "summary": "这条新闻与大模型、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、推理相关动态",
-      "fullContent": "arXiv:2611. 35158v1 公告类型：新摘要：大型语言模型在类比推理方面的最新进展引发了一个问题，即这些能力是否跨越模型系列，还是仅限于特定模型。 本文对五种前沿模型在乱序字母表中的反事实字母字符串类比进行了评估，该字母表涵盖了两种间隔大小的六项转换任务，每个模型配置有1200个问题。 在所评估的设置下，高推理力度的 GPT-5.4 在两个间隔上均实现了最高的总体准确率（99.17% 和 97.33%），其次是 Kimi-K3、DeepSeek-V4-Pro、Qwen3. 8-27B 和 GLM-5. 3. 随着间隔大小的增加，总体排名保持稳定，但性能下降的幅度差异很大：GLM-5. 3 从 58. 67% 下降至 29. 50%，低于此前报告的间隔 2 人类基线 51. 5%。 任务级结果表明，序列校正是多个模型中反复出现的难题。 对GPT-5.4推理工作量设置的比较进一步表明了对推理配置的敏感性，而各提供商的推理延迟越长，并不总是对应于更高的准确性。 这些发现为所测试配置下的类比推理建立了一个比较基准，并促使人们使用匹配的推理预算进行进一步评估。",
-      "originalSummary": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per model configuration. Under the evaluated settings, GPT-5.4 at high reasoning effort achieves the highest overall accuracy at both intervals (99.17% and 97.33%), followed by Kimi-K3, DeepSeek-V4-Pro, Qwen3.8-27B, and GLM-5.3. The overall ranking remains stable as interval size increases, but performance declines vary substantially: GLM-5.3 falls from 58.67% to 29.50%, which is below the previously reported interval-2 human baseline of 51.5%. Task-level results highlight sequence correction as a recurring difficulty across several models. Comparisons across GPT-5.4 reasoning-effort settings further demonstrate sensitivity to inference configuration, while longer inference latency across providers does not consistently correspond to higher accuracy. These findings establish a comparative baseline for analogical reasoning under the tested configurations and motivate further evaluation with matched inference budgets.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "推理",
-        "论文"
-      ],
-      "score": 99
-    },
-    {
-      "title": "AI法官：以大型语言模型为法官的案例研究",
-      "originalTitle": "Judge AI: A Case-Study of Large Language Models as Judges",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.35187",
-      "date": "2026-12-01T05:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、公司动态相关动态",
-      "fullContent": "arXiv:2611. 35187v1 公告类型：新摘要：大型语言模型（LLM）能否取代人类法官？ 我们复制了此前对31名美国联邦法官进行的2 x 2因子实验，以评估OpenAI的GPT-4o的司法能力。 该实验涉及一起国际战争罪案件的模拟上诉，其中有两个变量被改变：对被告的同情描绘程度以及下级法院的裁决与先例的一致性。 我们发现，GPT-4o是一位称职的法官，能够正确地适用判例。 GPT-4o 不考虑同情心这一非法不相关因素，这与同一实验中作为受试者的学生类似，但与受同情心影响的专业评委相反。",
-      "originalSummary": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy.",
+      "title": "OpenAI 为 ChatGPT Plus 推出了 Dots 代理",
+      "originalTitle": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "date": "2026-12-02T14:35:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
+      "fullContent": "该公司表示，欧洲经济区（EEA）、英国和瑞士的用户也将能够使用Dots。 Dots有自己的虚拟计算机，可以通过它来获取和执行任务。 该助手会利用您之前与ChatGPT和Codex的对话语境来记住您的偏好。 该智能体可以使用超过10,000个插件，包括Slack、Google Drive、Gmail、OpenTable、Figma、Atlassian和Instacart，甚至还可以使用这些服务的数据。 例如，Dots可以为您预订餐桌、订购生鲜杂货，或代您就特定主题起草电子邮件。 它还可以监控页面或账户，以标记更新、日程安排的变化；收集客户反馈，或留意价格下调。 该公司表示，Dots很快将拥有自己的电子邮件地址，这样它们就可以在对话线程中管理日程安排、阅读用户转发的电子邮件，或者加入会议并主动回答问题。 值得注意的是，ChatGPT 已经具备会议录制功能，但 OpenAI 希望通过 Dots 在会议中提供实时协助，而不仅仅是提供摘要和会后见解。 OpenAI 还正在移动端推出全新的 ChatGPT 体验（此前处于测试阶段），其中包含一个用于 Dots 的新选项卡，以及将功能固定到选项卡栏的功能。 我们还在为ChatGPT打造全新的移动端体验！ 您可以更轻松地找到自己喜爱的功能，并探索ChatGPT的各种用途。 我们首先面向拥有Dot或有资格创建Dot的Pro用户推出。 您的Dot将拥有自己的选项卡，您可以将Codex…… https://t. co/hdCXKT7GCf pic. twitter. com/F3JNQtTYVf OpenAI 仍将向 Dots 发送短信的功能限制在美国、加拿大和墨西哥的部分 Pro 用户使用。 当您通过我们文章中的链接进行购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。 Ivan在TechCrunch报道全球消费科技的发展动态。 他常驻印度，曾就职于《赫芬顿邮报》和《The Next Web》等媒体。 您可以发送电子邮件至[email protected] ，或通过Signal上的ivan.42发送加密消息，与Ivan联系或核实其联系信息。 AWS首次将Anthropic Claude提供为本地部署版本 Julie Bort",
+      "originalSummary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots",
       "rawFullText": "",
       "tags": [
         "大模型",
         "公司动态",
-        "模型"
+        "智能体"
       ],
       "score": 99
     },
     {
-      "title": "ForecastBench-Sim：预测模拟世界",
-      "originalTitle": "ForecastBench-Sim: Forecasting Simulated Worlds",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.35160",
-      "date": "2026-12-01T05:00:00.000Z",
-      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
-      "fullContent": "arXiv:2611. 35160v1 公告类型：新摘要：预测复杂系统的演变方式是不确定性条件下推理的最常见测试之一，也是最难进行基准测试的测试之一。 现实世界的预测基准通常解决速度较慢，并且在预测罕见或反事实事件的准确性方面提供的证据很少。 我们推出了ForecastBench-Sim，这是一个预测基准，要求模型预测模拟世界的结果。 我们生成了有关罕见事件、条件性结果以及对因果干预的反应的问题。 在24个模型、3次模拟和9项不同任务中，模型得分与模型能力的通用衡量指标密切相关（Spearman秩相关系数 = 0. 86，95% CI [0. 69, 0. 93])。ForecastBench-Sim提供的任务其问题集可以刷新、难度各异并可立即评分。 我们讨论了防止饱和和避免基准操纵的潜在机制，重点关注我们的框架对于新出现问题的可自动化扩展性。",
-      "originalSummary": "arXiv:2611.35160v1 Announce Type: new Abstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasting rare or counterfactual events. We introduce ForecastBench-Sim, a forecasting benchmark that asks models to forecast the outcomes of simulated worlds. We generate questions about rare events, conditional outcomes, and responses to causal interventions. Across 24 models, three simulations, and nine distinct tasks, model scores closely track general measures of model capabilities (Spearman's rho = 0.86, 95% CI [0.69, 0.93]). ForecastBench-Sim provides tasks whose question sets can be refreshed, varied in difficulty, and immediately scored. We discuss potential mechanisms to prevent saturation and avoid benchmark gaming, focusing on the automatable extensibility of our framework to new unseen questions.",
-      "rawFullText": "",
-      "tags": [
-        "推理",
-        "评测",
-        "模型"
-      ],
-      "score": 92
-    },
-    {
-      "title": "硅谷形式主义：规则、标准和评判人工智能",
-      "originalTitle": "Silicon Formalism: Rules, Standards, and Judge AI",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2611.35183",
-      "date": "2026-12-01T05:00:00.000Z",
-      "summary": "这条新闻与大模型、论文相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、论文相关动态",
-      "fullContent": "arXiv:2611. 35183v1 公告类型：新文 摘要：本文复制了一项最初针对 61 名美国联邦法官进行的司法实验，但这次由 GPT-5 担任决策者。 该实验涉及一起假设的汽车事故案件中的法律选择争议，其中有三个变量受到操控：（1）适用的原则是规则还是标准；（2）原告或被告是否被描绘得更具同情心；（3）事故发生地，这会影响不同州法律选择规则下的法律结果。 与我们之前的工作一致，我们发现，根据实验设计，LLM得出法律上正确结果的频率明显高于人类法官。 事实上，LLM根本没有出错。",
-      "originalSummary": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affects the legal outcome under different states' choice-of-law rules. Consistent with our prior work, we find that the LLM adheres to the legally correct outcome, as determined by the experimental design, significantly more often than human judges. In fact, the LLM makes no errors at all.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "论文"
-      ],
-      "score": 89
-    },
-    {
-      "title": "OpenAI响应了Anthropic关于放缓人工智能发展的呼吁，但未提及具体细节",
-      "originalTitle": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "date": "2026-11-30T21:17:40.000Z",
-      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态相关动态",
-      "fullContent": "在Anthropic的Dario Amodei提出规范人工智能发展的法律建议几小时后，OpenAI的Sam Altman和Greg Brockman呼吁对超级智能施加限制，但没有提出政府的作用或执法措施。",
-      "originalSummary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态"
-      ],
-      "score": 99
-    },
-    {
-      "title": "OpenAI以涉嫌窃取商业秘密为由对苹果公司提起反诉",
-      "originalTitle": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "title": "OpenAI 刚刚将 Dots 的费用下调了每月 80 美元",
+      "originalTitle": "OpenAI just dropped the cost of Dots by $80 a month",
       "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "date": "2026-11-30T19:14:07.000Z",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "date": "2026-12-02T14:30:00.000Z",
       "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "我想我们以前听说过这件事。 | 图片：Cath Virginia / The Verge，Getty Images几个月前，苹果公司起诉OpenAI涉嫌窃取商业秘密，现在OpenAI作出了回应，声称苹果公司通过OpenAI的一名前员工窃取了机密信息。 在周五于加利福尼亚州提起的回应诉讼中，ChatGPT的制造商还指控苹果公司阻碍竞争，以“威胁和胁迫”的方式破坏与供应商的关系，并采用不公平的人事政策来阻止员工跳槽。 7月，苹果指控称，加入OpenAI的前工程师窃取了苹果的商业秘密，以推进OpenAI首款人工智能硬件设备的计划。 两家公司就这些指控一直针锋相对……在The Verge上阅读全文。",
-      "originalSummary": "Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair [&#8230;]",
-      "rawFullText": "I think we’ve heard this one before. | Image: Cath Virginia / The Verge, Getty Images Apple sued OpenAI for allegedly stealing trade secrets a few months ago, and now OpenAI has responded, claiming that Apple stole confidential information through a former OpenAI employee. In the countersuit filed in California on Friday, the ChatGPT maker also accused Apple of hindering competition, undermining supplier relationships with \"threats and coercion,\" and using unfair staffing policies to prevent employees from jumping ship. In July Apple alleged that former engineers who joined OpenAI stole Apple's trade secrets to advance plans for OpenAI's first AI hardware device. The two companies have traded blows over the accusations ever … Read the full story at The Verge.",
+      "fullContent": "OpenAI的Dots即将推出全新活动跟踪器的屏幕截图。 OpenAI宣布，从今天开始，OpenAI的Dots AI代理将面向ChatGPT每月20美元的Plus会员提供。 OpenAI最初于9月推出了Dots，但它们最初仅在ChatGPT Pro（每月100美元起）以及Business Premium和Enterprise用户中提供。 Dots也即将登陆欧洲经济区、英国和瑞士，ChatGPT移动应用程序也将进行重新设计，帮助您更轻松地使用Dots。 Dots是个人人工智能助手，旨在成为始终在线的代理，您可以将任务交给它们。 我的同事Allison Johnson在Dots发布后不久就进行了测试，她说……请在The Verge上阅读完整报道。",
+      "originalSummary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the [&#8230;]",
+      "rawFullText": "Screenshots of the new activity tracker coming to OpenAI’s Dots. OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced . OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the UK, and Switzerland, and the ChatGPT mobile app is getting a redesign to help you access Dots more easily. Dots are personal AI assistants that are designed to be always-on agents that you can hand tasks over to. My colleague Allison Johnson, who tested Dots shortly after they were released, said … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "公司动态",
+        "智能体"
+      ],
+      "score": 99
+    },
+    {
+      "title": "AWS 首次将 Anthropic Claude 推向本地部署",
+      "originalTitle": "AWS is making Anthropic Claude available on-premises for the first time",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "date": "2026-12-02T14:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
+      "fullContent": "亚马逊网络服务(AWS)及其紧密合作伙伴Anthropic周二在AWS re:Invent大会上宣布，企业客户将首次能够在自己的数据中心运行Claude。 这项新的本地部署产品将通过AWS的AI Factories服务及其AI管理服务Bedrock提供。 AI Factories就是曾经被称为私有云的东西。 它提供一个完全托管的 AWS AI 系统和支持性基础设施，在客户自己的数据中心运行。 它包括 AWS 自行开发的 Trainium AI 芯片和/或 Nvidia GPU，以及联网、存储、数据库和其他 AWS 服务，否则客户将在云中运行这些服务。 在最安全、最敏感领域工作的组织仍然可以访问 AWS 云服务，而无需共享物理基础设施。 客户提供电力和数据中心空间；Amazon 提供并管理其余部分。 现在，可以通过 AI 工厂和 Bedrock 访问 Claude。 AWS和Anthropic还宣布推出一项名为Claude Managed Agents for Amazon Bedrock的服务，该服务使企业能够在自己的AWS基础设施中在Claude上运行代理。 这些系统依赖于亚马逊自研硬件的新版本，名为Nitro v7。 此版本的Nitro对工作负载进行了隔离，因此模型提供商或AWS无法访问企业的任何数据，包括提示、输出或文件上传。 这意味着亚马逊和Anthropic都不能收集通常所说的“上下文残留数据”，并将其用于自身需求，例如训练新模型或创建新的竞争产品。 亚马逊表示，Nitro v7是Anthropic首次允许将Claude部署到本地环境的一个原因。 Anthropic可能还会因另一个原因而从此次合作中受益。 企业正越来越多地根据自身需求采用开放权重模型，他们可以在自己的硬件上运行这些模型，无需依赖专有的人工智能实验室。 通过AI工厂提供Claude，Anthropic将这款AI模型带到了作为封闭式专有模型无法进入的地方：一些规模最大、监管最严的组织的数据中心。 如果您通过我们文章中的链接进行购买，我们可能会赚取少量佣金。 这不影响我们的编辑独立性。 AWS首次将Anthropic Claude提供为本地部署版本Julie BortColossal Biosciences在其复活灭绝物种项目中展示了两只新的恐狼幼崽Dominic-Madori DavisOpenAI的最新模型破解了一个历史谜团。 这对未来是一个警告。 Tim Fernholz SpaceX否认伊朗军方使用Starlink对抗美国Anthony Ha Rocket是Lovable和Replit的印度竞争对手，正在关闭Jagmeet Singh",
+      "originalSummary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.",
+      "rawFullText": "",
       "tags": [
         "大模型",
         "公司动态"
       ],
       "score": 99
+    },
+    {
+      "title": "红杉资本、Index Ventures和Bessemer Venture Partners支持Ora的7500万美元投资，旨在使网络为AI代理做好准备",
+      "originalTitle": "Sequoia, Index, and Bessemer back Ora&#8217;s $75M bet to make the web ready for AI agents",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "date": "2026-12-02T13:00:00.000Z",
+      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、智能体相关动态",
+      "fullContent": "随着硅谷竞相打造能力更强的人工智能代理，互联网本身也需要做出调整，以便让这些代理能够代表用户完成任务。 总部位于旧金山的初创公司Ora已悄然亮相，获得了包括红杉资本、Index Ventures和Bessemer Venture Partners在内的一流投资者的7500万美元融资，以应对这一挑战。 这笔融资包括由红杉资本和Index领投的种子轮融资，以及由Bessemer领投的A轮融资，两家现有投资者都在后者中加倍投资。 包括Andrew Ng、Marc Benioff、Dharmesh Shah、Aravind Srinivas和Guillermo Rauch在内的知名企业家也参与了投资。 联合创始人兼首席执行官Assaf Elovic（上图右）在接受采访时表示，Ora在获得投资后的估值为4.35亿美元。 几十年来，在线服务的设计一直围绕着人们如何浏览、发现产品和下单购买。 然而，AI 代理正日益承担起这些任务，但它们通常必须通过打开浏览器、点击按钮和浏览网页来模仿人类行为。 即使代理完全知道用户想要什么，这些额外的步骤也会使相对简单的任务变得缓慢、昂贵且不可靠。 Elovic将这种低效率称为“代理税”。他向TechCrunch表示，代理消耗大量计算能力和token（AI模型处理的数据单位），仅仅是为了像人类一样执行任务。 他援引内部研究称，Ora发现，浏览专为人类设计的网站的智能体消耗的token数量，可能是使用专为智能体优化的网站的智能体的45倍。 Ora 希望鼓励企业通过在其网站上部署 AI 代理来解决这一问题，以识别他们在哪些方面难以获取信息或完成任务。 然后，它使这些企业能够针对智能体调整现有服务，而无需重建网站。 这家初创公司还监控传入的代理流量，并随着人工智能模型和协议的演进，自动改善代理的体验。 “十年来，我一直痴迷于如何让机器对人有用。”Elovic 表示。 “Ora 首次审视了这个等式的另一面。” 企业可以将自己的网站地址输入Ora的在线工具，根据AI代理使用其服务的表现获得一个评分，并获得有关需要改进之处的反馈。 对于企业客户，Ora 还根据他们的目标提供基准，例如增加注册人数或帮助代理更快地找到准确信息。 Elovic 在 Tavily 亲眼目睹了这一问题。Tavily 是他共同创立的一款面向 AI 代理的搜索引擎，Nebius 于 2 月收购了该公司。 虽然Tavily帮助代理在网上查找信息，但他们往往难以使用所发现的服务。 今年5月，Elovic与Liad Yosef（上图左）共同创立了Ora。Liad Yosef曾负责Shopify的代理式商务业务，并共同创建了MCP Apps，这是一个开放标准，使企业能够在AI助手内提供互动体验。 Yosef还是模型上下文协议（MCP）指导委员会的成员，并担任万维网联盟（W3C）Agen...",
+      "originalSummary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "智能体"
+      ],
+      "score": 99
+    },
+    {
+      "title": "在 ChatGPT 中为更多人提供点数",
+      "originalTitle": "Bringing dots to more people in ChatGPT",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "date": "2026-12-02T00:00:00.000Z",
+      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型相关动态",
+      "fullContent": "现在，使用 ChatGPT Plus，您将拥有一位能力出众、积极主动的助手。 我们将向全球的 ChatGPT Plus 用户推出 Dots，并将各套餐的提供范围扩展至欧洲经济区（EEA）、英国和瑞士。 Dots现已在全球范围内在Plus、Pro、Business Standard和Business Premium套餐中提供，并在ChatGPT Enterprise中默认启用。 Dots 是能力出众、主动积极的个人助理，可以承担持续性的职责。 他们会了解您关心什么，按照您的方式办事，并在您开口之前想办法提供帮助。 发现您的网络账单意外上涨，为您节省开支，并寻找更优惠的方案。 留意到您几周前购买的电视正在以便宜 $300 的价格促销，查看商家的价格匹配政策，并在您批准后发起退款申请。 在各个网站上留意符合您的预算和喜好的公寓。 发现您正在组织的志愿活动中存在日程安排冲突，并帮助重新安排轮班。 帮助您搭建网站并制作发布视频，让您的副业顺利起步，然后在您的业务发展过程中持续寻找潜在客户。 在一夜之间找到有潜力的潜在客户，并帮助您量身定制推介文案、更新演示文稿、编辑简短的演示视频，以及找到可以帮助您赢得交易的合作伙伴。 标记可能扰乱产品发布的漏洞，并在发布公告前帮助修复。 通过跟踪您对每个潜在客户的承诺、标记停滞的交易以及起草从上次停下的地方继续跟进的邮件，让您的销售渠道保持运转。 您的 dot 会发现需要完成的工作并帮助您处理，让您可以专注于对您而言重要的事情。",
+      "originalSummary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "rawFullText": "",
+      "tags": [
+        "大模型"
+      ],
+      "score": 96
+    },
+    {
+      "title": "Muse Charm将于本周发布，并将于今天开售",
+      "originalTitle": "Muse Charm launches this week, and it’s going on sale today",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "date": "2026-12-01T17:34:13.000Z",
+      "summary": "这条新闻与智能体、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体、产品发布相关动态",
+      "fullContent": "Meta已透露，其Muse Charm AI小工具售价为299美元，您现在就可以向您的Muse AI代理下单购买。 据彭博社报道，该设备将于周四在Meta的商店上架。 Muse Charm是一款带屏幕的小型设备，看起来有点像一款以人工智能为核心的电子宠物。 其设计理念是，您可以使用这款小工具与您的Muse AI代理聊天，而无需拿出手机、在应用程序或浏览器中输入聊天内容，或使用智能眼镜。 Muse Charm兼容iPhone和Android。 不过，Muse Charm 附赠 12 个月的 Verizon 5G 服务，无需额外付费，因此您可以在远离……时使用它。在 The Verge 上阅读完整报道。",
+      "originalSummary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea [&#8230;]",
+      "rawFullText": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg . The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea is that you use the gadget to chat with your Muse AI agent instead of having to pull out your phone, type chats into an app or browser, or use smart glasses. The Muse Charm is compatible with iPhone and Android. However, the Muse Charm comes with 12 months of Verizon 5G service at no extra charge so that you can use it while away from your … Read the full story at The Verge.",
+      "tags": [
+        "智能体",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "SpaceX计划每年将价值190亿美元的芯片送入太空",
+      "originalTitle": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "date": "2026-12-01T21:31:12.000Z",
+      "summary": "这条新闻与算力芯片、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片、产品发布相关动态",
+      "fullContent": "这条消息来自 TechCrunch AI，主题是“SpaceX计划每年将价值190亿美元的芯片送入太空”。它主要涉及算力芯片、产品发布方向，热度评分为 97。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
+      "rawFullText": "",
+      "tags": [
+        "算力芯片",
+        "产品发布"
+      ],
+      "score": 97
+    },
+    {
+      "title": "OpenAI：公司动态相关动态",
+      "originalTitle": "OpenAI and AWS expand partnership at re:Invent",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-01T16:30:00.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：公司动态相关动态”。它主要涉及公司动态方向，热度评分为 94。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态"
+      ],
+      "score": 94
+    },
+    {
+      "title": "MIT Technology Review：智能体相关动态",
+      "originalTitle": "Securing the enterprise with AI detection and response",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "date": "2026-12-01T13:00:00.000Z",
+      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：智能体相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：智能体相关动态”。它主要涉及智能体方向，热度评分为 93。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "rawFullText": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information. DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were focused on data leakage, intellectual property exposure, and reliable model outputs, but AI agents add a new requirement: organizations must secure systems that take actions, not merely generate answers. A single request made to an agent running on an endpoint sets off a chain of events, and most security controls see only fragments of this chain. The shift is already taking place. In McKinsey’s August 2026 survey , 40% of respondents at organizations with more than $1 billion in annual revenue reported scaling AI agents in at least one business function, up from 27% in 2025. “These agents are now computer-using agents,” says Oliver Friedrichs, general manager of AI detection and response at CrowdStrike. “They can access many of the same things and perform many of the same actions that we can as end users on Windows, Mac, and Linux operating systems.” Key findings from the report include: AI agents introduce a fundamentally different risk model because they can access data, invoke tools, and act through identities that already have access to sensitive systems, turning a single user request into a series of events that impact security and increase risk. Governance, posture management, access controls, AI firewalls, and data loss prevention set essential boundaries for what agents should be allowed to do, but enterprises must also detect, investigate, and respond to what agents actually do at runtime across endpoints, SaaS applications, and cloud platforms. AI detection and response (AIDR) enables organizations to discover AI, trace agent activity, enforce policy, and detect and respond to threats and risky actions during execution, with the endpoint as a foundational vantage point, as that’s where agents execute local processes. This endpoint telemetry can then be correlated with identity, SaaS, and cloud activity. Download the report This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
+      "tags": [
+        "智能体"
+      ],
+      "score": 93
+    },
+    {
+      "title": "MIT Technology Review：智能体相关动态",
+      "originalTitle": "Raising the stakes for enterprise networks with AI modernization",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "date": "2026-12-01T12:00:00.000Z",
+      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：智能体相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：智能体相关动态”。它主要涉及智能体方向，热度评分为 93。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+      "rawFullText": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, latency-sensitive applications, the need for on-premises or near-premises infrastructure grows. As a result, the gap between enterprise networks that are ready to support AI and those that are not is widening. As few as half of enterprises believe their current networks can handle AI’s bandwidth and latency demands, according to a recent study . DOWNLOAD THE REPORT This report explores how treating network modernization as an on-going strategy rather than a one-off project can help organizations adapt in the face of disruption and uncertainty. Key findings from the report include: AI may force companies to shift from a cloud-first approach to routing workloads. Training AI requires server-to-server data center architectures, while inference calls for low-latency connectivity close to users. Enterprises may need to fundamentally reconsider their network architecture to meet these requirements. AI inference is pushing infrastructure back on premises. Inference typically requires real-time processing and is sensitive to latency, making hosting such capabilities on distant hyperscale clouds neither economical nor practical. Inconsistent latency can lead to AI model failures, driving up queue wait times, saturating GPUs loads, and causing bottlenecks in data flows. Large enterprises may need on-premises or near-premises inference, which reverses years of cloud-first consolidation and forces new approaches to data center architecture, connectivity, and physical infrastructure. AI workloads are stressing physical network capacity in unexpected ways. The traffic increase from agentic AI, combined with inference moving on-premises, is exposing bandwidth bottlenecks in legacy underlay infrastructure. Network modernization is an ongoing project that requires a holistic approach, allowing companies to adapt with ease. A combination of strong architectural governance, reusable design templates, and retained internal expertise supports organizations in adapting to disruptive events without rebuilding their infrastructure from scratch each time. Such events could include mergers and acquisitions, changing vendors, or technology upgrades. NaaS and AI-driven observability can improve efficiency and reduce complexity in network operations. Network-as-a-service (NaaS) and AI-driven observability can offer companies benefits like faster, more flexible provisioning and lower costs. Data sovereignty and sovereign AI will create infrastructure challenges for global enterprises. &nbsp;Regulators worldwide are passing laws requiring data and AI processing to remain within national borders. This conflicts with how multinational companies currently operate, requiring the build-out of sovereign-capable infrastructure for each geography, which will require significant new investment and complicate operations. Download the report This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
+      "tags": [
+        "智能体"
+      ],
+      "score": 93
     },
     {
       "title": "Netomi 为企业解锁代理网络",
@@ -166,49 +209,49 @@
       "score": 99
     },
     {
-      "title": "苹果公司通过与多家新闻出版商的许可协议来改进Siri的AI回复",
-      "originalTitle": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-      "date": "2026-11-30T15:15:41.000Z",
-      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：公司动态相关动态",
-      "fullContent": "继Meta、Anthropic和OpenAI等公司之后，苹果公司今天也宣布与多家新闻出版商建立“商业合作伙伴关系”，旨在拓展Siri AI的能力，使其能够提供“来自网络的准确、最新信息”。 “通过这些新协议，Siri AI 的回复可以包括来自世界各地新闻出版机构的‘过往和实时报道’，这些出版机构包括美联社、英国广播公司、澳大利亚广播公司、《大西洋月刊》、CNN、康泰纳仕、《环球邮报》、《洛杉矶时报》、《华盛顿邮报》和《每日电讯报》。 这些合作伙伴关系还包括《亚利桑那共和国报》等地方出版物……在The Verge上阅读全文。",
-      "originalSummary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that [&#8230;]",
-      "rawFullText": "Following companies like Meta , Anthropic , and OpenAI , today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and real-time reporting\" licensed from news publications around the world that include the Associated Press, the BBC, the Australian Broadcasting Corporation, The Atlantic, CNN, Cond&eacute; Nast, The Globe and Mail, the LA Times, The Washington Post, and the Telegraph. The partnerships also include local publications such as The Arizona Rep … Read the full story at The Verge.",
+      "title": "Hugging Face：开源相关动态",
+      "originalTitle": "State of Open Source on Hugging Face: Fall 2026",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "date": "2026-11-30T22:15:02.000Z",
+      "summary": "这条新闻与开源相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：开源相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：开源相关动态”。它主要涉及开源方向，热度评分为 82。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与开源相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：开源相关动态",
+      "rawFullText": "",
       "tags": [
-        "公司动态"
-      ],
-      "score": 98
-    },
-    {
-      "title": "黄仁勋计划本周在国会作证",
-      "originalTitle": "Jensen Huang scheduled to testify before Congress this week",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "date": "2026-11-29T21:43:48.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：算力芯片相关动态",
-      "fullContent": "英伟达时任时不任的首席执行官定于本周在国会参众两院作证。 周三，英伟达首席法务官蒂姆·泰特（Tim Teter）也将在闭门会议上接受众议院部分委员会成员的质询。 周二，包括情报委员会和外交事务委员会在内的众议院三个不同委员会的成员将与黄仁勋举行非公开听证会。 他预计将面临尖锐的质询，涉及他与疑似中国间谍Alice Huang的关系，以及该公司向可能将芯片走私到中国的中间商出售芯片的问题。 周四，黄将不得不面对参议院……在The Verge上阅读全文。",
-      "originalSummary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down [&#8230;]",
-      "rawFullText": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese spy, and the company's sale of chips to intermediaries who may have been smuggling them to China . On Thursday, Huang will then have to face the Sen … Read the full story at The Verge.",
-      "tags": [
-        "算力芯片"
+        "开源"
       ],
       "score": 82
     },
     {
-      "title": "三星正在测试一项功能，该功能可以改变您已拍摄照片的角度",
-      "originalTitle": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "date": "2026-11-28T18:54:58.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：AI 热点相关动态",
-      "fullContent": "Android Authority在One UI 9.5的测试版中发现了代码，其中提到一项名为“重构”（Recompose）的功能，该功能可能允许您在拍摄照片后更改照片的角度。 该代码是三星照片编辑器应用的一部分，建立在现有的“移动”工具之上。 用户将能够在“移动”和“重构”之间切换，后者与以下文本字符串相关联：用一根手指拖动以更改视角。 用两根手指平移、缩放和旋转。 以及：移动此滑块，使背景物体看起来更近或更远。 照片助手的移动和擦除设置还指出，您可以“更改y的角度和视角……在The Verge上阅读完整报道。",
-      "originalSummary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
-      "rawFullText": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate. And: Move this slider to make background objects appear closer or farther away. The Photo Assistant's move and erase settings also say you can \"change the angle and perspective of y … Read the full story at The Verge.",
+      "title": "Hugging Face：模型相关动态",
+      "originalTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "date": "2026-11-30T15:10:01.000Z",
+      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：模型相关动态”。它主要涉及模型方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
+      "rawFullText": "",
       "tags": [
-        "AI 热点"
+        "模型"
       ],
-      "score": 73
+      "score": 81
+    },
+    {
+      "title": "MIT Technology Review：机器人相关动态",
+      "originalTitle": "Greater Zurich: A frontier lab for physical AI",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "date": "2026-11-30T13:00:00.000Z",
+      "summary": "这条新闻与机器人相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：机器人相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：机器人相关动态”。它主要涉及机器人方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
+      "rawFullText": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI. That is where Greater Zurich comes in. Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out to a factory or an Alpine slope, with experts nearby for every step. That loop spans more than just Switzerland&#8217;s biggest city. The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). The density is remarkable. This area is home to 68 of Switzerland&#8217;s 109 core robotics companies, 57 of them in the canton of Zurich alone, according to Raiffeisen Economic Research . Even Hollywood comes to Greater Zurich. Disney taught its robotic Olaf character to walk like its animated self for Disneyland Paris using Newton, a physics engine co-developed by Disney Research, NVIDIA, and Google DeepMind—all three groups have research teams in Greater Zurich. Learn: Teaching machines in the lab Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza&#8217;s Robotics and Perception Group built Swift, an AI drone that beat world-champion human pilots . Next door, at ETH Zurich, the four-legged robot ANYmal taught itself to hike up a mountain. And consider ZHAW&#8217;s HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment) project. It trains humanoids for work in hospital sterilization units, with machine learning and applied AI added to the workflow from the Lucerne University of Applied Sciences and Arts in Zug and the Dalle Molle Institute for Artificial Intelligence in Ticino, a pioneer of AI and machine learning for decades. Breakthroughs from these labs increasingly turn into startups. Swiss robotics startups have raised $1.1 billion in venture capital since 2020 , with a peak of $419 million in 2025. Dealroom ranks ETH Zurich first in Europe for robotics spinout value : 32 spinouts worth a combined $2.9 billion. Since 2020, ETH alumni have founded 192 VC-backed deep tech startups, more than graduates of MIT or Stanford University . Among these startups are ANYbotics, RIVR—later acquired by Amazon—and the unicorn Gravis Robotics. Zurich-based Flexion, founded by former NVIDIA researchers and backed in part by NVIDIA’s venture capital arm NVentures, has raised $50 million to build the “AI brain” for humanoids . Build: Where intelligence meets precision Once a robot has learned a task, it needs a body that can repeat it a million times, safely. That is where the depth of the Swiss industrial sector pays off. Consider Hexagon Robotics&#8217;s AEON humanoid, which is designed, engineered, and assembled in Greater Zurich. After validation programs with BMW Group and Schaeffler, the German supplier plans to put at least 1,000 AEONs to work in its factories worldwide by 2032 . AEON draws on the same precision culture that made Stäubli in Schwyz a global name in industrial robots and brought mobile robots into ETA&#8217;s watch factories in Solothurn. “When you look specifically at this combination of robotics and physical AI, Greater Zurich is truly one of the core epicenters in the world, not just in Europe,” says Arnaud Robert, president and CEO of Hexagon Robotics. Test: Where machines meet the unpredictable The hardest test for physical AI takes place in the world outside the lab. In Aargau, MESH brings robots onto construction sites, where no two days look alike. ANAVIA&#8217;s unmanned helicopters train in the open alpine valleys of Glarus. In Uri, Graubünden, and Ticino, the Alpine Drone Consortium is creating test zones with steep terrain and fast-changing weather. And in Schaffhausen, Empa&#8217;s Competence Centre for Sustainability Robotics, tests machines built for sustainability goals. A machine that copes here can cope almost anywhere. Why global tech leaders build here Many of the world&#8217;s biggest tech companies recognized this region&#8217;s potential long ago. Google opened its Zurich engineering site, its largest outside the U.S., more than two decades ago; Disney Research, NVIDIA, Apple, Meta, Microsoft, Anthropic, OpenAI, and MistralAI followed. Newer arrivals come for physical AI itself: Chinese robot maker Estun Automation, which chose Zug as its gateway to Europe, and German humanoid maker NEURA Robotics, whose founder and CEO David Reger calls Greater Zurich “the ideal place to advance the next generation of humanoid systems.” The talent is here to match. Switzerland continues to top IMD&#8217;s World Talent Ranking , Zurich ranks third in Europe for the number of AI engineers and second for their density , and QS World University Ranking named ETH Zurich the best university in Europe in 2025 . Roland Siegwart, head of the university’s Autonomous Systems Lab, estimates that ETH trains as many robotics students and doctoral candidates as the Bay Area&#8217;s leading universities. One in three robotics leaders here comes from outside the region, yet the market is “still underserved,” says Enact Intelligence founder and CEO Manuel Galliker. For companies hiring now, the window is open. Add political stability, predictable regulation, and strong intellectual property protection, which make the region a safe place to build, and it is no surprise that Switzerland tops WIPO&#8217;s 2026 Global Innovation Index , and that the Greater Zurich region has become a place where long-term R&D bets pay off. The United States is known for the capital. China is known for the speed. Greater Zurich is now known for the labs where physical AI is built and tested. For companies looking toward the future, the question is not only what to build, it is where. For R&D leaders weighing their next location, Greater Zurich Area offers a confidential introduction to research partners, test environments, and talent across the region. Start the conversation . This content was produced by the Greater Zurich Area. It was not written by MIT Technology Review’s editorial staff.",
+      "tags": [
+        "机器人"
+      ],
+      "score": 81
     },
     {
       "title": "将 Trainium3 用于训练：使用 LTX-2.5 生成视频",
@@ -223,22 +266,7 @@
       "tags": [
         "视频生成"
       ],
-      "score": 81
-    },
-    {
-      "title": "Android的DIY小部件带来了一些氛围编码的乐趣",
-      "originalTitle": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "date": "2026-11-27T14:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：AI 热点相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 74。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and [&#8230;]",
-      "rawFullText": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to my disappointment, but I still had a good time cooking up other widgets. Google announced the ability to create custom widgets using AI back at I/O in the spring. It's called Create My Widget, and it's pa … Read the full story at The Verge.",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 72
+      "score": 80
     },
     {
       "title": "群、群组、团伙：如何构建、训练和评估多智能体系统",
@@ -253,7 +281,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 81
+      "score": 80
     },
     {
       "title": "隆重推出适用于 AMD Ryzen 和 Radeon 的 llama.cpp 基准测试仪表板",
@@ -268,22 +296,7 @@
       "tags": [
         "评测"
       ],
-      "score": 78
-    },
-    {
-      "title": "使用 CUGA 的印度语语音客服代表",
-      "originalTitle": "An Indic Voice Agent with CUGA",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "date": "2026-11-25T10:22:09.000Z",
-      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：智能体相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“使用 CUGA 的印度语语音客服代表”。它主要涉及智能体方向，热度评分为 80。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：智能体相关动态",
-      "rawFullText": "",
-      "tags": [
-        "智能体"
-      ],
-      "score": 80
+      "score": 77
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -298,7 +311,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 71
+      "score": 70
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -313,7 +326,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "GPT-6模型展现出内在的蛋白质设计能力",
@@ -362,7 +375,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 85
+      "score": 84
     },
     {
       "title": "使用 Astra 搜索遥远的行星",
@@ -377,7 +390,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "OpenAI：AI 热点相关动态",
@@ -392,23 +405,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 76
-    },
-    {
-      "title": "Richpanel 帮助公司在 30 天内实现 50% 的支持自动化",
-      "originalTitle": "Richpanel helps companies automate 50% of support in 30 days",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "date": "2026-11-23T08:00:00.000Z",
-      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、智能体相关动态",
-      "fullContent": "Richpanel 使用 GPT‑6 Astra 和 GPT‑6。1 Sol 为其 AI 客服专员提供工具和流程，并使用 GPT‑6 Luna 进行对话。 除了知道如何回应客户的请求外，AI 支持专员还需要能够执行解决方案。 为此，他们需要能够使用合适的工具和说明。 据 Richpanel 首席执行官 Amit RG 介绍，人工客服代表在为客户提供服务时可能会使用 20 或 30 种工具，而他们遵循的流程可能从未被记录下来。 Richpanel ⁠（在新窗口中打开）使用OpenAI模型解决了这个问题，既可以设置AI客服专员采取行动和处理客户对话所需的工具，也可以设置所需的程序。 “智能不再是瓶颈。 而是围绕它的所有东西。 “部署支持代理通常需要一名前线部署工程师将代理连接到客户的系统，并确定其工作方式。 Amit发现许多公司没有多余的工程师，于是他问自己：“如果前线部署的工程师本身就是一名AI代理呢？” 于是，Richpanel 打造了这个产品：一个负责处理代理设置的 AI 管理员。 客户开始称之为 Boss AI。 它编写程序，并定义 Richpanel 的一线支持专员、Copilot 和质量保证专员如何调用他们所需的工具。 Richpanel 使用 GPT‑6 Astra 和 GPT‑6. 1 Sol for Boss AI，在构建其他客服代表将遵循的工具和程序时，优先考虑准确性。 Richpanel 设计的一线客服代表能够处理数十万次对话，因此每次互动的成本成为模型选择的一个重要考量因素。 它使用 GPT‑6 Luna 和其他 OpenAI 模型来完成这项工作。 Amit 表示，Richpanel 对其 Copilot 和质量保证客服代表也采取了同样的方法。 “关键在于成本和智能之间的平衡。”Amit 表示。 Richpanel 的客户可能已经在使用低成本的外包支持服务。 与这一起点相比，实现运营自动化必须具有财务意义。 Amit认为，OpenAI提供了能够处理长上下文和更长任务的模型，同时保持了成本效益。 Richpanel 可以使用更深入的推理来培训其客服专员，并使用更经济的模型来开展后续的对话。 在2026年10月的采访中，Amit表示，Richpanel在过去六个月内完成了约300次AI客户支持部署。",
-      "originalSummary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "智能体"
-      ],
-      "score": 97
+      "score": 75
     },
     {
       "title": "OpenAI 和思科推出 Shirudo",
@@ -423,7 +420,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "面向内部法务的互联智能",
@@ -438,7 +435,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 87
+      "score": 86
     },
     {
       "title": "一位传奇哲学家并不认同Anthropic的意识论点",
@@ -454,7 +451,7 @@
         "公司动态",
         "模型"
       ],
-      "score": 85
+      "score": 83
     },
     {
       "title": "如何建立和维持能动性评估",
@@ -469,82 +466,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 78
-    },
-    {
-      "title": "困惑度和智能",
-      "originalTitle": "Perplexity and Intelligence",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/perplexity-and-intelligence",
-      "date": "2026-11-22T00:00:00.000Z",
-      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：模型相关动态",
-      "fullContent": "从远处看，现代人工智能的构建方式似乎与过去几十年中软件的构建方式相似：使用一套多样化的技术来针对特定的功能。 确实有各种各样的方法，但它们大多不是从零开始设计，而是利用来自一个更简单、更难解释的过程的智能：在一个非常庞大的数据语料库上训练一个压缩器（或等效地（在新窗口中打开） ，预测器）。 1 我认为，跟踪训练更好压缩器的进展速度是理解人工智能发展轨迹的关键。 在本文中，我主张将困惑度（或等效的交叉熵损失）确立为一种指标，用于在模型开发者之间进行比较，并为共同的安全标准提供参考。 作为第一步，我将让OpenAI的预训练进展更加透明。 我们对发布内部困惑度测量结果进行了慎重考虑；这样做会让竞争对手更清楚地了解我们的立场，但与在整个行业建立共同的（在新窗口中打开）安全措施的紧迫性相比，这种顾虑显得微不足道。 我们OpenAI希望此举能成为迈向为未来的步伐控制工作建立共同科学基础的一步。 对人工智能发展的看法，一种简单但本质上具有启发性的观点是：首先，人们构建一台大型计算机，然后使用它在一个大型非结构化数据集上对一个模型（压缩器）进行预训练，接着在不同的语境中应用各种技术——如提示、微调或强化学习——以激发该模型的潜在能力。 算法的进步可能会模糊训练阶段之间的界限，但我们仍然可以将人工智能的创造（我之前称之为“外星人的思维”）与随后有针对性的诱导区分开来，因为人工智能具有难以预测的涌现能力。 多年来，我们衡量这一关键“智能基质”进展的主要方式一直保持着显著的稳定性——我们一直在跟踪模型在留出数据集上的困惑度。 2 , 3困惑度衡量的是模型平均预测下一个token的准确性；困惑度越低，预测越准确。 本文开头展示的图表显示了从 GPT-3 开始，这一指标在我们模型中的演变情况。5. 主要通过这一指标来描述的模型能力范围令人惊叹。 GPT-2 在旧数据集上树立了新的困惑度最高水平 4 ，可以说是有史以来第一个能够持续生成连贯文本段落的模型。 下一个重大飞跃是 GPT-3，它能够在给定任务的几个示例的情况下进行上下文学习。 GPT-3.5 在我们当前的主要评估数据集上的对数困惑度约为 0.99，能够进行流利的对话，并构成了最初的 ChatGPT 的基础。GPT-4 的对数困惑度约为 0.",
-      "originalSummary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-      "rawFullText": "",
-      "tags": [
-        "模型"
-      ],
-      "score": 80
-    },
-    {
-      "title": "人工智能领域最常被误解的图表刚刚进行了重大更新",
-      "originalTitle": "The most misunderstood graph in AI just got a major update",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "date": "2026-11-20T18:15:15.000Z",
-      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：模型相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：模型相关动态”。它主要涉及模型方向，热度评分为 78。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely&#8230;",
-      "rawFullText": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely shared— and widely misinterpreted , owing to the complexity of the measures it used. METR evaluated models by having them attempt a large suite of tasks, each of which had also been completed by humans. Each task’s difficulty was scored by how long it took the human testers to finish it—and then models were rated according to the length of the tasks that they could complete. That plot showed that AI systems were rapidly improving—every four months, the length of the tasks that frontier models could successfully complete doubled. The updated plot adds more tasks—some that are estimated to take humans far longer than those in the original suite, and others that are more open-ended. One of the biggest questions in AI right now is the extent to which progress on “verifiable” tasks—where it’s possible to check automatically whether an AI system has succeeded or failed—carry over into tasks on which success or failure is harder to measure. We know how to teach neural networks how to do verifiable tasks: Researchers have the systems attempt one many times, strengthen the neural pathways that contribute to success, and weaken the pathways that contribute to failures. That’s why AI systems have become so good at coding and math, two domains where it’s possible to determine automatically whether a solution does or doesn’t work. It’s much harder to apply this technique, known as reinforcement learning, to tasks where success is less well defined or takes longer to ascertain—such as choosing a new research direction. For the same reason, it’s tough to evaluate AI performance on these tasks, so METR’s original time horizon plot didn’t include any of them. But it’s precisely this type of task that will prove essential if AI systems are to automate research and development. And AI research and development is an especially hot topic right now. Parts of the AI community are still reeling from a different, heavily redacted METR report from earlier this month, which claimed that AI might be speeding up the pace of AI progress at Anthropic by a factor of two. That report sparked fears that the company (which just had a blockbuster IPO) could soon achieve full recursive self-improvement, a regime in which AI systems autonomously design their own successors with no human involvement. METR researchers have worked to make sure their new suite of tasks includes some of the fuzzier, judgment-laden ones that could be most relevant to AI research and development. In one task, they ask models to design new AI evaluations that METR could use in its research and then have human METR employees score the results. Even though the most advanced models are now better than almost every human at software engineering, here they fall short: Not one of the AI-designed evaluations was good enough for METR employees to consider it useful for their research. In another task, models have to score philosophical arguments. This task is intended to capture the extent to which models can exercise good judgment—though METR writes in the report that employees disagree about how relevant the task is for automation of AI R&D. On this task, too, models fell short of human performance. Though it’s difficult to score these new tasks—and even harder to determine what the scores mean—experts I spoke with appreciate that METR is incorporating new types of evaluations into its work. “We’re at the point where AI evaluations need to get more creative,” says Sayash Kapoor, a computer scientist and incoming professor at UC Berkeley. “Trying to push the envelope of the space of evaluations is a welcome change.” Kapoor says he wasn’t surprised to see that models fall short of performance on more open-ended tasks, such as designing an AI evaluation—in a preprint from August , he and his collaborators reported that AI models are not yet able to reproduce human computer science research on their own. And in a Wednesday blog post, OpenAI reported that its models don’t do as well on the real-world tasks its employees assign them as they do on the easier, more verifiable tasks in METR’s original suite. Still, people disagree about how to interpret current performance differences on easily verifiable and hard-to-verify tasks, Kapoor says. Though he thinks that research taste—the ability to choose promising questions, hypotheses, and experiments—will prove a major bottleneck in automating AI R&D, others contend that models trained on easy-to-verify tasks will eventually be able to successfully complete open-ended tasks as well. And progress on verifiable tasks doesn’t seem to be slowing down.&nbsp; Even if the models do lag behind human performance on open-ended tasks right now, the new report suggests that they might be getting better. Some of the newest models, such as Opus 5.5, tend to achieve what METR calls “borderline above the bar” performance on the evaluation design tasks—not yet usable for METR&#8217;s research, but promising. Just a year ago, every model was scoring in the “clearly below the bar” category. But because these open-ended and judgment-heavy tasks are so tough to design and score, METR includes few of them in its report, and that makes it difficult to predict whether and how models might continue to progress in these areas. “The improvement we observe, I think that does tell us something for the current moment,” says Najoung Kim, a linguist and computer scientist at Boston University. “I’m not sure just yet how to think about how it would extrapolate.” Matt Putz, a member of the technical staff at METR, says that predicting progress on these kinds of tasks is likely to remain difficult. “By their nature, hard-to-verify or judgment-laden tasks are much harder to study, and especially to quantify,” he said in an email. “Ultimately, I don’t think we’ll be able to establish trends as clean and robust as for the easy-to-specify [tasks].” In general, METR is clearly butting up against the practical difficulties of testing AI performance on difficult and underspecified tasks—precisely the ones most relevant to automating AI R&D. METR’s time horizon plots score task difficulty by evaluating how long it would take a human to complete the task, and for the original plot they measured this quantity by actually having people try each task.&nbsp; In the new report, however, the completion times are mostly estimates, because paying people for tasks that might take hundreds of hours, or that only a few experts are qualified to complete, is prohibitively expensive and time-consuming. Other tasks have more specific shortcomings—for example, for the philosophical argument task, just one person rated most of the arguments, and agents are judged by how well they agree with that particular individual. It’s possible that the scores would change if more experts were surveyed—but that, too, is time-consuming. It’s still early days for evaluating models on tasks that are hard to validate or require judgment. And while the experts I spoke with see the inclusion of these tasks in METR’s newest time horizon plot as a clear step in the right direction, they agree that we are still far from achieving any definitive answers about whether, and how quickly, automated AI R&D might be coming. “This move toward open-ended tasks is promising,” Kapoor says. But, he adds, “there is just such a lot more to be done to actually get a fuller understanding.”",
-      "tags": [
-        "模型"
-      ],
-      "score": 71
-    },
-    {
-      "title": "Hugging Face：AI 热点相关动态",
-      "originalTitle": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/inkling2mini",
-      "date": "2026-11-20T00:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 66。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 66
-    },
-    {
-      "title": "人工智能炒作指数：人工智能无处不在",
-      "originalTitle": "The AI Hype Index: AI is everywhere",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-      "date": "2026-11-18T14:42:44.000Z",
-      "summary": "这条新闻与机器人相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：机器人相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：机器人相关动态”。它主要涉及机器人方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and&#8230;",
-      "rawFullText": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and perhaps you’ll slip on a pool of melted ice cream congealing on the floor thanks to an AI-assisted cyberattack .&nbsp; You go to the movies and see Sam Altman being played with nauseating intensity by Andrew Garfield, and go back home to find that Elon Musk has released a Grok-fied version of The Odyssey . You try to watch it, but it feels like a long, unskippable mobile ad. In a way, the whole world kind of feels that way now: Like a modern Odysseus, you are cursed to roam AI-infested waters, dueling with machine gods and monsters, trying to find your way back to somewhere that feels like home.",
-      "tags": [
-        "机器人"
-      ],
-      "score": 71
-    },
-    {
-      "title": "这家嗅觉初创公司称其AI嗅觉与人类的嗅觉一样灵敏",
-      "originalTitle": "This smell startup says its AI nose is as good as a human’s",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-      "date": "2026-11-18T10:20:30.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“这家嗅觉初创公司称其AI嗅觉与人类的嗅觉一样灵敏”。它主要涉及AI 热点方向，热度评分为 67。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world’s first foundation&#8230;",
-      "rawFullText": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world’s first foundation model for smell. The company’s goal, says founder Alex Wiltschko, is “to give computers a sense of smell.” “Scent molecules are really the only language most species on this planet can speak,” he says. “Most species can’t communicate with sound or visually, so it truly is Earth’s original language. And it’s incredibly powerful for us, from a memory and an emotional standpoint. You can smell something once and remember it for the rest of your life. You can smell something on the street and be pulled back to high school.” In the last few months, Wiltschko claims, Osmo’s model has achieved “human-level olfactory intelligence.” The company’s definition of this is that the model is about as good as the average person at detecting and discriminating between smells, and about as good as a junior perfume designer at creating them. It says its technology is already being used in the fragrance industry to help brands design and manufacture new scents. Last month, the company says, Osmo’s AI model outperformed in-house perfumers at one of the world’s largest consumer goods companies. Wiltschko believes it could be deployed eventually for threat detection at airports, for example, or diagnosing diseases.&nbsp; Wiltschko spun the startup out of his work at Google Brain, the search giant’s former AI research lab, in 2023, and he is running the same playbook as AI startups in other domains: Throw a lot of data at difficult problems, and see what happens. The challenge with scent, Wiltschko says, is that there was a dearth of good data. Before Osmo, there were fewer than 200,000 human descriptions of smells in existing databases, by his count. Plus, the chemical sensor devices needed to collect data are expensive, and the fragrance industry is secretive about its work on olfactory science.&nbsp; OSMO AI A lot of the company’s work has been in creating its own dataset of more than 10 million human labels and 800 million “scent tokens,” which describe the exact molecules and concentrations that go into creating specific odors. Osmo uses spectrometers and other chemical sensors, running around the clock, to break down the molecular makeup of everything from fruit and flowers to pantry&nbsp; staples and organs. A team of around 70 trained data labelers in the US and overseas spend their days sniffing things and writing down what they smell like, using a standardized fragrance vocabulary. Mapping out scents in this way is throwing out some unlikely parallels. In the same way that changing the order of words can drastically influence the meaning of a sentence, rearranging scent molecules in different proportions can drastically alter the smells humans perceive. “The scent tokens that define the smell of a newborn baby have massive overlap with the scent tokens in a fresh plate of cooked spaghetti,” Wiltschko says. (Specifically Barilla brand spaghetti, he says, which perhaps raises some questions for the people at the pasta factory.) The company also creates its own scents, using a smell-printing robot the size of a school bus that mixes ingredients according to precise formulas to make samples for Osmo’s own research and fragrances for paying customers. It can design and print scents to order based on a ChatGPT-style prompt. Wiltschko flipped open his laptop to show me how the AI model worked. He opened a text box on screen, and I asked him to generate a fragrance that smelled like a Portuguese custard tart (we were in Lisbon for Web Summit), aimed at 18- to 23-year-old men. The system spent a few minutes cogitating, then generated three options for potential scent profiles that matched the brief (creamy, coconutty, fruity) and the molecules needed to create them. If I’d continued with the ordering process, my signature L’Eau de Custard would have been ready about a week later.&nbsp; Osmo’s technology has already been used to create retail fragrances, including for giants like Procter & Gamble. The Gates Foundation, which invested $5 million when Osmo launched, later gave the company a $3.5 million grant to assess molecules that repel disease-carrying insects, and Osmo identified eight substances that were more repellent than DEET. Osmo has also worked with StockX, the online clothing marketplace, on using smell to spot counterfeit sneakers by detecting differences in the chemical composition of the materials used in the shoes. But not everyone is convinced by the technology or the company’s big claims. Avery Gilbert, a smell scientist and author of What the Nose Knows , has been sharply critical of Osmo on his Substack , arguing that some of its marketing claims are undocumented, and that its patent filings still rely on human sensory panels and perfumers, rather than AI. “This heavy reliance on human sensory judgments seems odd for a company premised on super-cool AI,” he wrote in March. In response, Wiltschko says that “human perception isn&#8217;t a workaround for AI”. “Language models learn from what people have written. Our model learns from what people smell. Smell is ultimately a human experience, so the model has to learn from humans to bridge chemistry and perception. That’s what lets it predict how people will experience a scent as well as the human nose does.” Michael Schmuker, a former professor of neural computation at the University of Hertfordshire who has previously consulted for Osmo, says the company’s technology is an achievement. With colleagues, he created an open-source, reverse-engineered version of Osmo’s 2023 model, but it lacks the reams of data the company has collected since.&nbsp; But even with all this smell data, Osmo may be missing some of the factors that make human olfaction unique, Schmuker says. “Smell is super complex. Context is very important for smell. The same molecule may evoke a different association depending on context,” he says. “[The smell of] a French cheese like Camembert is partly the same molecule as in used nappies. You don’t confuse the two because of the context.” In a controlled setting like a fragrance lab, this lack of context may not matter so much. But it could have an impact if Osmo’s technology becomes, as Wiltschko suggests, the “olfactive channel” for AI world models. Imagine a machine that could sniff out spoilage in food on a production line, or detect tumors through smell the way dogs have been trained to do in pilot studies . For that to happen, sensor technology will need to get a lot better, Schmuker says. The models will need to keep improving. Medical diagnostics is the biggest prize.&nbsp; “There’s a lot of history of companies that have gone directly at that mountain peak and, unfortunately, not been successful, because it is very expensive and it is very difficult,” Wiltschko says. &#8220;So what we’re doing is building this foundation at the foothills of all these mountains. We’re sending expeditions up to the mountains, doing explorations, and basically smelling the whole world.” This article has been updated with an additional comment from Alex Wiltschko.",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 62
+      "score": 77
     }
   ]
 }
