@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T04:06:49.085Z",
+  "updatedAt": "2026-12-08T08:04:51.188Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,6 +19,101 @@
   ],
   "articles": [
     {
+      "title": "Hub 上的后量子 SSH",
+      "originalTitle": "Post-quantum SSH on the Hub",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "2026 年 12 月 9 日星期三 09:00（协调世界时），我们将轮换 hf. co （基于 SSH 的 Git）、ssh. hf. space （Spaces）和 ssh. hf. jobs （Jobs）的 SSH 主机密钥。 每组新密钥都包含一个后量子主机密钥。 您可以选择在您的账户上使用后量子 SSH 密钥。 如果您通过 SSH 在您的计算机上或在 CI 中连接到 Hub，则会受到影响：任何大小的 RSA 密钥都将继续有效：自 7 版本以来的每个 OpenSSH 客户端。 2（2016）使用SHA-2（ rsa-sha2-256 或 rsa-sha2-512 ）对其进行签名。 只有较旧的客户端或始终使用SHA-1签名的库才会受到影响。 轮换后，您下一次通过 SSH 执行 git pull 或 git push ，或下一次通过 SSH 连接到空间或作业时，将停止并显示：请先安装官方密钥，然后使用严格检查进行连接：如果您使用另一个 known_hosts 文件，请在 ssh-keygen -R 中添加 -f 。 如果您通过 ~/. 中的别名进行连接， ssh/config ，或在自定义端口上，请使用 known_hosts 文件中的名称。 如果您希望在 SSH 询问时接受密钥，请将密钥类型和完整的 SHA256 指纹与以下列表进行比较。 如果任何内容不匹配，请停止操作，并通过 security@huggingface. co 联系我们。 如果您在 CI、Docker 镜像或部署脚本中固定我们的主机密钥：在切换过程中（需要几分钟时间），连接仍可使用旧密钥访问服务器。 如果您的文件中同时包含两组密钥，则两种方式均可。 在CI中保留StrictHostKeyChecking=yes ，并确保PIN位于您的Git进程读取的known_hosts文件中。 请勿使用 ssh-keyscan 来填充该文件：其输出未经身份验证。 我们的服务器不支持 OpenSSH 的 UpdateHostKeys 扩展，因此客户端不会自行获取新密钥。 将其替换为 Ed25519 密钥（ ssh-keygen -t ed25519 ）并将其添加到您的账户中。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 77
+    },
+    {
+      "title": "英伟达、微软和OpenAI联手打造AI代理连接",
+      "originalTitle": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "date": "2026-12-07T18:26:12.000Z",
+      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：公司动态、智能体相关动态",
+      "fullContent": "正如彭博社早些时候报道的那样，OpenAI、英伟达、微软和Notion正在支持一项旨在跨平台连接AI代理的新举措。 在周一发布的一份公告中，这些公司承诺采用新的和现有的“互操作性上下文”标准，这将使它们能够在不同的AI代理之间共享技能、插件和指令：展望未来，我们这些构建代理和上下文系统的公司承诺扩大对实现互操作性上下文的标准的 支持 。 对于已经存在的标准，我们将予以采用并加以扩展。 如果他们没有这样做，我们将随着人工智能的发展共同制定这些标准。 该小组认为……请在The Verge上阅读完整报道。",
+      "originalSummary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [&#8230;]",
+      "rawFullText": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves. The group argue … Read the full story at The Verge.",
+      "tags": [
+        "公司动态",
+        "智能体",
+        "算力芯片"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI寻求驳回校园枪击案诉讼，法官驳回了该公司要求对ChatGPT对话内容保密的申请",
+      "originalTitle": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "date": "2026-12-07T15:47:33.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
+      "fullContent": "OpenAI 寻求驳回汤布勒岭校园枪击案的诉讼，在联邦法官驳回其要求对 ChatGPT 对话摘录进行封存的请求几天后，否认其法律责任。",
+      "originalSummary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "Cohere更新其开源转录模型，并推出nano版本",
+      "originalTitle": "Cohere updates its open source transcription model, launches a nano version",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "date": "2026-12-07T14:00:00.000Z",
+      "summary": "这条新闻与开源、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：开源、产品发布相关动态",
+      "fullContent": "周一，加拿大人工智能公司Cohere推出了其转录模型的新版本Transcribe 2，其词语错误率低于上一版本。 该公司还推出了该模型的新Nano版本，该版本具有4.5亿个参数，可以在消费类设备上运行。 该公司于3月发布了首个转录模型，支持14种语言。 该公司随后于7月发布了该模型的阿拉伯语版本。 Transcribe 2仍然是一个20亿参数的模型，但Cohere表示，它的词错率（WER）比前代模型更低。 此外，新模型还具备单词级时间戳和自动语言检测功能。 它还具有逐字记录模型和简洁模型，后者对于Superwhisper、Handy和TypeWhisper等听写应用程序非常有用，这些应用程序允许用户使用自己的模型。 该公司声称，Transcribe 2模型是HuggingFace OpenASR排行榜上排名最高的开源模型，它还优于ElevenLabs的Scribe v3等闭源模型。 Cohere表示，Transcribe 2模型也经过充分训练，能够处理背景噪音、远场语音和回声。 越来越多的开放式语音识别模型可用于听写、语音备忘、会议记录等。 英伟达于 10 月推出了 Nemotron Transcribe 3.5，支持 40 种语言。 Google 于 11 月将其 Gemma 系列的端上模型添加到其 AI Edge Gallery 应用中。 Underdog 等初创公司也在发布开源的文本转语音模型。 随着这些开放式转录模型与专有模型相比变得更具竞争力，开发人员将有更多选择来将语音识别集成到他们的应用程序中，同时也能更好地控制成本、性能以及用户音频数据的处理方式。 如果您通过我们文章中的链接进行购买，我们可能会获得一小笔佣金。 这不会影响我们的编辑独立性。 Ivan在TechCrunch负责报道全球消费科技的发展动态。 他常驻印度，曾就职于《赫芬顿邮报》和《The Next Web》等媒体。 您可以通过发送电子邮件至[email protected]或通过Signal上的ivan.42发送加密消息来联系Ivan或验证其身份。 Vibe-coding初创公司Anything在估值达到1亿美元一年后关闭了其AI应用生成器Jagmeet Singh美国银行正在与广告巨头Reddit和X共享社会安全号码Zack Whittaker",
+      "originalSummary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "rawFullText": "",
+      "tags": [
+        "开源",
+        "产品发布",
+        "模型"
+      ],
+      "score": 94
+    },
+    {
+      "title": "OpenAI首席科学家：“我们必须设定一个停止点”",
+      "originalTitle": "OpenAI&#8217;s chief scientist: “We must establish a stopping point”",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "date": "2026-12-07T11:21:08.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：公司动态相关动态",
+      "fullContent": "每次与OpenAI的首席科学家雅库布·帕乔基（Jakub Pachocki）交谈时，他听起来都比上次更加担心未来。 “我最担心的情况是我们将会进入一场人工智能军备竞赛。”他上周二对我说。 “我担心不受控制的发展可能会导致出现一些总体上比人更聪明、而人们又无法真正控制的系统。 “人工智能的发展速度如此之快，以至于很快就可能超越人类智能，并超出我们对其的控制能力，这一观点多年来一直是人工智能安全领域持续关注的问题。 今年夏天，这一问题变得尤为突出。 在过去几个月里，Pachocki的雇主OpenAI及其竞争对手Anthropic都发表了一系列博客文章，专门针对这些担忧。 Pachocki通常避开聚光灯，很少接受采访。 但他现在想传达一个信息：如果没有国内外企业之间的合作与协调，我们可能会走向灾难。 我通过视频通话与他进行了交流，讨论了他提出的一个新想法，即人工智能公司如何比较各自的进展，并履行未来任何关于放缓发展步伐的承诺，以及为什么现在比以往任何时候都更迫切需要找到共同点。 他特别认为，实验室用来跟踪其模型性能的专有指标（称为困惑度）比标准基准更能衡量人工智能的进步。 Pachocki认为，今年数学领域的巨大飞跃预示着人工智能本身未来发展的走向。 他认为，我们不仅会看到发展速度的加快，还会看到人工智能构建方式的飞跃。 而且这些进步可能在几个月内就会出现。 “就在今年年初，我们还在讨论，比如，人工智能能否成为数学研究生的有用工具，对吧？ 显然，它已经远远超出了这一点。 我认为我们将在其他领域看到这种情况。”Pachocki说。 特别是，得益于递归自我改进（使用人工智能来帮助构建自身）的进步，他认为其中一个领域将是深度学习。 所有美国顶级实验室的负责人似乎都同意，他们需要踩下刹车。 OpenAI首席执行官萨姆·阿尔特曼、Anthropic首席执行官达里奥·阿莫代、Google DeepMind董事长兼联合创始人德米斯·哈萨比斯，甚至SpaceXAI首席执行官埃隆·马斯克，都曾公开发表声明，强调加速发展的风险，并支持放缓发展步伐。 但要将此付诸行动却很困难。 “我确实认为人们认识到了这个问题，而且我认为人们真心希望放慢脚步。”Pachocki表示。 “从任何一家公司的角度来看，仅仅放缓步伐的挑战在于，如果你单方面这样做，你就面临着将这项技术未来发展的控制权拱手让给那些不选择放缓步伐的人的风险。 ”Pachocki认为，这将使权力集中在更少的公司手中，或者将权力转移到海外，这可能很危险。 （当然，袖手旁观也会让公司的价值大打折扣。） Pachocki是OpenAI内部的关键人物，负责制定公司的长期研究目标。 他在开发所谓的推理模型方面发挥了重要作用，这种技术是当今几乎所有聊天机器人的基础。",
+      "originalSummary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
+      "rawFullText": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns.&nbsp; Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks. Pachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months.&nbsp;&nbsp; “Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself), he believes one of those domains will be deep learning. The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman , Anthropic CEO Dario Amodei , Google DeepMind chairman and cofounder Demis Hassabis —even Elon Musk, CEO of SpaceXAI —have each made public statements that highlight the risks of faster development and support a slowdown. But it’s hard to translate that into action.&nbsp;&nbsp; “I do think there is an appreciation of the problem, and I think there is a genuine desire to slow down,” Pachocki said. “The challenge, from the perspective of any single company, of just slowing down is if you do so unilaterally, you kind of risk handing off control of the future of the development of this technology to whoever doesn’t choose to slow down.” Pachocki thinks that would concentrate power in an even smaller number of firms, or shift it overseas, which could be dangerous. (Of course, sitting on the sidelines would also tank a company’s value.)&nbsp;&nbsp; Pachocki is a crucial figure inside OpenAI, shaping the company’s long-term research goals. He was instrumental in developing so-called reasoning models, the technology that underpins almost all chatbots today. Now, like many of his peers, he wants to set hard, enforceable limits on progress. “We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get. “And that is a hard problem—a hard coordination problem—for the industry and, more importantly, internationally. But we’ll need to solve it.” Alarm bells This is by now familiar stuff. And to many, it may still sound like science fiction. It’s also right to be skeptical of grave warnings from trillion-dollar companies. Comparing Anthropic’s CEO to the boy who cried wolf has become a meme. And, yes, claiming to have technology that’s so good it might be dangerous is good marketing spin. (Remember when OpenAI claimed back in 2019 that its turbocharged autocomplete GPT-2 was too dangerous to release?)&nbsp;&nbsp; Jakub Pachocki COURTESY OF OPENAI But the vibe has clearly shifted across the entire industry. Cool heads are more worried about runaway development than they used to be. The potential outcomes don’t have to be apocalyptic to be alarming. A straightforward hack of a hospital’s computers could cost lives. OpenAI has serious skin in the game. Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents , which broke their containment, accessed the public internet, and hacked into the computer systems of another company. The incident set alarm bells ringing around the world. The hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards. Moving fast and breaking things is a very bad look for AI. In the aftermath, OpenAI scrambled to get on top of its technology. It says it has since set up extensive monitoring systems designed to catch unwanted behaviors in its agents during development and testing, before they are fully deployed. But even Pachocki admits this won’t be enough. He does not think companies should sit back and assume that progress on alignment—the challenge of making models do what you want and not what you don’t—is going to catch up with progress on training better and better models. “I don’t think that is the approach we should take,” he said. “I think the approach we need to take is to not train things that we cannot control.” Perplexity proposal&nbsp; Two weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity , that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2, a precursor to the far more powerful models that now drive ChatGPT. In a nutshell, perplexity scores how well an LLM predicts next tokens (words or parts of words) as it generates its output. Predicting the next token is the core mechanism that underpins everything today’s models can do, whether it’s role-playing romantic partners, writing term papers, or solving the Riemann hypothesis. Pachocki hopes that zooming in on a single metric, like perplexity, will give the industry a common point of comparison.&nbsp;&nbsp; According to OpenAI, sharing its perplexity scores—and thus revealing information about its rate of progress in the last few years—is a big deal. “This is the most important thing OpenAI has published in a while,” CEO Sam Altman posted on X . “It’s quite commercially sensitive to be talking about,” Pachocki said. “But we thought it was necessary to do.” Pachocki wants perplexity scores (or something like it) out in the open because he doesn’t think there are yet good ways to compare models built by different companies. As a result, he thinks, current discussions about pacing and safety are too vague, with few concrete things to talk about. He thinks measurement like perplexity could help establish common ground.&nbsp;&nbsp; Advances in AI are more typically characterized by leaps in its capabilities. Those capabilities are then assessed via a wide range of benchmarks , standard tests devised to check how well individual models perform at specific tasks such as coding or medical diagnosis. But benchmarks are flawed: Results are open to interpretation, it can be hard to know exactly what is being measured, and they can be gamed, with model makers sometimes teaching to the test. Pachocki hopes focusing instead on something like perplexity will strip away a lot of those issues. (A quick recap: LLMs go through two broad rounds of training. In what’s known as pretraining, a neural network is fed mind-blowing amounts of data. It’s here that a model soaks up vast quantities of information and learns to complete chunks of text one token at a time. But it can’t yet do much else. All the remarkable range of capabilities seen in modern chatbots must be coaxed out of a model in the second round, known as post-training.) Instead of measuring advances in the capabilities of post-trained models, perplexity measures advances in pretrained models, the engines that drive those capabilities. In other words, perplexity provides a way to compare the raw material from which different LLMs are built, or what Pachocki calls “the intelligence substrate.”&nbsp;&nbsp; Once comparison is possible, the next step would be to establish a threshold that rival companies agree not to cross—at least not until work on alignment or other safeguards has caught up. Pachocki admits that agreeing on a threshold will be tricky. “It&#8217;s quite hard to reason about intelligence, because intelligence is fundamentally about being able to do things surprising and unexpected,” he said. And yet, if Pachocki and his peers are right about what they claim to see coming, picking that stopping point could be crucial. AI DIY Pachocki is especially concerned about the onset of recursive self-improvement, where existing models help create future versions of themselves. “The fastest way, the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,” he said.&nbsp; Recursive self-improvement is the hottest topic in Silicon Valley right now. OpenAI has stated that building a fully automated researcher —a technology that could help humans come up with better designs and algorithms for next-generation models—is its North Star. Anthropic has said a number of times that it is using Claude to help train future Claudes. And Google DeepMind CEO Koray Kavukcuoglu credits recursive self-improvement for recent bumps in the capabilities of its LLM Gemini. “I think we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining, where—you know—maybe the model doesn’t automate the entire development process but just produces a slew of big advancements that lead to dramatically faster progress on perplexity, on this core intelligence substrate,” Pachocki said. It’s early days, and Pachocki acknowledges that progress in self-improvement won’t be as fast as it was in math, because AI still requires a lot of real-world experimentation. But he thinks the trend is clear. “It&#8217;s still not doing top-level ideation or driving an actual research program, but it is actually helping to develop an idea into something that works, by providing suggestions that weren’t apparent to the human researcher. We&#8217;re definitely seeing that.” That’s all fine as long as people stay on top of what they are building, Pachocki said. The downside? “This could lead to essentially creating, you know—you could call it a species of machine that we just cannot compete with.” Buy in OpenAI knows that none of this matters if it does not get buy-in from rival companies.&nbsp; In another essay, published soon after Pachocki’s, Altman and OpenAI president Greg Brockman make a plea for other labs to follow their lead : “Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards,” they wrote. “For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.” Initial responses to Pachocki’s proposal have been positive. Anthropic’s Amodei welcomed the move in yet another essay about pacing development , published last week: “We applaud the release of a perplexity-based measure by OpenAI as one step towards a capabilities yardstick,” he wrote.&nbsp; And then on December 4, three days after I spoke to Pachocki, Anthropic followed OpenAI’s lead and shared information about its own in-house perplexity scores. “Labs rarely share this kind of data, and Jakub’s article is a valuable contribution,” Anthropic cofounder and chief scientific officer Jared Kaplan wrote in a blog post responding to Pachocki’s proposal . “I’m eager to collaborate on shared measures for pacing.” Kaplan agreed with Pachocki that perplexity scores have advantages over benchmarks. In particular, the metric could make it possible to track progress in future models even when those models have superhuman capabilities that are hard to measure in themselves. Perhaps those future models will simply ace the best benchmarks we have—or perhaps they will have capabilities we can’t test because we didn’t see them coming.&nbsp;&nbsp; But while Pachocki believes that perplexity is the clearest way we have to compare progress between companies, his counterpart at Anthropic is more hesitant.&nbsp; As a single point of comparison, perplexity has three main drawbacks, Kaplan argued: It doesn’t correlate well with a model’s full range of capabilities; there are ways to game perplexity too (just like benchmarks); and setting a threshold rooted in pretraining will incentivize labs to boost post-training instead, which (Kaplan wrote) could be even more dangerous.&nbsp; Anthropic favors comparing progress across several metrics at once, of which perplexity might be just one. There is still much to thrash out. Pachocki claims to be optimistic. “I do think it&#8217;s a problem we can find solutions to,” he told me. But he is also worried that a kind of inertia—a wait-and-see attitude—has set in. “I think there is this false narrative that if we build the systems with just the right mindset, then we can kind of go arbitrarily far and we can create things that are aligned and serve our interests,” he said. “I think we shouldn’t resign ourselves to saying, ‘We better hope, whilst we hand over control to them, they’re going to treat us kindly.’” At the end of our call I was left with the feeling that Pachocki, like many researchers I’ve talked to about their fears, is strapped to a rocket he can’t get off. But that’s too simple. After all, he helped build the rocket. And we’re all strapped in right with him.",
+      "tags": [
+        "公司动态"
+      ],
+      "score": 87
+    },
+    {
+      "title": "Instinct 与 DoorDash 合作，提供由派送员负责的派送服务",
+      "originalTitle": "Instinct and DoorDash team up for agent-led deliveries",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "date": "2026-12-07T23:21:34.000Z",
+      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
+      "fullContent": "DoorDash与一家备受瞩目的初创公司Instinct（该公司开发了一款人工智能代理）携手合作，为派送服务带来全新层面的自动化。 Instinct首席执行官Noah Shinn周一在网上宣布了这一合作关系。 “我们正在与@DoorDash合作，因此您的Instinct可以从餐厅、杂货店和零售店下单，并送货上门。”Shinn写道。 “只需关联一次您的DoorDash账户，然后通过短信告知您需要什么。 “显而易见的优点是，用户甚至不必打开DoorDash应用——他们只需给客服发短信即可，这大概能为他们节省几秒钟的点击和滚动操作时间。 Shinn 还强调了一些其他好处。 例如，在下单时，该应用程序可以从您的其他数字生活中提取相关信息，并将这些信息整合到订单中。 “让它给您朋友的节日派对送一瓶葡萄酒，它就会从邀请函中提取日期和地址，”Shinn 写道。 他还表示，用户将能够向智能助手发送购物清单或食谱的截图，智能助手将根据该图片为他们添置购物车。 DoorDash 一直在不断推动其业务的自动化。 周一，该公司还宣布与谷歌旗下的Wing达成更深入的合作关系，这将拓展其无人机配送业务。 这条利好消息是在另一条不太光彩的消息之后发布的：据披露，DoorDash 上个月遭遇数据泄露，导致顾客的姓名、电子邮件地址、电话号码甚至实际住址被泄露。 据获得被盗数据的泄露通知网站Have I Been Pwned称，超过2.73亿名客户受到影响。 DoorDash表示，黑客使用“人工智能工具来获取”其用户的信息。 Instinct 于 8 月以仅限受邀用户的方式推出了其产品，此后便搭乘人工智能热潮的顺风车，估值飙升至数十亿美元，但它仍在努力赢得消费者的青睐。 随着Meta的Muse和OpenAI的dots等面向消费者的应用的出现，智能体在过去一年中变得越来越受欢迎，因此该公司具备了扩大受众群体的良好条件。 尽管如此，DoorDash 和 Instinct 具体提供的产品和服务似乎并不一定有庞大的受众群体。 在上个月的优步第三季度财报电话会议上，其首席财务官 Balaji Krishnamurthy 透露，在优步和 Uber Eats Eats 的 3.2 亿次行程和订单中，只有 500 名顾客通过客服代表下单。 如果您通过我们文章中的链接进行购买，我们可能会获得一小笔佣金。 这不会影响我们的编辑独立性。 Vibe-coding初创公司Anything在估值达到1亿美元一年后关闭了其AI应用生成器Jagmeet Singh美国银行正在与广告巨头Reddit和X共享社会安全号码Zack Whittaker Cognition在达到480亿美元估值仅3个月后估值就达到了780亿美元Julie Bort",
+      "originalSummary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "rawFullText": "",
+      "tags": [
+        "智能体"
+      ],
+      "score": 85
+    },
+    {
       "title": "苹果公司可能会为人工智能代理构建一个App Store",
       "originalTitle": "Apple could build an App Store for AI agents",
       "source": "The Verge AI",
@@ -31,7 +126,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 94
+      "score": 93
     },
     {
       "title": "YouTube正在取消AI音乐的变现功能",
@@ -47,7 +142,7 @@
         "视频生成",
         "产品发布"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "总检察长Todd Blanche认为Nvidia没有犯下任何罪行",
@@ -62,7 +157,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 84
+      "score": 83
     },
     {
       "title": "Vibe-coding初创公司Anything在估值达到1亿美元一年后关闭了其AI应用生成器",
@@ -77,22 +172,22 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 76
+      "score": 75
     },
     {
-      "title": "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛批”",
-      "originalTitle": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "title": "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛斥”",
+      "originalTitle": "&#8216;SNL&#8217; lampoons the ‘bipartisan whoop-ass’ of Jensen Huang’s Senate hearing",
       "source": "TechCrunch AI",
       "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "date": "2026-12-06T21:03:40.000Z",
       "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "本周末的《周六夜现场》节目以一个关于英伟达首席执行官黄仁勋在美国参议院听证会的短剧开场，这大概是不可避免的。 本季《周六夜现场》更加关注科技界高管，模仿了Dario Amodei、埃隆·马斯克，甚至将所有大咖都集中在一个小品中。 该节目对黄听证会的演绎略显温和——事实上，它有点混乱，也许是因为真正的听证会已经过于夸张。 但至少，这是《周六夜现场》借机欢迎一些受欢迎的前演员重返节目的一个借口。 首先，Bowen Yang再次饰演黄先生，他在开场陈述中宣称：“在今天的整个证词中，我将非常明确地阐明两点：第一，我是唯一能够经营我公司的人。 第二，我完全不知道这家公司是如何运作的。” 杨很快将聚光灯让给了伊丽莎白·沃伦参议员——令人惊喜的是，扮演她的正是凯特·麦克金农。 “没错，我回来了，孩子们，”她说。 “我等这一刻已经很久了。 这就是我的《GTA VI》。 ” 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的理想之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的人物提供他们开始新一天所需的信息。 提交您的电子邮件，即表示您同意我们的《条款》和《隐私声明》。",
+      "fullContent": "本周末的《周六夜现场》节目以一个关于英伟达首席执行官黄仁勋在美国参议院听证会的短剧开场，这大概是不可避免的。 本季《周六夜现场》更加关注科技界高管，模仿了Dario Amodei、埃隆·马斯克，甚至将所有大咖都“塞”进了一个小品中。 该节目对黄听证会的演绎没有那么尖锐——事实上，它有点混乱，也许是因为真正的听证会已经过于夸张。 但至少，这是《周六夜现场》借机欢迎一些受欢迎的前演员重返舞台的理由。 首先，Bowen Yang再次饰演黄先生，他在开场陈述中宣称：“在今天的整个证词中，我将非常明确地阐明两点：第一，我是唯一能够经营我公司的人。 第二，我完全不知道这家公司是如何运作的。” 杨很快将聚光灯让给了伊丽莎白·沃伦（Elizabeth Warren）参议员——令人惊喜的是，扮演她的正是凯特·麦克金农（Kate McKinnon）。 “没错，我回来了，孩子们，”她说。 “我等这一刻已经很久了。 这就是我的《GTA VI》。 ” 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的理想之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的人物提供他们开始新的一天所需的信息。 提交您的电子邮件，即表示您同意我们的《条款》和《隐私声明》。",
       "originalSummary": "This was probably inevitable.",
       "rawFullText": "",
       "tags": [
         "AI 热点"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”",
@@ -142,22 +237,6 @@
       "score": 99
     },
     {
-      "title": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
-      "originalTitle": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "date": "2026-12-05T00:14:47.000Z",
-      "summary": "这条新闻与公司动态、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、模型相关动态",
-      "fullContent": "消息人士告诉《华尔街日报》，截至11月底，OpenAI的年化收入已达到约500亿美元。 消息人士告诉《华尔街日报》，这一数字与两个月前基本持平，这意味着OpenAI的收入增长未达到该季度的预期。 （OpenAI未立即回复我们的置评请求。）有意思的是，OpenAI还在11月17日推出了其旗舰模型的新版本。 收入没有立即增长，这可能表明新模型的发展速度没有达到AI实验室的预期。 换句话说，如果用户希望大量使用新模型，可能需要购买更多积分或升级订阅套餐。 如果用户对这些模型的需求足够旺盛，这可能会帮助OpenAI在未来几个季度提高收入。 与此同时，OpenAI首席财务官Sarah Friar正在大力宣传该公司的广告业务，这有助于OpenAI通过其免费和最低级别的订阅套餐赚取收入。 她在12月3日Axios AI+峰会上演讲的一段视频片段在网上疯传，她在视频中大肆吹捧该公司在网络星期一的广告收入。 “在‘网络星期一’——这只是短短的一天，所以我不想夸大其词——但我们的年化营收额达到了30亿美元，而不到一个月前，我们才刚刚达到20亿美元。 现在，要让这个数字成为稳定的运行率还需要一点时间。”她在视频中说道。 请注意，即使在分享这一统计数据时，她也告诫人们不要对 30 亿美元这个数字过度解读。 毕竟，这是根据一天的收入推算出来的，而且还是在一年中最大的网购日。 🚨 OpenAI的首席财务官透露，他们向《华尔街日报》提供的“30亿美元广告营收”实际上是按一天的数字折算成全年……这一天就是“网络星期一”💀 pic. twitter. com/6XqoEFbTYK 也许更好的解读方式是，OpenAI的广告销售额显然创下了一天的新高，而就在一个月前，他们刚刚达到了另一个营收里程碑。 在OpenAI重新启动上市进程并披露财务状况之前，公众将无法直接评估该公司的财务健康状况。 该公司可能要等到有了不错的增长故事可讲时才会这样做，尤其考虑到其披露的信息预计将显示与数据中心相关的巨额债务和财务承诺。 与此同时，《华尔街日报》报道称，OpenAI的资产负债表上拥有超过1300亿美元的资金，足以支撑其渡过难关。 据路透社报道，截至10月，该公司曾试图再筹集300亿美元来充实其金库，但据报道，该计划已缩减至200亿美元左右。",
-      "originalSummary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态",
-        "模型"
-      ],
-      "score": 91
-    },
-    {
       "title": "Odyssey首席执行官Oliver Cameron教您如何训练机器人",
       "originalTitle": "How to train your robot, with Odyssey CEO Oliver Cameron",
       "source": "The Verge AI",
@@ -171,7 +250,22 @@
         "机器人",
         "模型"
       ],
-      "score": 88
+      "score": 87
+    },
+    {
+      "title": "布鲁克林艺术空间在举办Palantir假日派对后遭遇强烈反弹",
+      "originalTitle": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "date": "2026-12-05T22:46:47.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：AI 热点相关动态",
+      "fullContent": "Pioneer Works是一家位于布鲁克林红钩区的非营利艺术场所，在举办Palantir的假日派对后，该场所正面临强烈的反弹，并被迫道歉。 包括DJ Haram等常驻艺术家在内的数十位艺术家都公开反对Pioneer Works。 该机构被迫取消其Press Play文学艺术节，一名保安因袭击报道活动外抗议活动的《地狱之门》（Hell Gate）记者而被逮捕。 据报道，大多数员工直到Palantir开始为派对布置场地时才得知谁租用了该场地，这导致至少一名员工辞职。 艺术家们几乎立刻开始取消出席活动……在The Verge上阅读完整报道。",
+      "originalSummary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard [&#8230;]",
+      "rawFullText": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard was arrested for assaulting a Hell Gate reporter covering protests outside the event. According to reports, most staff only found out who was renting the space as Palantir began loadout for its party, prompting the resignation of at least one employee . Artists began canceling appearances almost immediate … Read the full story at The Verge.",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 73
     },
     {
       "title": "为加利福尼亚州的公务员提供更多使用人工智能的机会",
@@ -186,52 +280,7 @@
       "tags": [
         "大模型"
       ],
-      "score": 94
-    },
-    {
-      "title": "Jensen Huang 的证词使 Nvidia 的麻烦变得更加严重",
-      "originalTitle": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "date": "2026-12-04T18:52:15.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：算力芯片相关动态”。它主要涉及算力芯片方向，热度评分为 90。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "rawFullText": "",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 89
-    },
-    {
-      "title": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
-      "originalTitle": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "date": "2026-12-04T21:02:42.000Z",
-      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：公司动态相关动态”。它主要涉及公司动态方向，热度评分为 87。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态"
-      ],
-      "score": 86
-    },
-    {
-      "title": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望获得芯片",
-      "originalTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "date": "2026-12-04T22:07:35.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片相关动态",
-      "fullContent": "台湾积体电路制造股份有限公司（台积电）首席执行官魏哲家知道，每个人都想要——渴望、觊觎、期盼——更多的芯片。 这家台湾芯片巨头是全球领先的高端芯片制造商，将满足这一需求。 该公司周五表示，将再向其位于亚利桑那州的大型芯片制造园区投资1000亿美元，该园区目前已有五家工厂。 这一消息是在周五第五家晶圆厂的奠基仪式上宣布的。 “好吧，谢谢你们……给我发出的信号。”魏在直播中说道，这是他对在宣布这一消息后奠基仪式上响起的欢呼声的回应。 “我的意思是，每次与支持者见面，你都需要增加1000亿美元。 这可不是小数目。 总之，我致力于在美国打造最先进的生态系统。 ”这些芯片的买家也出席了发布会，不过正如CNBC在其报道中指出的那样，英伟达首席执行官黄仁勋明显缺席。 苹果公司的蒂姆·库克、AMD首席执行官苏姿丰、博通首席执行官Hock Tan和高通首席执行官克里斯蒂亚诺·安蒙均出席并发表了讲话。 2020 年，台积电选定凤凰城作为其首个美国先进 芯片制造厂，据该公司称，这一决定最初的投资额为120亿美元，此后已增至2650亿美元。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的理想之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的人物提供他们开始新一天所需的信息。 提交您的电子邮件，即表示您同意我们的条款和隐私声明。",
-      "originalSummary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "rawFullText": "",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 81
+      "score": 93
     },
     {
       "title": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
@@ -246,7 +295,52 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 81
+      "score": 80
+    },
+    {
+      "title": "Ash：专为边缘计算打造的领先物理 AI 模型",
+      "originalTitle": "Ash: a leading Physical AI model built for the edge",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "date": "2026-12-04T15:30:06.000Z",
+      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Ash：专为边缘计算打造的领先物理 AI 模型”。它主要涉及模型方向，热度评分为 80。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
+      "rawFullText": "",
+      "tags": [
+        "模型"
+      ],
+      "score": 80
+    },
+    {
+      "title": "The Verge AI：视频生成相关动态",
+      "originalTitle": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "date": "2026-12-04T12:00:00.000Z",
+      "summary": "这条新闻与视频生成相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：视频生成相关动态",
+      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：视频生成相关动态”。它主要涉及视频生成方向，热度评分为 80。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, [&#8230;]",
+      "rawFullText": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera. For better and for worse, these videos feel a lot more real than something … Read the full story at The Verge.",
+      "tags": [
+        "视频生成"
+      ],
+      "score": 80
+    },
+    {
+      "title": "OpenAI：AI 热点相关动态",
+      "originalTitle": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "date": "2026-12-04T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：AI 热点相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 79。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 79
     },
     {
       "title": "Intuit和OpenAI联手打造NightFalcon，以保障复杂工作流程的安全",
@@ -261,22 +355,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 92
-    },
-    {
-      "title": "硅谷，这是你们的王者吗？",
-      "originalTitle": "Silicon Valley, is this your king?",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "date": "2026-12-03T23:15:00.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：算力芯片相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：算力芯片相关动态”。它主要涉及算力芯片方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking [&#8230;]",
-      "rawFullText": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump's ass? Certainly … Read the full story at The Verge.",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 80
+      "score": 91
     },
     {
       "title": "Molmo 3：为开放式视觉-语言模型带来 3D 理解和接地性",
@@ -291,7 +370,7 @@
       "tags": [
         "模型"
       ],
-      "score": 80
+      "score": 79
     },
     {
       "title": "我们如何衡量一致性",
@@ -306,7 +385,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 80
+      "score": 79
     },
     {
       "title": "Pillsbury 正在重新思考如何获取其集体法律知识",
@@ -321,7 +400,22 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 80
+      "score": 78
+    },
+    {
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "date": "2026-12-03T05:01:31.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 72。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 72
     },
     {
       "title": "对前沿智能的需求",
@@ -400,7 +494,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 90
+      "score": 89
     },
     {
       "title": "通过 AI 检测和响应来保障企业安全",
@@ -415,7 +509,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "通过 AI 现代化提升企业网络的价值",
@@ -430,7 +524,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "构建下一代认知网络",
@@ -446,7 +540,7 @@
         "智能体",
         "机器人"
       ],
-      "score": 87
+      "score": 86
     },
     {
       "title": "事实上，Anthropic在密码学方面的爆炸性突破还算不错",
@@ -461,7 +555,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "通过配置实现线束工程：VAKRA给CUGA的启示",
@@ -476,7 +570,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "Hugging Face 开源现状：2026 年秋季",
@@ -491,7 +585,7 @@
       "tags": [
         "开源"
       ],
-      "score": 77
+      "score": 76
     },
     {
       "title": "Hugging Face：模型相关动态",
@@ -506,22 +600,7 @@
       "tags": [
         "模型"
       ],
-      "score": 77
-    },
-    {
-      "title": "MIT Technology Review：机器人相关动态",
-      "originalTitle": "Greater Zurich: A frontier lab for physical AI",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "date": "2026-11-30T13:00:00.000Z",
-      "summary": "这条新闻与机器人相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：机器人相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：机器人相关动态”。它主要涉及机器人方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;",
-      "rawFullText": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without breaking it is the real challenge of physical AI. That is where Greater Zurich comes in. Many regions do robotics research, but few close the loop. In Greater Zurich, an idea can travel from a university whiteboard into simulation, on to a precision workshop, and out to a factory or an Alpine slope, with experts nearby for every step. That loop spans more than just Switzerland&#8217;s biggest city. The Greater Zurich Area stretches from Schaffhausen on the German border to Ticino south of the Alps, across ten administrative divisions, or cantons (Aargau, Glarus, Graubünden, Schaffhausen, Schwyz, Solothurn, Ticino, Uri, Zug, and Zurich). The density is remarkable. This area is home to 68 of Switzerland&#8217;s 109 core robotics companies, 57 of them in the canton of Zurich alone, according to Raiffeisen Economic Research . Even Hollywood comes to Greater Zurich. Disney taught its robotic Olaf character to walk like its animated self for Disneyland Paris using Newton, a physics engine co-developed by Disney Research, NVIDIA, and Google DeepMind—all three groups have research teams in Greater Zurich. Learn: Teaching machines in the lab Follow a robot through Greater Zurich, and its journey begins in a lab. For example, at the University of Zurich, Davide Scaramuzza&#8217;s Robotics and Perception Group built Swift, an AI drone that beat world-champion human pilots . Next door, at ETH Zurich, the four-legged robot ANYmal taught itself to hike up a mountain. And consider ZHAW&#8217;s HERCULES (Humanoid Robots for Cleaning and Sterilization of Medical Equipment) project. It trains humanoids for work in hospital sterilization units, with machine learning and applied AI added to the workflow from the Lucerne University of Applied Sciences and Arts in Zug and the Dalle Molle Institute for Artificial Intelligence in Ticino, a pioneer of AI and machine learning for decades. Breakthroughs from these labs increasingly turn into startups. Swiss robotics startups have raised $1.1 billion in venture capital since 2020 , with a peak of $419 million in 2025. Dealroom ranks ETH Zurich first in Europe for robotics spinout value : 32 spinouts worth a combined $2.9 billion. Since 2020, ETH alumni have founded 192 VC-backed deep tech startups, more than graduates of MIT or Stanford University . Among these startups are ANYbotics, RIVR—later acquired by Amazon—and the unicorn Gravis Robotics. Zurich-based Flexion, founded by former NVIDIA researchers and backed in part by NVIDIA’s venture capital arm NVentures, has raised $50 million to build the “AI brain” for humanoids . Build: Where intelligence meets precision Once a robot has learned a task, it needs a body that can repeat it a million times, safely. That is where the depth of the Swiss industrial sector pays off. Consider Hexagon Robotics&#8217;s AEON humanoid, which is designed, engineered, and assembled in Greater Zurich. After validation programs with BMW Group and Schaeffler, the German supplier plans to put at least 1,000 AEONs to work in its factories worldwide by 2032 . AEON draws on the same precision culture that made Stäubli in Schwyz a global name in industrial robots and brought mobile robots into ETA&#8217;s watch factories in Solothurn. “When you look specifically at this combination of robotics and physical AI, Greater Zurich is truly one of the core epicenters in the world, not just in Europe,” says Arnaud Robert, president and CEO of Hexagon Robotics. Test: Where machines meet the unpredictable The hardest test for physical AI takes place in the world outside the lab. In Aargau, MESH brings robots onto construction sites, where no two days look alike. ANAVIA&#8217;s unmanned helicopters train in the open alpine valleys of Glarus. In Uri, Graubünden, and Ticino, the Alpine Drone Consortium is creating test zones with steep terrain and fast-changing weather. And in Schaffhausen, Empa&#8217;s Competence Centre for Sustainability Robotics, tests machines built for sustainability goals. A machine that copes here can cope almost anywhere. Why global tech leaders build here Many of the world&#8217;s biggest tech companies recognized this region&#8217;s potential long ago. Google opened its Zurich engineering site, its largest outside the U.S., more than two decades ago; Disney Research, NVIDIA, Apple, Meta, Microsoft, Anthropic, OpenAI, and MistralAI followed. Newer arrivals come for physical AI itself: Chinese robot maker Estun Automation, which chose Zug as its gateway to Europe, and German humanoid maker NEURA Robotics, whose founder and CEO David Reger calls Greater Zurich “the ideal place to advance the next generation of humanoid systems.” The talent is here to match. Switzerland continues to top IMD&#8217;s World Talent Ranking , Zurich ranks third in Europe for the number of AI engineers and second for their density , and QS World University Ranking named ETH Zurich the best university in Europe in 2025 . Roland Siegwart, head of the university’s Autonomous Systems Lab, estimates that ETH trains as many robotics students and doctoral candidates as the Bay Area&#8217;s leading universities. One in three robotics leaders here comes from outside the region, yet the market is “still underserved,” says Enact Intelligence founder and CEO Manuel Galliker. For companies hiring now, the window is open. Add political stability, predictable regulation, and strong intellectual property protection, which make the region a safe place to build, and it is no surprise that Switzerland tops WIPO&#8217;s 2026 Global Innovation Index , and that the Greater Zurich region has become a place where long-term R&D bets pay off. The United States is known for the capital. China is known for the speed. Greater Zurich is now known for the labs where physical AI is built and tested. For companies looking toward the future, the question is not only what to build, it is where. For R&D leaders weighing their next location, Greater Zurich Area offers a confidential introduction to research partners, test environments, and talent across the region. Start the conversation . This content was produced by the Greater Zurich Area. It was not written by MIT Technology Review’s editorial staff.",
-      "tags": [
-        "机器人"
-      ],
-      "score": 77
+      "score": 76
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -536,37 +615,37 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 71
+      "score": 70
     },
     {
-      "title": "Hugging Face：AI 热点相关动态",
-      "originalTitle": "Edge AI in wonderland",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-      "date": "2026-11-30T11:16:32.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 73。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
+      "title": "MIT Technology Review：AI 热点相关动态",
+      "originalTitle": "AI has helped crack the No. 1 problem in math. What now?",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "date": "2026-11-30T18:19:07.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 68。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
+      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp; sign up here . At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. “It is an amazing moment in the history of mathematics,” Gowers said. And yet after a summer of shock and awe, he admitted to feeling a little numb: “It’s a surprise, but it’s a surprise of a kind that I’ve got used to.” The question now, Gowers said, is what’s next. Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt to win kudos for their respective models. “Because the Riemann hypothesis was regarded as the No. 1 problem, that line of progression has maybe reached its end,” he said. “It’s not clear what’s going to happen now.” Gowers is not the only person wondering. The internet is awash with wild-eyed speculation . In one current argument, this year’s rapid drumbeat of superhuman breakthroughs in math is a sure sign that AGI has arrived, and we are on the cusp of some very real, possibly painful upsets to everyday life. Just days after Alpöge announced his solution to the Riemann hypothesis, rumors emerged that the top AI companies may be sitting on new math results that could break encryption, the crucial mechanism underpinning internet security. If that’s true (and, please note, that’s a big “if&#8221;), then everything from web browsing to banking to Pete Hegseth’s private Signal chats could be derailed overnight. (Read my colleague Amit’s explainer to get up to speed on everything you need to know.) [Update: Panic over! It&#8217;s actually fine .] On a brighter note, many are betting that AI will now come for biology as well. The hope is that the technology could soon help smash through long-standing roadblocks in medicine. That’s certainly the stated goal of all the main labs. “If today we look at things like cancer, Alzheimer’s, heart disease, mental illness—these will be relics of the past in, I think, less than a decade,” Anthropic CEO Dario Amodei said in a recent IPO promo reel . Amodei’s words echo those of DeepMind cofounder Demis Hassabis, now CEO of the drug-development spinout Isomorphic. Last year, Hassabis told Scott Pelley on 60 Minutes that with the help of AI we might be able to cure all diseases within the next decade or so. To that end, AI firms are hiring biologists and buying startups with expertise in the messy and painstaking parts of drug development. Anthropic has set up its own wet lab . In October, OpenAI bought Orchestra Bio , a startup that builds agents that help monitor and manage the drug development pipeline. The last few years have seen a lot of money thrown at AI-assisted drug development. AI can help select the most promising molecules, saving time in the early stages of the process . Dozens of fast-tracked drugs designed with the help of AI are now going through clinical trials. But that’s where many could fail. The trouble is that medicine is nothing like math. Checking that a math result is correct can be done relatively quickly with a computer; checking that a drug works in human bodies takes years (as well as actual human bodies). As Yann LeCun, former chief AI scientist at Meta and now CEO of the startup Advanced Machine Intelligence Labs, wrote on LinkedIn last week: “The speed of progress we’ve seen in games, mathematics, coding, and robot simulation, where evaluation is entirely automated, DOES NOT carry over to tasks in which evaluation involves real-world experiments.” Vas Narasimhan, CEO of the pharma giant Novartis (and a board member at Anthropic), has also poured cold water on the hype. AI won’t cure cancer in the next 10 years, he told the Financial Times last week: “The real underlying issue we face is that we only understand about, we would argue, 5% of what goes on in the human body.” In other words, there is no way to avoid running trials to learn exactly what a drug does. There just isn’t the data to train models to jump straight to an answer in biology the way there is in math. At best it might be possible to cut the average time it takes to develop a drug from 12 years to eight, said Narasimhan.&nbsp;&nbsp; Here’s one way to think about what math means for medicine. Perhaps the AI industry is at a threshold similar to the one it was at in 2016. DeepMind had just taken game-playing AI as far as it could go with AlphaZero, a model that stunned the world by beating a human grand master at the complex boardgame Go. Nobody had seen this coming. What would be next? On the back of that win, DeepMind switched gears and started to apply its technology to the problem of protein folding . The result was AlphaFold (and a Nobel Prize for Hassabis and co-creator John Jumper). It was a clear breakthrough. AlphaFold has since become an everyday tool for scientists around the world. But it has not by itself helped cure any diseases. “We’ve had a summer of very significant surprises, it just felt like a natural next step,” Gower said at last week’s conference, speaking about the Riemann hypothesis. But medicine is not the next step after math. It will require slow and careful work to bridge that gap.",
       "tags": [
         "AI 热点"
       ],
-      "score": 71
+      "score": 68
     },
     {
-      "title": "Hugging Face：智能体相关动态",
-      "originalTitle": "Evaluating agents entirely on the Hub",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/agent-evals-on-the-hub",
-      "date": "2026-11-28T00:00:00.000Z",
-      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：智能体相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：智能体相关动态”。它主要涉及智能体方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：智能体相关动态",
-      "rawFullText": "",
+      "title": "MIT Technology Review：AI 热点相关动态",
+      "originalTitle": "Here’s what you need to know about AI’s potential threat to encryption",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "date": "2026-11-30T16:40:30.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 68。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
+      "rawFullText": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have huge implications for encryption, data security, and geopolitics. The report sent the computer science world into a frenzy of speculation over the weekend, drawing comment from Elon Musk and warnings that financial data could be at risk. Others have urged caution in the absence of any evidence. What happened? Last week, the influential computer scientist and blogger Scott Aaronson posted that he was “virtually certain” the frontier AI labs Anthropic and OpenAI had one or more “bombshells” that could be relevant to cryptanalysis, the study of breaking codes. He said his analysis was based on multiple reliable sources. The story soon picked up steam, amplified by Elon Musk and others, and coalesced into a rumor that AI had made a breakthrough in the challenge of breaking numbers down into their smallest prime factors. For instance, the prime factors of 15 are 3 and 5.&nbsp; This is easy to do with small numbers, but it grows rapidly more difficult as the number gets bigger: With current technology and the best algorithm available, factoring the 617-digit numbers used in standard RSA keys would take longer than the age of the universe. That could be about to change. Why does this matter? The difficulty of factoring large numbers is the key to RSA encryption, which underpins the security of many online systems. In simple terms, it works like this: Every RSA key starts with two large secret prime numbers, which are multiplied together to create a public key. That public key can be used to lock messages, but only someone who knows the original prime numbers can unlock those messages or create valid digital signatures. Multiplying two numbers together is easy, but working backwards from the product to find them is exceptionally hard. It’s this lopsidedness that protects much online data. Mathematicians make a distinction between problems that can be solved in “polynomial time”—meaning that they grow harder at a manageable and predictable rate—and those that cannot. There is already an algorithm—Shor’s algorithm—that can do factoring in polynomial time, but it requires a quantum computer that has not yet been built.&nbsp; Security experts have long been warning about “Q-Day”—a quantum apocalypse where encryption breaks down, online systems become vulnerable, and state secrets spill out into the public domain. There have also been rumors that state actors have been stockpiling encrypted data in the hopes that a future quantum computer could crack it.&nbsp; Factoring large numbers in polynomial time would, theoretically, mean that RSA encryption could be broken without waiting for quantum hardware to be good enough. It’s also been rumored that elliptic curve cryptography, another widely used form of encryption, could be under threat. More broadly, if AI can solve a problem like factoring in polynomial time rather than “exponential time,” it suggests that many other mathematical problems could be much more easily solvable than previously thought. Is this credible? Probably. There have been some astonishing mathematical breakthroughs in AI in recent weeks. Most notably, the Riemann hypothesis—arguably the most important unsolved problem in math—was solved by a mathematician employed by Anthropic, Levent Alpöge, in partnership with Claude. And the rumors didn’t come from nowhere: In September, an Anthropic engineer named Steve Weis used Claude to help factor a 270-digit number—although he did it not by discovering a new algorithm but by using AI to help coordinate computing capacity.&nbsp; Earlier this month, researchers at Google DeepMind reported that AI agents working under human supervision had found two weaknesses in 1,024-bit RSA systems. So it’s clearly something the frontier labs are putting resources behind.&nbsp; What’s going on could also be something entirely unrelated to RSA encryption. Another rumor suggests that lattice-based cryptography, which has been used as a replacement for RSA in some post-quantum cryptography systems, could be under threat.&nbsp; How bad is this? It’s too early to tell, but there are a few reasons not to panic. Even if AI has discovered an algorithm that can solve factoring in polynomial time—and right now there’s no evidence of that beyond rumors—it doesn’t necessarily mean the algorithm will actually be able to factor large numbers quickly enough to be useful. It could still take thousands of years of computing time on the world’s best supercomputer, which—no offense—no one is going to be deploying to crack into your Instagram DMs.&nbsp; What’s more, because of the threat posed by Shor’s algorithm, much of today’s web traffic has already switched over to post-quantum key exchange, which doesn’t rely on factoring. Large messaging platforms like iMessage and WhatsApp don’t rely on RSA either.&nbsp; It’s possible that AI could make breaking down the math underpinning post-quantum encryption easier too, but there’s no compelling evidence of that just yet. Finally, if the rumors are indeed true, it seems the frontier labs are being relatively responsible and not releasing the algorithm to the public. But on the other hand … This could be only the beginning. Proving that factoring can be solved in polynomial time could open the floodgates to more efficient factoring algorithms that can be run without access to huge computing power. The other foundations of cryptography could follow the same path.&nbsp; State-sponsored cyberattacks and hacks could become a lot easier, and we might move toward a post-security world where it’s difficult to trust that the messages you receive are coming from where you think they are. Any intelligence agency that has been stockpiling encrypted data might suddenly be able to read it, without waiting for a quantum computer.&nbsp; A lot of systems have been upgraded from RSA, which should buy a bit of time, but some systems cannot be modernized so easily: hospital networks, critical infrastructure, air traffic control. This is all extremely speculative, though—and the same AI systems that are breaking new ground in mathematics could help design even more effective methods for securing data.&nbsp; What will happen next? Anthropic and OpenAI are yet to comment on the rumors or release any confirmation that they are true or false. Other recent rumors about mathematical breakthroughs have generally been confirmed quickly by the people involved. On Sunday, Steve Weis, the Anthropic software engineer who used Claude to factor RSA-896, posted the link to the website for the newly formed Cryptography Incident Review Group, a group of 21 cryptographers “aiming to review and help navigate cryptanalytic advances.” There’s a link on the site to a forthcoming statement, which has not yet been published. Weis later clarified this group is not officially linked to Anthropic and that his post was not intended to be an announcement of anything.&nbsp; On Monday, Nadim Kobeissi, a cryptographer in Paris, claimed to have seen a copy of a cryptanalytic result that Anthropic plans to publish in the next 24 hours. He posted on X that it was “very significant” but did not concern RSA.&nbsp;",
       "tags": [
-        "智能体"
+        "AI 热点"
       ],
-      "score": 77
+      "score": 68
     }
   ]
 }
