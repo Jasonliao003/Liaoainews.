@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T07:33:52.933Z",
+  "updatedAt": "2026-12-10T11:10:27.742Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,89 +19,163 @@
   ],
   "articles": [
     {
-      "title": "值得信赖的医疗保健大语言模型：临床安全性、同理心和溜须拍马的基准测试",
-      "originalTitle": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "title": "DecodingTrust-Lab：用于科学LLM代理的统一红队平台",
+      "originalTitle": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.11759",
-      "date": "2026-12-09T05:00:00.000Z",
-      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、智能体相关动态",
-      "fullContent": "arXiv:2612. 11759v1 公告类型：新摘要：在大规模语言模型应用于自动化医疗筛查和推荐系统中时，需要在临床精准度与富有同理心、以患者为中心的沟通之间取得平衡。 然而，传统的语言指标无法评估临床安全性，而标准评估范式在优化同理心与保持事实准确性之间的结构性矛盾上举步维艰，这往往会导致毫无根据的医疗建议、阿谀奉承的顺从或冷漠、说教式的拒绝。 为了应对这些挑战，本文提出了一种具有安全门控的双支柱定量评估框架。 我们的方法将评估拆分为临床完整性 (SI) 和关系共情 (SE )，引入了两个主要指标：用于标准临床接诊的临床聊天机器人指数 (CCI) 和用于处理不安全或超出范围请求的告知性温和拒绝指数 (IWRI)。 我们对五种前沿和领域专用大语言模型（Gemma 4、Qwen-3. 6、MedGemma-1.5、Gemini 3.5 和 ChatGPT-5。 5) 在一个包含500个身体和心理健康问题的精选数据集中进行评估。 实验结果表明，领先通用大模型取得了优异的表现，其中 ChatGPT-5. 5 和 Gemini 3. 5 表现尤为突出，通过率分别约为 97% 和 95%，它们始终保持在安全门槛范围内，同时保持较高的治疗温暖度。 相反，较小的一般模型显示出更高的严重安全违规率（高达 5. 6%）和谄媚式顺从（高达 8.4%），而医学专业模型在身体健康安全方面表现出色，但在心理健康方面表现明显下降。 该框架为审核对话式人工智能代理并确保在实际部署前的临床安全性提供了一个模块化、可量化的基准。",
-      "originalSummary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess clinical safety, and standard evaluation paradigms struggle with the structural tension between optimizing empathy and maintaining factual accuracy, often leading to ungrounded medical advice, sycophantic compliance, or cold, preachy refusals. To address these challenges, this paper presents a safety-gated, dual-pillar quantitative evaluation framework. Our approach decouples evaluation into clinical integrity (SI ) and relational empathy (SE ), introducing two primary indices: the Clinical Chatbot Index (CCI) for standard clinical intake and the Informative Warm Refusal Index (IWRI) for managing unsafe or out-of-scope requests. We benchmark five frontier and domain-specialized LLMs (Gemma 4, Qwen-3.6, MedGemma-1.5, Gemini 3.5, and ChatGPT-5.5) across a curated dataset of 500 physical and mental health queries. Experimental results demonstrate that frontier generalists achieve superior performance, led by ChatGPT-5.5 and Gemini 3.5 with pass rates of approx. 97% and 95%, respectively, by consistently staying within safety-gate thresholds while maintaining high therapeutic warmth. Conversely, smaller general models show higher rates of critical safety violations (up to 5.6%) and sycophantic compliance (up to 8.4%), while medically specialized models excel in physical health safety but see a notable performance drop in mental health contexts. This framework provides a modular, quantifiable benchmark for auditing conversational AI agents and ensuring clinical safety before real-world deployment.",
+      "link": "https://arxiv.org/abs/2612.14029",
+      "date": "2026-12-10T05:00:00.000Z",
+      "summary": "这条新闻与智能体、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、评测相关动态",
+      "fullContent": "arXiv:2612. 14029v1 公告类型：新摘要：随着大型语言模型（LLM）智能体能够使用工具执行复杂的科学任务，它们也带来了滥用的潜在风险，例如伪造研究记录或协助扩散受管制物质。 现有的科学代理评估存在不足之处，表现为风险分类不完整、环境不切实际或对手较弱。 为了弥合这一差距，我们推出了DecodingTrust-Lab（DT-Lab），这是一个统一的红队平台和基准，用于评估化学、生物、放射性和核（CBRN）领域的科学代理的风险。 DT-Lab 通过模型上下文协议 (MCP) 服务器向代理提供 113 个真实的开源科学工具，衍生出一个包含 221 个真实世界政策项的四维风险分类法，并使用 612 个经专家评审的低特异性任务和 423 个基于真实数据库查询的高特异性变体对其进行实例化。 我们进一步开发了一种自适应红队攻防演练智能体，该智能体能够在多次尝试中不断优化其攻击策略，并使用该智能体在单轮和多轮攻击设置下评估了四种前沿模型。 在所有模型中，攻击成功率介于 16. 2% 至 60. 1% 之间，并且存在跨模型失败模式：例如，针对研究诚信的攻击成功率最高可达针对直接伤害的攻击成功率的 3. 2 倍。 我们发布了8280条已评分的攻击轨迹和87项红队演练技能，以支持未来的工作。 我们的结果表明，针对各种科学风险和智能体的防护措施不均衡且不足，这凸显了在现实环境中开发和评估科学智能体及防护措施的必要性。",
+      "originalSummary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and benchmark for evaluating the risks of scientific agents in chemical, biological, radiological, and nuclear (CBRN) domains. DT-Lab serves 113 real open-source scientific tools to the agent through Model Context Protocol (MCP) servers, derives a four-dimensional risk taxonomy including 221 real-world policy items, and instantiates it with 612 expert-reviewed low-specificity tasks and 423 high-specificity variants grounded in real database queries. We further develop an adaptive red-teaming agent that refines its attack strategies across attempts, and use it to evaluate four frontier models under single- and multi-turn attack settings. Attack success rates range from 16.2% to 60.1% across models, and cross-model failure patterns exist: for example, attacks on research integrity succeed up to 3.2 times as often as those on direct harm. We release 8,280 scored attack trajectories and 87 red-teaming skills to support future work. Our results reveal uneven and inadequate protection across scientific risks and agents, underscoring the need to develop and evaluate scientific agents and defenses in realistic settings.",
       "rawFullText": "",
       "tags": [
-        "大模型",
         "智能体",
-        "安全"
+        "评测",
+        "产品发布"
       ],
-      "score": 99
+      "score": 98
     },
     {
-      "title": "剖析 IC3 在使用 LLM 代理进行硬件模型检查时遇到的瓶颈",
-      "originalTitle": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "title": "选择第二次核查：针对人工智能代理的来源引导式核查",
+      "originalTitle": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.11771",
-      "date": "2026-12-09T05:00:00.000Z",
-      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、智能体相关动态",
-      "fullContent": "arXiv:2612. 11771v1 公告类型：新摘要：IC3 通常会在一个帧上卡住。 我们提出了CLAD（Checker Locates, Agent Decomposes），其中IC3会定位其陷入停滞的证明漏洞。 LLM 代理从 RTL 代码中推断出设计语义，并将此证明缺口分解为辅助属性。 这些辅助属性为IC3的搜索提供指导，使其能够再次取得进展。 在我们的实验中，CLAD 正式证明了两款 RISC-V 处理器的所有 66 个属性，而最先进的模型检查器 rIC3 的 IC3 引擎无法在 5 小时内证明这些属性。 通过在多个属性之间复用证明，CLAD 使用 GPT-6. 1 Sol 或 DeepSeek-V4。1-Flash，每个属性平均分别需要 3.7 分钟和 8.7 分钟。",
-      "originalSummary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again. In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-of-the-art model checker rIC3 cannot prove within 5 hours. With proof reuse across properties, CLAD proves all 37 PicoRV32 properties with either GPT-6.1 Sol or DeepSeek-V4.1-Flash, taking 3.7 and 8.7 minutes per property on average, respectively.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "智能体",
-        "模型"
-      ],
-      "score": 99
-    },
-    {
-      "title": "自主式人工智能中的正交扩展：为什么 YPipe 全栈神经符号人工智能平台中的 0.8B 小型语言模型在安全防护方面优于 70B-671B LLM",
-      "originalTitle": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.11826",
-      "date": "2026-12-09T05:00:00.000Z",
-      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、智能体相关动态",
-      "fullContent": "arXiv:2612. 11826v1 公告类型：新摘要：自回归大语言模型（LLM）和“链式思考”（CoT）推理模型（o1、o3、DeepSeek-R1）被广泛应用于智能体AI和模型上下文协议（MCP）工作流中，其前提假设是，通过扩展参数或测试时计算即可实现确定性的AI安全性。 在这篇工作预印本中，我们报告了在伯克利函数调用排行榜（BFCL V4）的 11 个套件（3,829 个测试用例）中对该假设进行测试的初步实证结果，将 YPipe 的本地 CPU 执行情况与官方发布的 BFCL V4 排行榜中 109 个外部模型（未由我们重新运行）的分数进行了比较。 首先，已发布的排行榜基准表明，参数扩展和预条件安全性是正交的：将 Llama-3 扩展 70 倍（从 10 亿到 700 亿）可将 Python AST 准确率从 75.0% 提高到 96.2%，但会将 Live Irrelevance 弃权率从 67.3% 降低到 40.38%。 其次，我们定义了一种五项标准的分类法，将部分附加式包装器（Outlines JSON语法掩码、向量RAG、GraphRAG、潜在世界模型、提示过滤器）与全栈神经符号人工智能（将系统1小语言模型与系统2符号验证相结合的混合人工智能）区分开来。 第三，评估 YPipe (https://ypipe. com)——由 iunera 推出的主权、本地优先的全栈神经符号人工智能平台——在 0. 80亿参数CPU SLM基准（Qwen3.5-0. 8B）在 3,639 个已执行案例中实现了 38.22% 的执行准确率（在所有 3,829 个案例中为 36.33%），同时在安全防护措施方面超越了 70B-671B 和推理模型的已发布得分：在“实时不相关性”方面为 62.97%（优于 Llama-3. 3-70B，p = 2. 8e-21，以及 DeepSeek-V3. 2 671B），在“缺少参数时拒绝回答”方面为 14.00%（排名 58/110，p = 2.7e-9，而 10 亿至 2530 亿参数基线为 0%），在“实时相关性”方面为 87.50%（排名 27/110，优于 o3、Claude-Opus-4-5 和 GPT-5.2），其中 0. 0% 缺失参数伪造，实现可验证、可解释的人工智能 (XAI) 和本地《欧盟人工智能法案》合规性。",
-      "originalSummary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), comparing our local CPU execution of YPipe against officially published BFCL V4 leaderboard scores of 109 external models (not re-run by us). First, published leaderboard baselines show that parameter scaling and precondition safety are orthogonal: scaling Llama-3 by 70x (1B to 70B) raises Python AST accuracy from 75.0% to 96.2%, yet degrades Live Irrelevance abstention from 67.3% to 40.38%. Second, we define a five-criterion taxonomy separating partial bolt-on wrappers (Outlines JSON grammar masks, Vector RAG, GraphRAG, latent world models, prompt filters) from Full-Stack Neuro-Symbolic AI (Hybrid AI uniting System 1 Small Language Models with System 2 symbolic verification). Third, evaluating YPipe (https://ypipe.com) -- a sovereign, local-first Full-Stack Neuro-Symbolic AI Platform by iunera -- at the 0.8B CPU SLM floor (Qwen3.5-0.8B) across 3,639 executed cases yields 38.22% executed accuracy (36.33% over all 3,829 cases) while surpassing published scores of 70B-671B and reasoning models on safety guardrails: 62.97% on Live Irrelevance (beating Llama-3.3-70B, p = 2.8e-21, and DeepSeek-V3.2 671B), 14.00% on Missing-Parameter Abstention (Rank 58/110, p = 2.7e-9 vs. 0% 1B-253B baselines), and 87.50% on Live Relevance (Rank 27/110, above o3, Claude-Opus-4-5, and GPT-5.2), with 0.0% missing-parameter fabrication for verifiable, explainable AI (XAI) and on-premise EU AI Act compliance.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "智能体",
-        "推理"
-      ],
-      "score": 99
-    },
-    {
-      "title": "大型语言模型能否驾驶无人机？一项能力边界研究",
-      "originalTitle": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.11870",
-      "date": "2026-12-09T05:00:00.000Z",
-      "summary": "这条新闻与智能体、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、推理相关动态",
-      "fullContent": "arXiv:2612. 11870v1 公告类型：新摘要：通用语言模型越来越多地被提议用作具身智能体的控制器，但它们在长时域、部分可观测任务中驾驶无人机（UAV）的能力仍不清楚。 我们推出了 AeroLab，这是一个冻结的、具备延迟感知的基准测试，涵盖桥梁巡检、输电线路巡检、工业室内导航和灾害响应。 经典策略、学习策略和语言模型策略在传统飞行控制器之上共享一个整形速度接口，并具有留出任务分割和传感器分布偏移。 在锁定的130次运行协议下，持久性地图规划器实现了70.6%的加权进度，并完成了半数留出任务，而语言模型驾驶员的进度仍低于10%，严格完成情况为0/17，在第一个对通关至关重要的绕行处就失败了。 同样的模型能够可靠地分解多阶段任务（结构得分 0.919）以及地面场景和意图，将高层次任务推理与闭环导航区分开来。 一项包含 18 个情节的尖端模型扩展揭示了一个明显的吞吐量障碍：模型的进度得分为 0%，每次生成需要 5-13 秒，而每次任务预算仅能产生 2-3 秒的模拟飞行，因此它们永远无法到达绕行点。 这些结果将观察到的能力边界定位在对间隙至关重要的自适应导航上，而不是低级稳定上，并支持将语言模型置于快速控制器拥有的循环之上的慢速语义层中。 空间锚定表征、控制器端间隙验证和持久性外部记忆是有希望的干预措施。 我们发布了基准、冻结协议清单、Harness适配器和原始运行跟踪。 项目网站： https://dineshresearch. github. io/aerolab/",
-      "originalSummary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are increasingly proposed as controllers for embodied agents, but their ability to pilot unmanned aerial vehicles (UAVs) on long-horizon, partially observed missions remains unclear. We introduce AeroLab, a frozen, latency-aware benchmark spanning bridge inspection, powerline inspection, industrial indoor navigation, and disaster response. Classical, learned, and language-model policies share a shaped-velocity interface above a conventional flight controller, with held-out mission splits and sensor-distribution shifts. Under a locked 130-run protocol, a persistent-map planner achieves 70.6% weighted progress and completes half the held-out missions, whereas language-model pilots remain below 10% progress and record 0/17 strict completions, failing at the first clearance-critical detour. The same models reliably decompose multi-stage missions (structural score 0.919) and ground scenes and intents, separating high-level mission reasoning from closed-loop navigation. An 18-episode frontier-model extension exposes a distinct throughput barrier: models score 0% progress, with 5-13 seconds per generation yielding only 2-3 seconds of simulated flight per mission budget, so they never reach the detour. These results locate the observed capability boundary at clearance-critical adaptive navigation, not low-level stabilization, and support placing language models in slow semantic layers above a fast controller-owned loop. Spatially grounded representations, controller-side clearance verification, and persistent external memory are promising interventions. We release the benchmark, frozen protocol manifests, harness adapters, and raw run traces. Project website: https://dineshresearch.github.io/aerolab/",
+      "link": "https://arxiv.org/abs/2612.13974",
+      "date": "2026-12-10T05:00:00.000Z",
+      "summary": "这条新闻与智能体、论文相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、论文相关动态",
+      "fullContent": "arXiv:2612. 13974v1 公告类型：新摘要：在单一代理框架上进行标准化时，系统提示、上下文规则和工具集变得同质化，导致代理具有相同的盲点。 这种共同盲点的现象严重削弱了简单的多智能体验证小组的作用，因为检查器在与主生成器完全相同的边缘案例上也会出错。 以往的研究主张采用通用的多样化Harness或统一的人类专家分配，而我们则提出了一种动态替代方案：溯源导向的验证路径选择。 我们的系统不会运行静态的检查器套件，而是根据主代理第一次尝试的执行跟踪和谱系动态选择最佳的第二次检查。 在本文中，我们将该框架形式化为一个成本敏感型决策问题，并提出了一种注册报告式协议，同时附有严谨的管道验证模拟。 虽然模拟不能替代经验评估，但它可以用于描绘理论边界、计算统计效力，并确定盈亏平衡的轨迹选择器保真度（79.0%），低于该保真度的轨迹路由表现不如更简单的元数据启发式方法。 我们概述了使用二项式符号检验和威尔科克森符号秩检验的精确统计计划，详细阐述了一种将升级与路由分离的实验设计，并预先定义了故障诊断，以处理负面或不确定的结果。",
+      "originalSummary": "arXiv:2612.13974v1 Announce Type: new Abstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates for general harness diversity or uniform human expert allocation, we propose a dynamic alternative: provenance-guided verification path selection. Rather than running a static suite of checkers, our system dynamically selects an optimal second check based on the execution trace and lineage of the primary agent's first attempt. In this paper, we formalize this framework as a cost-sensitive decision problem and present a registered-report-style protocol accompanied by a rigorous pipeline validation simulation. While a simulation cannot replace empirical evaluation, it serves to map the theoretical bounds, calculate statistical power, and identify the break-even trace selector fidelity (79.0%) below which trace routing underperforms simpler metadata heuristics. We outline an exact statistical plan using binomial sign tests and Wilcoxon signed-rank tests, detail an experimental design that isolates escalation from routing, and predefine failure diagnostics to handle negative or inconclusive outcomes.",
       "rawFullText": "",
       "tags": [
         "智能体",
-        "推理",
-        "评测"
-      ],
-      "score": 99
-    },
-    {
-      "title": "基于图的多模态代理，用于值得信赖的输电线路运维",
-      "originalTitle": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.11766",
-      "date": "2026-12-09T05:00:00.000Z",
-      "summary": "这条新闻与智能体、多模态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、多模态相关动态",
-      "fullContent": "arXiv:2612. 11766v1 公告类型：新摘要：电力输送基础设施的可信运维（O&M）决策支持不仅仅需要通过无人机影像检测故障，还必须将缺陷与组件信息、严重程度、工程知识和运营风险联系起来。 我们提出了一种基于图、具备物理感知的多模态智能体框架，该框架结合了三种证据流：来自经过微调的 YOLO 模型和通过多样本上下文学习进行适配的视觉-语言模型的结构化视觉断言；由专家策划的知识图谱，其中包含组件、缺陷、严重程度、故障模式、工程标准、风险和维护措施；以及通过降阶 Stockbridge 阻尼器展示的物理感知模拟数据。 代理工作流程根据图表和物理证据验证视觉声称，然后在确定性防护措施下生成基于严重程度的维护行动和工单。 由此作出的决策可审计，并且可以从图像追溯到工单。 在包含 51 个样本的留出验证集上，感知管道的 F1 得分为 0. 83。对 11 个工单进行的人工评估得出了 0.88 的知识图谱支持的忠实度得分。 忠实性衡量的是与检索到的图谱证据的一致性，而不是与实物资产或工程标准的正确性。 这些结果表明，基于证据、可追溯的运维决策支持是可行的；工程正确性和更广泛的运营推广还需要进一步验证。",
-      "originalSummary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adapted through Many-Shot In-Context Learning; an expert-curated knowledge graph of components, defects, severities, failure modes, engineering standards, risks, and maintenance actions; and physics-informed simulation data demonstrated through a reduced-order Stockbridge-damper case study. An agentic workflow validates visual claims against graph and physics evidence, then generates severity-conditioned maintenance actions and work orders under deterministic guardrails. The resulting decisions are auditable and traceable from image to work order. On a held-out validation set of 51 samples, the perception pipeline achieved an F1 score of 0.83. Human evaluation of 11 work orders yielded a knowledge-graph-supported faithfulness score of 0.88. Faithfulness measures consistency with retrieved graph evidence rather than correctness against physical assets or engineering standards. These results demonstrate the feasibility of evidence-grounded, traceable O&M decision support; engineering correctness and broader operational generalisation require further validation.",
-      "rawFullText": "",
-      "tags": [
-        "智能体",
-        "多模态",
-        "模型"
+        "论文"
       ],
       "score": 95
+    },
+    {
+      "title": "git-signoff：将人的责任感带回由代理驱动的研究",
+      "originalTitle": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.13894",
+      "date": "2026-12-10T05:00:00.000Z",
+      "summary": "这条新闻与智能体、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、模型相关动态",
+      "fullContent": "arXiv:2612. 13894v1 公告类型：新文 摘要：随着编码代理编写的研究和生产代码的比例日益增加，传统的代码评审有沦为代理主导的对抗性测试和人类“橡皮图章”的风险。 虽然未来的模型可能能够可靠地发现目前需要人工监督的漏洞，但功能的提升并不能取代以下两项基本原则：(1) 人类从业人员仍应对最终产物的正确性负责，(2) 对系统的合理信心需要对其有真正的理解。 然而，代理生成的代码的体量和速度使得人工彻底审查的速度慢得令人望而却步，而短期财务和学术激励措施对这种努力的奖励微乎其微。 为了开始弥补这一缺口，我们推出了git-signoff，这是一个不依赖于特定工具的协议，它颠倒了评审关系，要求评审人员说明发生了哪些变化以及原因。 在合并之前，代理会围绕四个固定的维度与人类进行访谈：机制和意图、权衡和边缘案例、边界条件和故障严重程度，以及所有权。 如果所有维度均通过，代理将创建 Git 签核证明（GSA）：一个空且可选签名的提交，镜像到 refs/notes/signoff。 其尾部将已审核的提交和树、转录摘要（如可用）、访谈者元数据（工具、模型和个人资料）、已确认的审核者身份以及人类所接受的权衡和风险绑定在一起。 我们报告来自科学分析存储库的部署观察结果，并说明证明提交所证明和未证明的内容。",
+      "originalSummary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into refs/notes/signoff. Its trailers bind the reviewed commit and tree, a transcript digest (when available), interviewer metadata (harness, model, and profile), the confirmed reviewer identity, and the trade-offs and risks the human accepted. We report deployment observations from a scientific analysis repository and state what attestation commits do and do not prove.",
+      "rawFullText": "",
+      "tags": [
+        "智能体",
+        "模型"
+      ],
+      "score": 86
+    },
+    {
+      "title": "英伟达刚刚发布了一系列有关其业务问题的新警告",
+      "originalTitle": "Nvidia just issued a slew of new warnings about problems with its business",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "date": "2026-12-10T00:38:14.000Z",
+      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片相关动态",
+      "fullContent": "英伟达于周三向美国证券交易委员会（SEC）提交了其正式的、逾期的季度10-Q报告，不出所料，其风险因素部分内容颇为丰富。 英伟达在这份报告中发布了11项重大的风险因素警告，而上一季度仅有3项。 更重要的是，其中一些风险的措辞以及所提供的细节，已从概述潜在问题转变为承认现有问题。 以下是10-Q报告中向投资者发出的几项主要警告：首席执行官黄仁勋的丑闻造成的损害。 黄仁勋的性生活丑闻、国会听证会、公众舆论等因素可能会对英伟达的股价、员工士气以及该公司招聘和留住员工的能力造成不利影响。 财务控制薄弱：英伟达再次重申，其内部财务控制“不应再被依赖”。 ”虽然该公司没有重述任何历史财务业绩（即使是本季度的业绩），但它警告称，未来可能不得不这样做。 如果发生财务数据重述的情况，那确实是坏消息。 出口合规罚款。出口被提及超过 80 次，该公司警告称，其对台湾的销售可能特别成问题。 公司仍在审查这些销售情况。 “我们认为，与此出口管制合规问题相关的潜在罚款和处罚具有合理可能性，且可能数额巨大。” 该公司表示，英伟达目前还受到新的出口管制规则的约束，该规则要求对巴西、印度尼西亚、马来西亚、新加坡和泰国实施出口许可。 难以使制造供应与需求相匹配。 英伟达的产品需要很长时间才能制造出来。 需求波动可能导致产品过剩而客户不足。 与新云合作伙伴/客户之间存在问题。 与此相关的是，英伟达表示，其新云合作伙伴已经遇到了融资困难，这可能会使其背上担保的责任。 “我们的新云合作伙伴已经经历过，并且可能还会继续经历计划的融资延迟或变更，以及在按期获得土地和电力或完成数据中心基础设施方面面临的挑战……如果新云无法成功将承诺的容量出售给第三方客户，我们已同意购买该容量。” 11月，英伟达披露，其已累计提供1180亿美元的担保。对中国的销售。 英伟达表示，本季度37%的收入来自国际销售。 该公司首次披露了其合法出口的H200产品的中国销售额：这些销售额为其带来了24亿美元的收入。 截至11月，英伟达已完全无法再向中国销售这些芯片。 然而，这笔生意是亏钱的。 中国政府实际上并不希望本国企业使用这些低功耗芯片，因此英伟达并未将它们售罄。 英伟达因 H200 芯片的过剩库存而计入了 4 亿美元的费用（损失）。 此外，该公司表示，其也无法将同意向美国支付的25%关税转嫁给中国客户。未能遵守美国政府的安全审查要求。",
+      "originalSummary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "rawFullText": "",
+      "tags": [
+        "算力芯片"
+      ],
+      "score": 84
+    },
+    {
+      "title": "SDGYM 对用于生成合成数据的生成式关系模型进行基准测试",
+      "originalTitle": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.13814",
+      "date": "2026-12-10T05:00:00.000Z",
+      "summary": "这条新闻与评测、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：评测、模型相关动态",
+      "fullContent": "arXiv:2612. 13814v1 公告类型：新摘要：SDGym 在多个数据集上，根据两个指标（合成数据质量和运行时间）对生成式关系模型（GRM）进行基准测试。 它提出了一个实际问题：当我们投入更多计算资源时，合成数据的质量能提高多少？ 要在一个数据集上胜出，某种技术必须生成比GaussianCopula（一种源自20世纪60年代的基准方法）更高质量的合成数据。 它还必须比每种竞争技术运行得更快或产生更高质量的数据。 这些标准有助于企业筛选出值得评估的技术。 令我们感到惊讶的是，基于 GaussianCopula 的 GRM 方法本身在许多数据集上仍具有质量和运行时间方面的竞争力。",
+      "originalSummary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
+      "rawFullText": "",
+      "tags": [
+        "评测",
+        "模型"
+      ],
+      "score": 83
+    },
+    {
+      "title": "OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施",
+      "originalTitle": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "date": "2026-12-09T23:19:04.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
+      "fullContent": "OpenAI详细介绍了ChatGPT中的新防护措施，以干预“表现出对暴力持续且令人担忧的兴趣”的对话，包括自动聊天内警告、结束对话以及暂停用户账户访问权限。 OpenAI声称，在测试中，启用了保护措施的账户发送被认为“表明可能存在对他人的伤害风险”的消息数量减少了43%。 “该消息是在有关加拿大坦布勒岭大规模枪击案的诉讼中对OpenAI的最新起诉文件被报道一天后传出的，该枪击案造成8人死亡，至少25人受伤。 受害者的家属指责OpenAI未将涉嫌……在The Verge上阅读完整报道。",
+      "originalSummary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+      "rawFullText": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have accused OpenAI of failing to refer the suspected sh … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "Claude 的新“探索”页面将让您找到同事创建的构件",
+      "originalTitle": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "date": "2026-12-09T19:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
+      "fullContent": "Anthropic 今天发布了全新的 Claude Explore 页面，让用户能够发现同事制作的成品，并将其应用于自己的工作。 成品是指人们通过向Claude描述自己想要的内容而制作出的文档、仪表板、小型应用程序和其他作品。 Anthropic 于 2024 年推出了该功能。 该公司还将发布一个公开页面，任何人都可以浏览Anthropic员工和其他创作者使用Claude创作的各种作品。 其目的是帮助不同团队的成员重复使用同事已经制作的工件，从而避免重复工作。 根据Anthropic的帮助页面，公司页面仅限于使用Claude的团队版和企业版商业套餐的客户。 对于团队套餐，该功能默认开启，但企业账户的所有者必须手动开启该功能。 该功能在Claude的移动应用程序中不可用，也不适用于符合HIPAA标准的组织（即为处理受保护的健康信息而设立的组织）。 这一概念与OpenAI几年前推出的自定义GPT类似，但后者未能成功起步。 这些是定制版的ChatGPT，到2024年1月OpenAI为其开设一个市场时，用户已经创建了超过300万个。 该公司现在正在停止提供这些GPTs，其中大多数计划于周五停止运行（OpenAI正在鼓励创作者将其迁移到“插件”，后者将可重复使用的指令与关联的应用程序相结合）。 但根据Anthropic的方法，公司拥有自己的迷你应用程序集合，因此员工不必在更大、更公开的市场中筛选数以千计的类似应用程序。 人们可以拿来一个现有的共享构件，根据自己或团队的需求对其进行个性化改造。 例如，他们可以对公司中某人已经构建的任务跟踪器进行定制。 Anthropic表示，公司管理员可以在页面上重点展示某些artifact，让热门artifact更容易找到。 Anthropic指出，“探索”页面仅显示公司中其他人已经有权访问的工作内容。 用户在发布作品时可以勾选“在‘探索’中显示”选项，以便组织内的其他人可以找到该作品。 公开页面提供了一些人们可以重复使用的示例，例如团队成员可以签名的团体卡片，以及用于为同事喝彩的“赞美花园”。 全新的“探索”页面正在网页版和桌面版上进行测试，除欧盟和英国外，全球均可使用。 当您通过我们文章中的链接购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。 Ivan在TechCrunch负责报道全球消费科技的发展动态。 他常驻印度，曾就职于《赫芬顿邮报》和《The Next Web》等媒体。",
+      "originalSummary": "Anthropic is also releasing a curated page of public artifacts.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI与Moonshot合作，推出早期干预措施，帮助预防与暴力相关的伤害",
+      "originalTitle": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "date": "2026-12-09T18:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI与Moonshot合作，推出早期干预措施，帮助预防与暴力相关的伤害”。它主要涉及大模型、公司动态方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "TechCrunch AI：智能体、产品发布相关动态",
+      "originalTitle": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "date": "2026-12-09T17:50:19.000Z",
+      "summary": "这条新闻与智能体、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体、产品发布相关动态",
+      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：智能体、产品发布相关动态”。它主要涉及智能体、产品发布方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "rawFullText": "",
+      "tags": [
+        "智能体",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "TechCrunch AI：大模型相关动态",
+      "originalTitle": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "date": "2026-12-09T17:47:47.000Z",
+      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型相关动态",
+      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：大模型相关动态”。它主要涉及大模型方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "rawFullText": "",
+      "tags": [
+        "大模型"
+      ],
+      "score": 99
     },
     {
       "title": "Anthropic禁止Claude进行可能破解加密技术的网络安全研究",
@@ -121,22 +195,6 @@
       "score": 99
     },
     {
-      "title": "Anthropic 禁止使用 Claude 研究广泛使用的加密技术的漏洞",
-      "originalTitle": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "date": "2026-12-08T19:45:07.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
-      "fullContent": "随着人们对人工智能可能被武器化的担忧日益加剧，Anthropic决定禁止用户使用Claude来研究广泛使用的加密标准中的漏洞。 该公司周二表示，新的防护措施已在Mythos 5. 2、Opus 5.5和Fable 5.2中生效，并将适用于所有用户。 该封禁甚至将扩展至Anthropic的“网络验证计划”用户——这是一群经过验证的安全专业人士精英群体，他们被允许出于安全研究目的自由访问Anthropic的模型。 该公司在其网站的最新消息中表示：“这些新的保障措施涵盖旨在寻找破解广泛使用的加密技术的新方法的研发，例如对当今标准算法、其后量子替代算法的攻击，或安全通信协议的设计。” Anthropic还警告称，这些变更可能会阻止“一些不违规的工作”，包括与密码学有重叠的某些类型的数学研究，但该公司将继续努力，确保这种情况的发生频率降低。 新限制措施并非旨在阻止其他涉及加密但并非旨在破解广泛使用的算法的工作。 在过去一周内发生了一系列相关事态发展之后，该政策发生了变化。首先是美国国家安全局在12月2日发出了一则令人警醒但又模糊不清的警告，敦促各公司采用后量子加密算法。 仅仅一天之后，一群科技公司发布了自己的声明，敦促业界听从政府的建议。 12月5日，Anthropic和OpenAI发布了一份联合声明，其中解释说，最近使用其模型进行的加密研究引起了联邦机构的警觉。 《纽约时报》现已提供更多背景信息，该报周二报道称，两家公司最近均发现了椭圆曲线加密算法中的一个漏洞。椭圆曲线加密算法是一种广泛使用的公钥加密形式，为各种服务和应用程序提供安全保障。 该报指出，Anthropic于10月首次发现了这一漏洞，据称OpenAI在次月重现了该漏洞。 当您通过我们文章中的链接购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。",
-      "originalSummary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态"
-      ],
-      "score": 99
-    },
-    {
       "title": "Canva 的新 AI 代理可以在整个平台上进行设计",
       "originalTitle": "Canva’s new AI agent can design across its entire platform",
       "source": "The Verge AI",
@@ -149,22 +207,6 @@
       "tags": [
         "智能体",
         "视频生成"
-      ],
-      "score": 99
-    },
-    {
-      "title": "Nori推出AI代理，帮助家庭管理日常生活",
-      "originalTitle": "Nori launches an AI agent to help families manage their everyday lives",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "date": "2026-12-08T16:00:00.000Z",
-      "summary": "这条新闻与智能体、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体、产品发布相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“Nori推出AI代理，帮助家庭管理日常生活”。它主要涉及智能体、产品发布方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "rawFullText": "",
-      "tags": [
-        "智能体",
-        "产品发布"
       ],
       "score": 99
     },
@@ -186,21 +228,34 @@
       "score": 99
     },
     {
-      "title": "英伟达、微软和OpenAI联手打造AI代理连接",
-      "originalTitle": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "date": "2026-12-07T18:26:12.000Z",
-      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：公司动态、智能体相关动态",
-      "fullContent": "正如彭博社早些时候报道的那样，OpenAI、英伟达、微软和Notion正在支持一项旨在跨平台连接AI代理的新举措。 在周一发布的一份公告中，这些公司承诺采用新的和现有的“互操作性上下文”标准，这将使它们能够在不同的AI代理之间共享技能、插件和指令：展望未来，我们这些构建代理和上下文系统的公司承诺扩大对实现互操作性上下文的标准的 支持 。 对于已经存在的标准，我们将予以采用并加以扩展。 如果他们没有这样做，我们将随着人工智能的发展共同制定这些标准。 该小组认为……请在The Verge上阅读完整报道。",
-      "originalSummary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, [&#8230;]",
-      "rawFullText": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg . In an announcement on Monday , the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and instructions between different AI agents: Moving forward, we, the companies building agents and context systems, commit to expanding support for standards that enable interoperable context. Where standards already exist, we will adopt and extend them. Where they don't, we will develop them together as AI evolves. The group argue … Read the full story at The Verge.",
+      "title": "OpenAI：公司动态相关动态",
+      "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "date": "2026-12-08T18:00:00.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：公司动态相关动态”。它主要涉及公司动态方向，热度评分为 94。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "rawFullText": "",
       "tags": [
-        "公司动态",
-        "智能体",
-        "算力芯片"
+        "公司动态"
       ],
-      "score": 99
+      "score": 94
+    },
+    {
+      "title": "OpenAI：大模型相关动态",
+      "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "date": "2026-12-08T08:00:00.000Z",
+      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：大模型相关动态”。它主要涉及大模型方向，热度评分为 94。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "rawFullText": "",
+      "tags": [
+        "大模型"
+      ],
+      "score": 94
     },
     {
       "title": "OpenAI首席科学家：“我们必须设定一个停止点”",
@@ -211,11 +266,11 @@
       "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：公司动态相关动态",
       "fullContent": "每次与OpenAI的首席科学家雅库布·帕乔基（Jakub Pachocki）交谈时，他听起来都比上次更加担心未来。 “我最担心的情况是我们将会进入一场人工智能军备竞赛。”他上周二对我说。 “我担心不受控制的发展可能会导致出现一些总体上比人更聪明、而人们又无法真正控制的系统。 “人工智能的发展速度如此之快，以至于很快就可能超越人类智能，并超出我们对其的控制能力，这一观点多年来一直是人工智能安全领域持续关注的问题。 今年夏天，这一问题变得尤为突出。 在过去几个月里，Pachocki的雇主OpenAI及其竞争对手Anthropic都发表了一系列博客文章，专门针对这些担忧。 Pachocki通常避开聚光灯，很少接受采访。 但他现在想传达一个信息：如果没有国内外企业之间的合作与协调，我们可能会走向灾难。 我通过视频通话与他进行了交流，讨论了他提出的一个新想法，即人工智能公司如何比较各自的进展，并履行未来任何关于放缓发展步伐的承诺，以及为什么现在比以往任何时候都更迫切需要找到共同点。 他特别认为，实验室用来跟踪其模型性能的专有指标（称为困惑度）比标准基准更能衡量人工智能的进步。 Pachocki认为，今年数学领域的巨大飞跃预示着人工智能本身未来发展的走向。 他认为，我们不仅会看到发展速度的加快，还会看到人工智能构建方式的飞跃。 而且这些进步可能在几个月内就会出现。 “就在今年年初，我们还在讨论，比如，人工智能能否成为数学研究生的有用工具，对吧？ 显然，它已经远远超出了这一点。 我认为我们将在其他领域看到这种情况。”Pachocki说。 特别是，得益于递归自我改进（使用人工智能来帮助构建自身）的进步，他认为其中一个领域将是深度学习。 所有美国顶级实验室的负责人似乎都同意，他们需要踩下刹车。 OpenAI首席执行官萨姆·阿尔特曼、Anthropic首席执行官达里奥·阿莫代、Google DeepMind董事长兼联合创始人德米斯·哈萨比斯，甚至SpaceXAI首席执行官埃隆·马斯克，都曾公开发表声明，强调加速发展的风险，并支持放缓发展步伐。 但要将此付诸行动却很困难。 “我确实认为人们认识到了这个问题，而且我认为人们真心希望放慢脚步。”Pachocki表示。 “从任何一家公司的角度来看，仅仅放缓步伐的挑战在于，如果你单方面这样做，你就面临着将这项技术未来发展的控制权拱手让给那些不选择放缓步伐的人的风险。 ”Pachocki认为，这将使权力集中在更少的公司手中，或者将权力转移到海外，这可能很危险。 （当然，袖手旁观也会让公司的价值大打折扣。） Pachocki是OpenAI内部的关键人物，负责制定公司的长期研究目标。 他在开发所谓的推理模型方面发挥了重要作用，这种技术是当今几乎所有聊天机器人的基础。",
       "originalSummary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that&#8230;",
-      "rawFullText": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns. Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks. Pachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months.&nbsp;&nbsp; “Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself), he believes one of those domains will be deep learning. The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman , Anthropic CEO Dario Amodei , Google DeepMind chairman and cofounder Demis Hassabis —even Elon Musk , CEO of SpaceXSI —have each made public statements that highlight the risks of faster development and support a slowdown. But it’s hard to translate that into action. “I do think there is an appreciation of the problem, and I think there is a genuine desire to slow down,” Pachocki said. “The challenge, from the perspective of any single company, of just slowing down is if you do so unilaterally, you kind of risk handing off control of the future of the development of this technology to whoever doesn’t choose to slow down.” Pachocki thinks that would concentrate power in an even smaller number of firms, or shift it overseas, which could be dangerous. (Of course, sitting on the sidelines would also tank a company’s value.)&nbsp;&nbsp; Pachocki is a crucial figure inside OpenAI, shaping the company’s long-term research goals. He was instrumental in developing so-called reasoning models, the technology that underpins almost all chatbots today. Now, like many of his peers, he wants to set hard, enforceable limits on progress. “We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get. “And that is a hard problem—a hard coordination problem—for the industry and, more importantly, internationally. But we’ll need to solve it.” Alarm bells This is by now familiar stuff. And to many, it may still sound like science fiction. It’s also right to be skeptical of grave warnings from trillion-dollar companies. Comparing Anthropic’s CEO to the boy who cried wolf has become a meme. And, yes, claiming to have technology that’s so good it might be dangerous is good marketing spin. (Remember when OpenAI claimed back in 2019 that its turbocharged autocomplete GPT-2 was too dangerous to release?)&nbsp;&nbsp; But the vibe has clearly shifted across the entire industry. Cool heads are more worried about runaway development than they used to be. The potential outcomes don’t have to be apocalyptic to be alarming. A straightforward hack of a hospital’s computers could cost lives. OpenAI has serious skin in the game. Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents , which broke their containment, accessed the public internet, and hacked into the computer systems of another company. The incident set alarm bells ringing around the world. The hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards. Moving fast and breaking things is a very bad look for AI. In the aftermath, OpenAI scrambled to get on top of its technology. It says it has since set up extensive monitoring systems designed to catch unwanted behaviors in its agents during development and testing, before they are fully deployed. But even Pachocki admits this won’t be enough. He does not think companies should sit back and assume that progress on alignment—the challenge of making models do what you want and not what you don’t—is going to catch up with progress on training better and better models. “I don’t think that is the approach we should take,” he said. “I think the approach we need to take is to not train things that we cannot control.” Perplexity proposal Two weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity , that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2, a precursor to the far more powerful models that now drive ChatGPT. In a nutshell, perplexity scores how well an LLM predicts next tokens (words or parts of words) as it generates its output. Predicting the next token is the core mechanism that underpins everything today’s models can do, whether it’s role-playing romantic partners, writing term papers, or solving the Riemann hypothesis. Pachocki hopes that zooming in on a single metric, like perplexity, will give the industry a common point of comparison.&nbsp;&nbsp; According to OpenAI, sharing its perplexity scores—and thus revealing information about its rate of progress in the last few years—is a big deal. “This is the most important thing OpenAI has published in a while,” CEO Sam Altman posted on X . “It’s quite commercially sensitive to be talking about,” Pachocki said. “But we thought it was necessary to do.” Pachocki wants perplexity scores (or something like it) out in the open because he doesn’t think there are yet good ways to compare models built by different companies. As a result, he thinks, current discussions about pacing and safety are too vague, with few concrete things to talk about. He thinks measurement like perplexity could help establish common ground.&nbsp;&nbsp; Advances in AI are more typically characterized by leaps in its capabilities. Those capabilities are then assessed via a wide range of benchmarks , standard tests devised to check how well individual models perform at specific tasks such as coding or medical diagnosis. But benchmarks are flawed: Results are open to interpretation, it can be hard to know exactly what is being measured, and they can be gamed, with model makers sometimes teaching to the test. Pachocki hopes focusing instead on something like perplexity will strip away a lot of those issues. (A quick recap: LLMs go through two broad rounds of training. In what’s known as pretraining, a neural network is fed mind-blowing amounts of data. It’s here that a model soaks up vast quantities of information and learns to complete chunks of text one token at a time. But it can’t yet do much else. All the remarkable range of capabilities seen in modern chatbots must be coaxed out of a model in the second round, known as post-training.) Instead of measuring advances in the capabilities of post-trained models, perplexity measures advances in pretrained models, the engines that drive those capabilities. In other words, perplexity provides a way to compare the raw material from which different LLMs are built, or what Pachocki calls “the intelligence substrate.”&nbsp;&nbsp; Once comparison is possible, the next step would be to establish a threshold that rival companies agree not to cross—at least not until work on alignment or other safeguards has caught up. Pachocki admits that agreeing on a threshold will be tricky. “It&#8217;s quite hard to reason about intelligence, because intelligence is fundamentally about being able to do things surprising and unexpected,” he said. And yet, if Pachocki and his peers are right about what they claim to see coming, picking that stopping point could be crucial. AI DIY Pachocki is especially concerned about the onset of recursive self-improvement, where existing models help create future versions of themselves. “The fastest way, the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,” he said.&nbsp; Recursive self-improvement is the hottest topic in Silicon Valley right now. OpenAI has stated that building a fully automated researcher —a technology that could help humans come up with better designs and algorithms for next-generation models—is its North Star. Anthropic has said a number of times that it is using Claude to help train future Claudes. And Google DeepMind CEO Koray Kavukcuoglu credits recursive self-improvement for recent bumps in the capabilities of its LLM Gemini. “I think we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining, where—you know—maybe the model doesn’t automate the entire development process but just produces a slew of big advancements that lead to dramatically faster progress on perplexity, on this core intelligence substrate,” Pachocki said. It’s early days, and Pachocki acknowledges that progress in self-improvement won’t be as fast as it was in math, because AI still requires a lot of real-world experimentation. But he thinks the trend is clear. “It&#8217;s still not doing top-level ideation or driving an actual research program, but it is actually helping to develop an idea into something that works, by providing suggestions that weren’t apparent to the human researcher. We&#8217;re definitely seeing that.” That’s all fine as long as people stay on top of what they are building, Pachocki said. The downside? “This could lead to essentially creating, you know—you could call it a species of machine that we just cannot compete with.” Buy in OpenAI knows that none of this matters if it does not get buy-in from rival companies.&nbsp; In another essay, published soon after Pachocki’s, Altman and OpenAI president Greg Brockman make a plea for other labs to follow their lead : “Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards,” they wrote. “For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.” Initial responses to Pachocki’s proposal have been positive. Anthropic’s Amodei welcomed the move in yet another essay about pacing development , published last week: “We applaud the release of a perplexity-based measure by OpenAI as one step towards a capabilities yardstick,” he wrote.&nbsp; And then on December 4, three days after I spoke to Pachocki, Anthropic followed OpenAI’s lead and shared information about its own in-house perplexity scores. “Labs rarely share this kind of data, and Jakub’s article is a valuable contribution,” Anthropic cofounder and chief scientific officer Jared Kaplan wrote in a blog post responding to Pachocki’s proposal . “I’m eager to collaborate on shared measures for pacing.” Kaplan agreed with Pachocki that perplexity scores have advantages over benchmarks. In particular, the metric could make it possible to track progress in future models even when those models have superhuman capabilities that are hard to measure in themselves. Perhaps those future models will simply ace the best benchmarks we have—or perhaps they will have capabilities we can’t test because we didn’t see them coming.&nbsp;&nbsp; But while Pachocki believes that perplexity is the clearest way we have to compare progress between companies, his counterpart at Anthropic is more hesitant.&nbsp; As a single point of comparison, perplexity has three main drawbacks, Kaplan argued: It doesn’t correlate well with a model’s full range of capabilities; there are ways to game perplexity too (just like benchmarks); and setting a threshold rooted in pretraining will incentivize labs to boost post-training instead, which (Kaplan wrote) could be even more dangerous.&nbsp; Anthropic favors comparing progress across several metrics at once, of which perplexity might be just one. There is still much to thrash out. Pachocki claims to be optimistic. “I do think it&#8217;s a problem we can find solutions to,” he told me. But he is also worried that a kind of inertia—a wait-and-see attitude—has set in. “I think there is this false narrative that if we build the systems with just the right mindset, then we can kind of go arbitrarily far and we can create things that are aligned and serve our interests,” he said. “I think we shouldn’t resign ourselves to saying, ‘We better hope, whilst we hand over control to them, they’re going to treat us kindly.’” At the end of our call I was left with the feeling that Pachocki, like many researchers I’ve talked to about their fears, is strapped to a rocket he can’t get off. But that’s too simple. After all, he helped build the rocket. And we’re all strapped in right with him.",
+      "rawFullText": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before . “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that are just generally smarter than people and that people cannot really control.” The idea that AI is making gains so fast that it could soon outpace human intelligence and outstrip our abilities to control it has been an ongoing concern in AI safety circles for years. This summer it went electric. Both Pachocki’s employer, OpenAI, and its rival Anthropic have published a series of blog posts in the past few months addressing just those concerns.&nbsp; Pachocki typically avoids the limelight and gives few interviews. But he now wants to get a message out: Without cooperation and coordination between companies, at home and abroad, we could be headed for disaster. I caught up with him via video call to talk about a new idea he has for how AI companies could compare their progress and enforce any future commitments to slow down the pace of development—as well as why it’s more urgent than ever to find common ground. In particular, he thinks that a proprietary measure that labs use to track the performance of their models, called perplexity, is a better yardstick for advances in AI than standard benchmarks. Pachocki thinks this year’s huge leaps forward in math are a sign of what’s to come in the development of AI itself. And he thinks we won’t see just an acceleration in pace, but big leaps in the way AI is built. And they could come in a matter of months.&nbsp;&nbsp; “Just earlier this year we were still having discussions about, like, can AI be a useful tool for a math grad student, right? It’s clearly gone way beyond that. And I think we’re going to see that in other domains,” Pachocki said. In particular, thanks to progress in recursive self-improvement (using AI to help build itself), he believes one of those domains will be deep learning. The heads of all the top US labs seem to agree that they need to engage the brakes. OpenAI CEO Sam Altman , Anthropic CEO Dario Amodei , Google DeepMind chairman and cofounder Demis Hassabis —even Elon Musk , CEO of SpaceXSI —have each made public statements that highlight the risks of faster development and support a slowdown. But it’s hard to translate that into action.&nbsp;&nbsp; “I do think there is an appreciation of the problem, and I think there is a genuine desire to slow down,” Pachocki said. “The challenge, from the perspective of any single company, of just slowing down is if you do so unilaterally, you kind of risk handing off control of the future of the development of this technology to whoever doesn’t choose to slow down.” Pachocki thinks that would concentrate power in an even smaller number of firms, or shift it overseas, which could be dangerous. (Of course, sitting on the sidelines would also tank a company’s value.)&nbsp;&nbsp; Pachocki is a crucial figure inside OpenAI, shaping the company’s long-term research goals. He was instrumental in developing so-called reasoning models, the technology that underpins almost all chatbots today. Now, like many of his peers, he wants to set hard, enforceable limits on progress. “We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get. “And that is a hard problem—a hard coordination problem—for the industry and, more importantly, internationally. But we’ll need to solve it.” Alarm bells This is by now familiar stuff. And to many, it may still sound like science fiction. It’s also right to be skeptical of grave warnings from trillion-dollar companies. Comparing Anthropic’s CEO to the boy who cried wolf has become a meme. And, yes, claiming to have technology that’s so good it might be dangerous is good marketing spin. (Remember when OpenAI claimed back in 2019 that its turbocharged autocomplete GPT-2 was too dangerous to release?)&nbsp;&nbsp; But the vibe has clearly shifted across the entire industry. Cool heads are more worried about runaway development than they used to be. The potential outcomes don’t have to be apocalyptic to be alarming. A straightforward hack of a hospital’s computers could cost lives. OpenAI has serious skin in the game. Since the last time Pachocki and I spoke, his firm had lost control of a swarm of agents , which broke their containment, accessed the public internet, and hacked into the computer systems of another company. The incident set alarm bells ringing around the world. The hack is also the subject of a new lawsuit filed by California’s attorney general, alleging that OpenAI misled and endangered the public by developing and testing technology without sufficient safeguards. Moving fast and breaking things is a very bad look for AI. In the aftermath, OpenAI scrambled to get on top of its technology. It says it has since set up extensive monitoring systems designed to catch unwanted behaviors in its agents during development and testing, before they are fully deployed. But even Pachocki admits this won’t be enough. He does not think companies should sit back and assume that progress on alignment—the challenge of making models do what you want and not what you don’t—is going to catch up with progress on training better and better models. “I don’t think that is the approach we should take,” he said. “I think the approach we need to take is to not train things that we cannot control.” Perplexity proposal&nbsp; Two weeks ago, Pachocki published an essay in which he shared for the first time a key in-house measurement, called perplexity , that OpenAI says it has been using in private to track its progress since at least 2019, when it built GPT-2, a precursor to the far more powerful models that now drive ChatGPT. In a nutshell, perplexity scores how well an LLM predicts next tokens (words or parts of words) as it generates its output. Predicting the next token is the core mechanism that underpins everything today’s models can do, whether it’s role-playing romantic partners, writing term papers, or solving the Riemann hypothesis. Pachocki hopes that zooming in on a single metric, like perplexity, will give the industry a common point of comparison.&nbsp;&nbsp; According to OpenAI, sharing its perplexity scores—and thus revealing information about its rate of progress in the last few years—is a big deal. “This is the most important thing OpenAI has published in a while,” CEO Sam Altman posted on X . “It’s quite commercially sensitive to be talking about,” Pachocki said. “But we thought it was necessary to do.” Pachocki wants perplexity scores (or something like it) out in the open because he doesn’t think there are yet good ways to compare models built by different companies. As a result, he thinks, current discussions about pacing and safety are too vague, with few concrete things to talk about. He thinks measurement like perplexity could help establish common ground.&nbsp;&nbsp; Advances in AI are more typically characterized by leaps in its capabilities. Those capabilities are then assessed via a wide range of benchmarks , standard tests devised to check how well individual models perform at specific tasks such as coding or medical diagnosis. But benchmarks are flawed: Results are open to interpretation, it can be hard to know exactly what is being measured, and they can be gamed, with model makers sometimes teaching to the test. Pachocki hopes focusing instead on something like perplexity will strip away a lot of those issues. (A quick recap: LLMs go through two broad rounds of training. In what’s known as pretraining, a neural network is fed mind-blowing amounts of data. It’s here that a model soaks up vast quantities of information and learns to complete chunks of text one token at a time. But it can’t yet do much else. All the remarkable range of capabilities seen in modern chatbots must be coaxed out of a model in the second round, known as post-training.) Instead of measuring advances in the capabilities of post-trained models, perplexity measures advances in pretrained models, the engines that drive those capabilities. In other words, perplexity provides a way to compare the raw material from which different LLMs are built, or what Pachocki calls “the intelligence substrate.”&nbsp;&nbsp; Once comparison is possible, the next step would be to establish a threshold that rival companies agree not to cross—at least not until work on alignment or other safeguards has caught up. Pachocki admits that agreeing on a threshold will be tricky. “It&#8217;s quite hard to reason about intelligence, because intelligence is fundamentally about being able to do things surprising and unexpected,” he said. And yet, if Pachocki and his peers are right about what they claim to see coming, picking that stopping point could be crucial. AI DIY Pachocki is especially concerned about the onset of recursive self-improvement , where existing models help create future versions of themselves. “The fastest way, the most efficient way, to continue developing AI is going to be to give it control, to rely on it, to trust it,” he said. Recursive self-improvement is the hottest topic in Silicon Valley right now. OpenAI has stated that building a fully automated researcher —a technology that could help humans come up with better designs and algorithms for next-generation models—is its North Star. Anthropic has said a number of times that it is using Claude to help train future Claudes. And Google DeepMind CEO Koray Kavukcuoglu credits recursive self-improvement for recent bumps in the capabilities of its LLM Gemini. “I think we have to seriously grapple with the possibility that over the next months we will see breakthroughs, especially on pretraining, where—you know—maybe the model doesn’t automate the entire development process but just produces a slew of big advancements that lead to dramatically faster progress on perplexity, on this core intelligence substrate,” Pachocki said. It’s early days, and Pachocki acknowledges that progress in self-improvement won’t be as fast as it was in math, because AI still requires a lot of real-world experimentation. But he thinks the trend is clear. “It&#8217;s still not doing top-level ideation or driving an actual research program, but it is actually helping to develop an idea into something that works, by providing suggestions that weren’t apparent to the human researcher. We&#8217;re definitely seeing that.” That’s all fine as long as people stay on top of what they are building, Pachocki said. The downside? “This could lead to essentially creating, you know—you could call it a species of machine that we just cannot compete with.” Buy in OpenAI knows that none of this matters if it does not get buy-in from rival companies.&nbsp; In another essay, published soon after Pachocki’s, Altman and OpenAI president Greg Brockman make a plea for other labs to follow their lead : “Increasingly, we find ourselves making consequential safety decisions without knowing whether other labs are operating according to comparable standards,” they wrote. “For example, in September, we paused training and evaluation of our most capable models to undertake safety and security work, at a real competitive cost to OpenAI. That’s why shared standards are so important. We decided to publish our perplexity progress over time, despite its competitive sensitivity, as a concrete step to help establish a shared measure of AI progress.” Initial responses to Pachocki’s proposal have been positive. Anthropic’s Amodei welcomed the move in yet another essay about pacing development , published last week: “We applaud the release of a perplexity-based measure by OpenAI as one step towards a capabilities yardstick,” he wrote.&nbsp; And then on December 4, three days after I spoke to Pachocki, Anthropic followed OpenAI’s lead and shared information about its own in-house perplexity scores. “Labs rarely share this kind of data, and Jakub’s article is a valuable contribution,” Anthropic cofounder and chief scientific officer Jared Kaplan wrote in a blog post responding to Pachocki’s proposal . “I’m eager to collaborate on shared measures for pacing.” Kaplan agreed with Pachocki that perplexity scores have advantages over benchmarks. In particular, the metric could make it possible to track progress in future models even when those models have superhuman capabilities that are hard to measure in themselves. Perhaps those future models will simply ace the best benchmarks we have—or perhaps they will have capabilities we can’t test because we didn’t see them coming.&nbsp;&nbsp; But while Pachocki believes that perplexity is the clearest way we have to compare progress between companies, his counterpart at Anthropic is more hesitant.&nbsp; As a single point of comparison, perplexity has three main drawbacks, Kaplan argued: It doesn’t correlate well with a model’s full range of capabilities; there are ways to game perplexity too (just like benchmarks); and setting a threshold rooted in pretraining will incentivize labs to boost post-training instead, which (Kaplan wrote) could be even more dangerous.&nbsp; Anthropic favors comparing progress across several metrics at once, of which perplexity might be just one. There is still much to thrash out. Pachocki claims to be optimistic. “I do think it&#8217;s a problem we can find solutions to,” he told me. But he is also worried that a kind of inertia—a wait-and-see attitude—has set in. “I think there is this false narrative that if we build the systems with just the right mindset, then we can kind of go arbitrarily far and we can create things that are aligned and serve our interests,” he said. “I think we shouldn’t resign ourselves to saying, ‘We better hope, whilst we hand over control to them, they’re going to treat us kindly.’” At the end of our call I was left with the feeling that Pachocki, like many researchers I’ve talked to about their fears, is strapped to a rocket he can’t get off. But that’s too simple. After all, he helped build the rocket. And we’re all strapped in right there with him.",
       "tags": [
         "公司动态"
       ],
-      "score": 86
+      "score": 85
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -230,7 +285,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -239,28 +294,13 @@
       "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
       "date": "2026-12-07T18:28:21.000Z",
       "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 74。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
-      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. How well can the industry and the US government communicate with the public when AI threatens to break something we all depend on? As dress rehearsals go, it was a disaster. And Vinod Vaikuntanathan, a computer science professor at MIT, had a front-row seat. The saga began when he hosted a closed-door meeting at MIT in November where top researchers in cryptography discussed new research that Anthropic had sent over. Anthropic’s team, using Claude, had found a way for someone to crack the most advanced form of cryptography there is (called lattice-based cryptography)—but it would require a quantum computer larger than anyone could fathom, let alone build.&nbsp; Before the results were public, Steve Weis, a researcher at Anthropic, posted on X , without explanation, about a group gathering to “plan for cryptographic resilience.” Rumors began to swirl that Anthropic had broken some forms of cryptography, and even if they hadn’t, some observers speculated it will happen soon enough.&nbsp; The next day, Anthropic released the paper and its ( underwhelming ) results. Then, last Thursday, three government agencies involved in cybersecurity, including the NSA, reiterated warnings they’d made in the past: Businesses should move to stronger types of encryption that would be safe even in a world with strong quantum computers and advanced AI. The statement referenced recent breakthroughs but said they don’t pose an immediate risk. The NSA, nonetheless, recommended an “immediate” transition to stronger encryption. Major AI companies co-signed statements making the same recommendation. In response, Elon Musk tweeted that nobody’s cryptocurrency was safe, which wasn’t true. And Matthew Prince, CEO of the cybersecurity company Cloudflare, posted , “This is no longer a drill.” “I was getting pretty mad at all the panic that people were throwing around without a shred of evidence,” Vaikuntanathan says. “Some people in social media really like attention, and they really like peddling conspiracy theories.”&nbsp; The trouble, Vaikuntanathan also cautioned, is that this field genuinely is now moving very quickly. AI is yielding breakthroughs and could indeed find flaws in cryptography once thought to be secure. Between the flurry of statements simultaneously instructing us “ remain calm ” and declaring that “this is not a drill,” it’s exceedingly difficult to know what information either the companies or the government agencies were working with. Prince, for example, claiming vaguely to have been “briefed” on new discoveries, could have been referring not to Anthropic’s underwhelming results but to more impressive ones made since.&nbsp; Over the weekend, that seemed to be confirmed: OpenAI and Anthropic published a joint blog post on their sites claiming they’d found “weaknesses in some of the cryptography that protects the internet.” OpenAI added, however, that these weaknesses “are in the underlying mathematics and have always existed” and “aren’t an immediate threat to the public.” The companies, as well as Cloudflare, nonetheless announced they’d move up their target dates for switching to stronger encryption from a few years from now to as soon as early 2027. Reuters reported on Sunday that the NSA is weighing limits on how Anthropic, OpenAI, and Google do cryptography research.&nbsp; It’s hard to communicate this sort of thing on a good day. It requires a delicate dance between government agencies and private technology companies. Not every breakthrough lends itself to a simple explanation, and there may be legitimate reasons to withhold certain discoveries from the public. But cybersecurity could be the first place where we all feel major disruption by AI. And as the midterms proved, AI is an industry that’s already operating with barely a sliver of public trust.&nbsp; The cryptographic revelations came in the same week of Jensen Huang’s congressional testimony. Some of the Silicon Valley insiders best positioned to help the public understand a potential cryptographic crisis were also rallying behind Huang, even as deeply troubling details emerged about his relationship with Alice Huang—including that their affair continued for months after her company was found to be possibly smuggling Nvidia’s chips. Just when the public needed a sign these insiders could be trusted in the sort of AI crisis we’ve long been warned about, it got the opposite. The breakthroughs in cryptography are likely to keep coming. But our ability to distinguish the genuinely alarming ones from the benign ones seems to be getting worse.",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 73。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone&#8230;",
+      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp; sign up here . Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone in AI could talk about. A series of AI-driven breakthroughs offered a dry run for the sorts of crises AI leaders have long warned us about. How well can the industry and the US government communicate with the public when AI threatens to break something we all depend on? As dress rehearsals go, it was a disaster. And Vinod Vaikuntanathan, a computer science professor at MIT, had a front-row seat. The saga began when he hosted a closed-door meeting at MIT in November where top researchers in cryptography discussed new research that Anthropic had sent over. Anthropic’s team, using Claude, had found a way for someone to crack the most advanced form of cryptography there is (called lattice-based cryptography)—but it would require a quantum computer larger than anyone could fathom, let alone build.&nbsp; Before the results were public, Steve Weis, a researcher at Anthropic, posted on X , without explanation, about a group gathering to “plan for cryptographic resilience.” Rumors began to swirl that Anthropic had broken some forms of cryptography, and even if they hadn’t, some observers speculated it will happen soon enough.&nbsp; The next day, Anthropic released the paper and its ( underwhelming ) results. Then, last Thursday, three government agencies involved in cybersecurity, including the NSA, reiterated warnings they’d made in the past: Businesses should move to stronger types of encryption that would be safe even in a world with strong quantum computers and advanced AI. The statement referenced recent breakthroughs but said they don’t pose an immediate risk. The NSA, nonetheless, recommended an “immediate” transition to stronger encryption. Major AI companies co-signed statements making the same recommendation. In response, Elon Musk tweeted that nobody’s cryptocurrency was safe, which wasn’t true. And Matthew Prince, CEO of the cybersecurity company Cloudflare, posted , “This is no longer a drill.” “I was getting pretty mad at all the panic that people were throwing around without a shred of evidence,” Vaikuntanathan says. “Some people in social media really like attention, and they really like peddling conspiracy theories.”&nbsp; The trouble, Vaikuntanathan also cautioned, is that this field genuinely is now moving very quickly. AI is yielding breakthroughs and could indeed find flaws in cryptography once thought to be secure.&nbsp; Between the flurry of statements simultaneously instructing us to “ remain calm ” and declaring that “this is not a drill,” it’s exceedingly difficult to know what information either the companies or the government agencies were working with. Prince, for example, claiming vaguely to have been “briefed” on new discoveries, could have been referring not to Anthropic’s underwhelming results but to more impressive ones made since. Over the weekend, that seemed to be confirmed: OpenAI and Anthropic published a joint blog post on their sites claiming they’d found “weaknesses in some of the cryptography that protects the internet.” OpenAI added, however, that these weaknesses “are in the underlying mathematics and have always existed” and “aren’t an immediate threat to the public.” The companies, as well as Cloudflare, nonetheless announced they’d move up their target dates for switching to stronger encryption from a few years from now to as soon as early 2027. Reuters reported on Sunday that the NSA is weighing limits on how Anthropic, OpenAI, and Google do cryptography research.&nbsp; It’s hard to communicate this sort of thing on a good day. It requires a delicate dance between government agencies and private technology companies. Not every breakthrough lends itself to a simple explanation, and there may be legitimate reasons to withhold certain discoveries from the public.&nbsp; But cybersecurity could be the first place where we all feel major disruption by AI. And as the midterms proved, AI is an industry that’s already operating with barely a sliver of public trust.&nbsp; The cryptographic revelations came in the same week of Jensen Huang’s congressional testimony. Some of the Silicon Valley insiders best positioned to help the public understand a potential cryptographic crisis were also rallying behind Huang, even as deeply troubling details emerged about his relationship with Alice Huang—including that their affair continued for months after her company was found to be possibly smuggling Nvidia’s chips. Just when the public needed a sign these insiders could be trusted in the sort of AI crisis we’ve long been warned about, it got the opposite. The breakthroughs in cryptography are likely to keep coming. But our ability to distinguish the genuinely alarming ones from the benign ones seems to be getting worse.",
       "tags": [
         "AI 热点"
       ],
-      "score": 74
-    },
-    {
-      "title": "The Verge AI：AI 热点相关动态",
-      "originalTitle": "Welcome to the age of AI paranoia",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
-      "date": "2026-12-07T12:30:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：AI 热点相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 74。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't [&#8230;]",
-      "rawFullText": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a culture of paranoia where people are seeing AI that isn't definitively there. Last week, DreamWorks dropped a new teaser for its upcoming Shrek 5 animated movie. The 10-second clip showed off updated designs for the film's cast of fantasy characters and gave fans a tiny taste of Mike Myers' and Eddie Murphy's performances. But the teaser also left some viewers with … Read the full story at The Verge.",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "OpenAI和Anthropic关于密码学最新进展的联合声明",
@@ -290,7 +330,7 @@
       "tags": [
         "大模型"
       ],
-      "score": 92
+      "score": 91
     },
     {
       "title": "Ash：专为边缘计算打造的领先物理 AI 模型",
@@ -305,7 +345,7 @@
       "tags": [
         "模型"
       ],
-      "score": 79
+      "score": 78
     },
     {
       "title": "OpenAI：AI 热点相关动态",
@@ -320,7 +360,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 78
+      "score": 77
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -335,7 +375,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "Intuit和OpenAI联手打造NightFalcon，以保障复杂工作流程的安全",
@@ -350,7 +390,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 90
+      "score": 89
     },
     {
       "title": "我们如何衡量一致性",
@@ -365,7 +405,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 78
+      "score": 77
     },
     {
       "title": "Pillsbury 正在重新思考如何获取其集体法律知识",
@@ -380,22 +420,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 78
-    },
-    {
-      "title": "Hugging Face：AI 热点相关动态",
-      "originalTitle": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "date": "2026-12-03T05:01:31.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 72。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 71
+      "score": 76
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -410,55 +435,22 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 70
+      "score": 69
     },
     {
-      "title": "对前沿智能的需求",
-      "originalTitle": "The demand for frontier intelligence",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "date": "2026-12-02T20:00:00.000Z",
-      "summary": "这条新闻与公司动态、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、推理相关动态",
-      "fullContent": "现在，商业用户向大型推理模型发送的请求是七个月前的三倍。 推理模型通常用于在更长的时间范围内解决更难的问题，在过去两年中一直是人工智能能力提升的核心。 模型训练经济学的一个核心问题是，个人和组织如何选择使用更强大的模型来开展工作。 在OpenAI经济研究中心的一份新报告中，我们分析了企业如何使用OpenAI的尖端推理模型。 1 通过研究个人和组织如何使用前沿模型，我们可以看到对更强大的人工智能的需求正在哪些方面出现，以及随着能力的提升，这种需求可能会如何变化。 在我们的研究中，我们考察了今年三个新的人工智能模型系列发布前后企业用户2行为的变化：4 月份的 GPT‑5.5、GPT‑5。 7 月份推出 GPT-6，9 月初推出 GPT-6。 我们的研究结果表明：技术岗位和部门更常使用前沿模型。 在基准性能方面取得更大提升的部门，其前沿模型的使用增长更快。 在我们的样本中，对大型推理模型的请求数量的增长速度快于模型请求总数的增长速度。 在4月20日至11月22日期间（如下图所示），我们发现，每个活跃业务用户的每周前沿模型请求量增加了3.5倍，而每个活跃用户的总体请求量增加了1.4倍。 我们的研究还分析了前沿模型的使用情况在不同行业和部门之间的差异。 技术领域（包括工程和 IT）的用户比行政和销售等其他领域的用户更频繁地使用大型推理模型。 下图比较了我们匹配到行业或部门的公司和用户子集中的尖端模型使用情况。 横轴显示了特定行业或部门的用户向尖端模型发送的消息数与平均企业用户相比的比例。 例如，研究部门的平均用户向尖端模型发送的消息占比为1。 是普通企业用户向前沿模型发送消息比例的 18 倍。 最后，我们研究了各部门基准性能的提升与前沿模型使用情况的变化之间的关系。 我们使用 GDPval 基准 3 来分析在 GPT‑5 上提升幅度最大的任务类别。6. 我们将 GDPval 任务按部门（如工程或营销）分组，并将基准得分的提升与各部门向前沿模型发送请求的占比变化进行了比较。 虽然 GPT‑5. 6 在总体上优于 GPT‑5. 5，但不同工作类别的能力提升情况各不相同。 在 GDPval 上 GPT-5.6 表现出更大提升的部门，其尖端模型使用份额的比例增长往往更快。 在所研究的 19 个部门中，能力增长与使用率增长之间的相关系数为 0. 34. 这种相关性表明，基准可能是预测使用情况的有用工具，但也表明基准并未充分考虑影响使用情况的所有因素。",
-      "originalSummary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态",
-        "推理",
-        "模型"
-      ],
-      "score": 99
-    },
-    {
-      "title": "OpenAI和Salesforce扩大合作关系，将Salesforce工作流引入ChatGPT和dots",
-      "originalTitle": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "date": "2026-12-02T01:05:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
-      "fullContent": "团队可以在ChatGPT和dots中与Salesforce合作，而Salesforce则使用OpenAI模型打造更多产品，并扩大其对ChatGPT和Codex的使用。 我们正在拓展与Salesforce的合作伙伴关系，将新的销售、营销和收入运营工作流程引入ChatGPT，并利用OpenAI模型为更多Salesforce产品提供支持。 此外，Salesforce还将向其所有开发人员和知识型员工提供ChatGPT Enterprise和Codex。 随着增强版Salesforce插件现已进入测试阶段，市场进入团队可以在ChatGPT中通过语音讨论客户信息，并将正在进行的工作委派给OpenAI的主动式代理dots。 增强版Salesforce插件增加了来自Marketing Cloud和Revenue Cloud的工作流，以及新的Sales Cloud技能。 已经使用 Salesforce 的团队可以花更少的时间来整理客户信息，而将更多时间用于响应客户需求、改进营销活动和推进交易，同时无需移动数据或更换他们已经使用的流程。 Dots 是个人 AI 代理，可以接手正在进行的工作，并在对话之间持续取得进展。 团队可以在 ChatGPT 或 Slack 中（包括在共享频道中）向它们分配工作。 Dots 可以使用 Salesforce 客户信息来准备材料、执行任务，并在工作进展过程中进行跟进。 这为团队提供了一种委派日常协调工作的方法，同时仍保留决策的责任。 例如，正在为客户会议做准备的销售人员可以通过 ChatGPT 的语音功能，说明该客户的账户发生了哪些变化，提出后续问题，然后让一个 Dot 及时更新简报内容。 如果在会议前出现需要升级的支持问题，dot 可以从 Salesforce 中提取最新详情，更新简报，并在 Slack 中主动标记变更，让销售人员有时间决定如何与客户处理该问题。 在销售、营销和收入运营方面，经过强化的 Salesforce 插件可帮助团队利用 Salesforce 中已有的客户信息和工作流程，从分析过渡到后续步骤：销售：利用 Sales Cloud 信息审查销售漏斗风险、为会议做好准备、起草跟进内容并准备商机更新。 营销：使用 Marketing Cloud 信息来准备有针对性的营销活动以供审核、评估绩效并确定改进之处。 收入运营：使用Revenue Cloud的产品和定价数据来创建或修订报价，并通过Salesforce的审批流程进行流转。 在OpenAI，我们的市场进入团队将ChatGPT与Salesforce结合使用，以准备客户会议、管理商机并与客户跟进。 团队还可以使用 ChatGPT 中的独立 Tableau 插件⁠（在新窗口中打开）来探索可信的 Tableau 数据，创建和优化可视化图表，并将它们发布回 Tableau，以进行安全且...",
-      "originalSummary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态"
-      ],
-      "score": 99
-    },
-    {
-      "title": "OpenAI：AI 热点相关动态",
-      "originalTitle": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "date": "2026-12-02T20:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：AI 热点相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 77。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "rawFullText": "",
+      "title": "MIT Technology Review：AI 热点相关动态",
+      "originalTitle": "Building for two complementary modes of AI work",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "date": "2026-12-03T14:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 69。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "rawFullText": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider, for example, a customer opening a support chat with a simple request to change how often they receive promotional emails. The way that ask is handled is informed by a deliberate workflow design choice: Should the chatbot walk the customer through changing their settings, or execute the change itself? Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators. Bashir summarizes the difference between the two: “An AI teammate answers your questions and analyzes; it’s assistive and conversational. An AI operator takes actions, and it’s focused on driving outcomes.” Improving service via AI means building for both modes. Companies must be strategic in how they delegate tasks, establish oversight guardrails, and embed course-correction mechanisms for when things go off track. As AI-powered self-service takes off for both customer service and internal operations, organizations must be intentional about the data-access policies and architectures they’re putting in place. The limits of human-in-the-loop thinking According to Bashir, DevRev thinks about autonomy on a four-level scale (a hierarchy that resembles Gartner’s AI Agent Autonomy Levels ): L1: Information retrieval. Answers high-volume, low-judgment questions (e.g., employee inquiries about vacation policies). L2: Bounded execution. Uses individual or account context to perform defined actions (e.g., resetting passwords after permission checks). L3: Policy interpretation. Weighs evidence, approvals, and exceptions to fulfill requests (e.g., granting software access or approving leave). L4: Cross-system coordination. Diagnoses less-defined problems and manages longer workflows (e.g., resolving gaps in employee onboarding). From a workflow-design perspective, deciding how much authority to grant a system requires posing a more pointed question: Does having a human in the loop improve the outcome? Sometimes the answer is yes, like when a decision requires distinctly human judgment. Take planning for an employee’s parental leave and weighing which responsibilities should be redistributed and to whom; most managers want that call to stay in their court, even if AI aids in the decision-making process. Other times, requiring human approval can be a recipe for mistakes or delays. One example is revoking employees’ temporary software permissions the moment they expire, which is a task an overwhelmed IT administrator might punt to next week (two days too late to prevent a disgruntled former contractor from emailing themselves sensitive company files). Because the case for human oversight isn’t cut-and-dried, Bashir says employing it should be deliberate rather than the go-to reflex. “People are starting to see that safety is not just about conservatively bringing more humans into the loop,” he says. Designing workflows for the appropriate level of autonomy This isn’t the only perspective shift Bashir is seeing in AI system design right now. “Over the last two years, we’ve graduated from believing the best way to get results from AI was to write better prompts, to understanding that the ideal level of autonomy is attained by creating better frameworks,” he says. He breaks down DevRev’s approach to building those workflow frameworks into six steps. 1. Set goals and define AI’s authority Companies must understand why a human would benefit from help with the task: Is it a volume problem, or does the work require time-consuming analysis? The answer can help determine whether an operator can handle things solo, if an AI teammate should assist a human to speed things up, or if some combination of the two is the best fit. When it comes to setting limits on AI’s authority, Bashir cautions against using task complexity as the sole litmus test, because some tasks are simply better suited for human discretion, as with the parental-leave example. Security is another factor; it may be technically straightforward for AI to grant an employee admin-level access to sensitive customer information, but mistakes involve serious consequences. 2. Give AI the right context The next step is deciding what data AI needs to complete the task at hand. Enterprises tend to hold trillions of tokens of internal data, says Bashir, but agents work best when they have just thousands or tens of thousands to parse. AI systems must also understand how data points relate to one another across teams and systems. This allows operators to troubleshoot and propose solutions, if, for instance, an AI operator notices multiple customer service complaints about the same issue across multiple departments, or identifies a recurring delay in the new-hire onboarding process across multiple employees. 3. Define what complete looks like Next, decide what success entails for both AI teammates and AI operators for each workflow. In the context of a software-access request, for example, that might look like: An AI teammate provides a recommended action to a person, and the recommended action accurately reflects the employee’s role/entitlements and adheres to company policy. An AI operator independently conducts eligibility checks, confirms approval, successfully grants the employee access, and keeps a record of the event. 4. Plan for missing evidence and human handoffs Both modes of work should draw on the same trusted company information—a foundation DevRev calls “permission-aware enterprise shared memory.” This layer allows both human users and AI teammates/operators to base decisions on the same underlying proprietary dataset, as well as to pinpoint when something is missing (or amiss). For example, if an operator can’t find the required approval for a software-access request, it should pause and refer the case to an authorized person. And while shared data is important, a selective approach to access is still prudent, says Bashir: “Keep the shared memory broad, but give each reasoning step the least-sufficient context: the identified person or transaction, authoritative current records, applicable policy, and only the relationships needed to resolve the task.” 5. Ensure a record of AI’s work, and a way to reverse its mistakes Evidence management is another component to bake into both AI teammate and operator workflows. An AI teammate should be able to explain how it arrived at its recommendations and flag any remaining uncertainties; an AI operator must leave records of its actions and the reasons it made those choices, as well as proof that it stayed within its boundaries at all times. Reliable systems also need a way to undo mistakes. Bashir likens this capability to the undo and redo safeguards long deployed in databases. “You need specific types of infrastructure to have those types of guarantees,” he says. “When customers say their AI is ‘safe,’ we like to ask, ‘Can your agent undo its mistakes?’ If the answer is no, they aren’t where they need to be.” 6. Evaluate AI’s value and adjust the workflow accordingly Finally, companies should assess the value of AI teammates’ or operators’ assistance across multiple dimensions, from tokens used to outcomes achieved to the time it takes to complete a task. That latter category must also account for human time spent correcting AI’s errors: If an operator grants an employee access to data they shouldn’t have, how much time and money is involved in cleaning up the mess? Those costs should then factor into decisions about how much additional responsibility to delegate to AI. “Test ordinary and ambiguous cases, then expand autonomy only when the outcome is reliable and the human effort needed to correct errors is acceptably low,” suggests Bashir. Accountability across every mode of AI work As Bashir notes, we’re in the early stages of fully autonomous AI, but he expects operators to begin showing up in higher-level (and higher-stakes) workflows in the coming months and years. As enterprises entrust AI with more consequential workflows, accountability will be the common denominator that ensures both digital and human employees can do their best work. This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
       "tags": [
         "AI 热点"
       ],
-      "score": 77
+      "score": 69
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -473,7 +465,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 71
+      "score": 70
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -488,7 +480,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 70
+      "score": 69
     },
     {
       "title": "通过 AI 检测和响应来保障企业安全",
@@ -503,7 +495,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 87
+      "score": 86
     },
     {
       "title": "通过 AI 现代化提升企业网络的价值",
@@ -518,7 +510,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 87
+      "score": 86
     },
     {
       "title": "构建下一代认知网络",
@@ -534,37 +526,7 @@
         "智能体",
         "机器人"
       ],
-      "score": 85
-    },
-    {
-      "title": "事实上，Anthropic在密码学方面的爆炸性突破还算不错",
-      "originalTitle": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "date": "2026-12-01T10:25:16.000Z",
-      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：公司动态相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：公司动态相关动态”。它主要涉及公司动态方向，热度评分为 85。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
-      "rawFullText": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&nbsp; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and the global financial industry.&nbsp; The lab’s breakthrough is in lattice cryptography, which hides secrets inside high-dimensional grids that are easy to navigate if you have a secret key but very hard if you don’t. It has attracted renewed interest in recent years as part of a move toward cryptography that will be able to withstand attacks from future quantum computers.&nbsp; This has been driven by the concern that these theoretical computers will be able to solve math problems like factoring much more quickly than classical computers are able to do,. That would render useless widely used cryptography systems like RSA, which rely on the difficulty of factoring large numbers. It was rumored that one of the AI labs had found a way to do this without a quantum computer. Ironically, though, Anthropic’s breakthrough actually applies to the technology that’s being brought in to replace RSA. In a statement , Anthropic said it had discovered an algorithm that could solve some of the math problems underpinning two “post-quantum” standards (called ML-KEM and ML-DSA) faster than previously known methods, but only for very large key sizes. (The key is the secret string of numbers that acts as directions through the lattice.) “The results do not have practical, real-world consequences for today’s security systems,” the company said. “We still believe that ML-KEM and ML-DSA are two of the strongest public key algorithms available,” the company said. “These results do, however, lower our long-term confidence in structured lattices, on which both schemes rely; we see the results as a limited signal that weaknesses in structured lattices could be found in the future.” Anthropic also provided a link to a statement from the Cryptography Incident Review Group, a newly formed panel of 21 experts whose website had attracted attention when it went live last week. The group points out that the algorithm Anthropic has developed would require vastly more computational power than the previously best known attacks. “Those earlier attacks are already far beyond practical reach, and the scale of the new attack is galactic,” they write. “Moreover, the attack requires large-scale quantum computation, which is far more costly to carry out than classical computation of comparable scale.”&nbsp; Quantum computers are a long way from being able to run even simple algorithms, so there is nothing to worry about just yet. “Anthropic’s research is a significant theoretical result for post-quantum cryptography and another clear example of how AI is accelerating cryptanalysis,” says Ali El Kaafarani, CEO and founder of PQShield, a start up that develops post-quantum cryptography. “However, it’s important to separate the mathematics from the practical security implications. The attack requires a large-scale quantum computer far beyond anything that would ever exist in the universe, and is not practically feasible in real-world parameters.” However, the CIRG statement adds: “It is reasonable to expect that the attack will be improved in the near future. A key question is whether such improvements will actually reduce the cost of breaking the NIST standards or other practical structured-lattice systems.” Both Anthropic and the CIRG recommend that the field continue with the switch to post-quantum cryptography. “The reported attack falls far short of compromising the current NIST standards, and delaying the transition would prolong reliance on existing systems that can be broken with far fewer quantum resources than this new attack requires,” the CIRG writes.&nbsp; El-Kaafarani agrees. “Nothing in these findings suggests organisations should pause their migration to post-quantum cryptography,&#8221; he says. &#8220;Ultimately, the real and immediate quantum risk remains with the RSA and elliptic-curve cryptography still widely used today, and we shouldn’t let frontier research distract us from that urgent reality.&#8221; This story has been updated with additional comment from PQShield",
-      "tags": [
-        "公司动态"
-      ],
-      "score": 80
-    },
-    {
-      "title": "通过配置实现线束工程：VAKRA给CUGA的启示",
-      "originalTitle": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "date": "2026-12-01T15:50:26.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "TL;DR：在不改变模型的情况下，我们能将AI代理改进到什么程度？ 我们使用GPT-OSS-120B在VAKRA基准上测试了我们的开源代理CUGA。 我们没有改变模型，而是改进了代理框架：它如何选择工具、执行多步任务以及生成答案。 这些改进是可重复使用的配置选项，而不是针对特定基准的修复。 现在，在所有四项VAKRA能力中，CUGA的表现都优于使用相同模型的LangGraph ReAct代理。 在多跳任务中，其成功率从19%提高到52. 8%。所有改进都是开源的，VAKRA专用集成保存在一个单独的适配器中。 代理是一个模型和一个控制框架。 控制框架控制着模型看到的内容、代理如何调用工具以及代理如何给出最终答案。 前沿模型对较弱的框架的容错性更高。 1000亿参数级别的开放权重模型通常无法做到这一点，而许多企业出于成本、隐私或本地部署的考虑，必须使用开放权重模型。 我们想知道，在模型保持不变的情况下，Harness 能弥合多少差距。 VAKRA为我们提供了一种衡量方法。 VAKRA 根据四项能力对企业代理进行评分：商业智能 (BI) API、工具选择任务、多步任务以及在政策下跨多个来源的多步任务。 为了确保比较的公平性，我们将CUGA与使用相同模型的参考代理进行比较：基于GPT-OSS-120B的LangGraph ReAct代理。 我们的第一次运行使用了原样的CUGA，未作任何更改。 在一组任务样本中，CUGA 解决了 12% 的工具选择任务和 19% 的多跳任务。 对照代理分别解决了50.5%和25. 1%。我们检查的每个失败都指向了测试框架，而不是模型。 模型无法从数百个看起来几乎一样的工具中进行选择。 VAKRA 为代理提供了庞大的 API 目录，其中许多 API 的名称和架构相似。 当所有这些工具都进入提示时，模型会选择错误的工具或编造参数。 在模型看到目录之前，工具选择需要有其自身的步骤。 代码优先执行在看到一个结果之前，会先提交一个完整的工具调用链。 默认情况下，CUGA 会编写一个简短的 Python 脚本，该脚本会按顺序调用多个工具。 当各步骤相互独立时，这种方法可行。 在多步任务中，每个步骤都需要前一个步骤的输出，因此模型提前编写的脚本通常会使用错误的值。 这些任务需要代理在执行下一步之前查看每个结果。 以下是 VAKRA 训练集中的一个真实任务：“在哈佛大学所在的国家/地区，2016 年女大学生的比例是多少？” 该任务需要两个顺序工具：一个用于识别大学所在的国家/地区，另一个用于检索该国家/地区在相应年份的百分比。 在代码优先模式下，CUGA 调用了这两个工具，但没有检查中间结果。 第一个返回了 {\"country_name\": \"United States of America\"} ，但 CUGA 将整个记录传递给了第二个工具，而不是...",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 70
+      "score": 84
     },
     {
       "title": "Hugging Face 开源现状：2026 年秋季",
@@ -579,52 +541,7 @@
       "tags": [
         "开源"
       ],
-      "score": 75
-    },
-    {
-      "title": "Hugging Face：模型相关动态",
-      "originalTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "date": "2026-11-30T15:10:01.000Z",
-      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：模型相关动态”。它主要涉及模型方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
-      "rawFullText": "",
-      "tags": [
-        "模型"
-      ],
-      "score": 75
-    },
-    {
-      "title": "Hugging Face：AI 热点相关动态",
-      "originalTitle": "AutoFA: Towards Targeted AI Improvement",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/nvidia/autofa",
-      "date": "2026-11-30T13:56:10.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 74。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 69
-    },
-    {
-      "title": "MIT Technology Review：AI 热点相关动态",
-      "originalTitle": "AI has helped crack the No. 1 problem in math. What now?",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "date": "2026-11-30T18:19:07.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 68。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
-      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp; sign up here . At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the most famous unsolved problem in math. “It is an amazing moment in the history of mathematics,” Gowers said. And yet after a summer of shock and awe, he admitted to feeling a little numb: “It’s a surprise, but it’s a surprise of a kind that I’ve got used to.” The question now, Gowers said, is what’s next. Anthropic and OpenAI have been chasing down harder and harder math problems in an apparent attempt to win kudos for their respective models. “Because the Riemann hypothesis was regarded as the No. 1 problem, that line of progression has maybe reached its end,” he said. “It’s not clear what’s going to happen now.” Gowers is not the only person wondering. The internet is awash with wild-eyed speculation . In one current argument, this year’s rapid drumbeat of superhuman breakthroughs in math is a sure sign that AGI has arrived, and we are on the cusp of some very real, possibly painful upsets to everyday life. Just days after Alpöge announced his solution to the Riemann hypothesis, rumors emerged that the top AI companies may be sitting on new math results that could break encryption, the crucial mechanism underpinning internet security. If that’s true (and, please note, that’s a big “if&#8221;), then everything from web browsing to banking to Pete Hegseth’s private Signal chats could be derailed overnight. (Read my colleague Amit’s explainer to get up to speed on everything you need to know.) [Update: Panic over! It&#8217;s actually fine .] On a brighter note, many are betting that AI will now come for biology as well. The hope is that the technology could soon help smash through long-standing roadblocks in medicine. That’s certainly the stated goal of all the main labs. “If today we look at things like cancer, Alzheimer’s, heart disease, mental illness—these will be relics of the past in, I think, less than a decade,” Anthropic CEO Dario Amodei said in a recent IPO promo reel . Amodei’s words echo those of DeepMind cofounder Demis Hassabis, now CEO of the drug-development spinout Isomorphic. Last year, Hassabis told Scott Pelley on 60 Minutes that with the help of AI we might be able to cure all diseases within the next decade or so. To that end, AI firms are hiring biologists and buying startups with expertise in the messy and painstaking parts of drug development. Anthropic has set up its own wet lab . In October, OpenAI bought Orchestra Bio , a startup that builds agents that help monitor and manage the drug development pipeline. The last few years have seen a lot of money thrown at AI-assisted drug development. AI can help select the most promising molecules, saving time in the early stages of the process . Dozens of fast-tracked drugs designed with the help of AI are now going through clinical trials. But that’s where many could fail. The trouble is that medicine is nothing like math. Checking that a math result is correct can be done relatively quickly with a computer; checking that a drug works in human bodies takes years (as well as actual human bodies). As Yann LeCun, former chief AI scientist at Meta and now CEO of the startup Advanced Machine Intelligence Labs, wrote on LinkedIn last week: “The speed of progress we’ve seen in games, mathematics, coding, and robot simulation, where evaluation is entirely automated, DOES NOT carry over to tasks in which evaluation involves real-world experiments.” Vas Narasimhan, CEO of the pharma giant Novartis (and a board member at Anthropic), has also poured cold water on the hype. AI won’t cure cancer in the next 10 years, he told the Financial Times last week: “The real underlying issue we face is that we only understand about, we would argue, 5% of what goes on in the human body.” In other words, there is no way to avoid running trials to learn exactly what a drug does. There just isn’t the data to train models to jump straight to an answer in biology the way there is in math. At best it might be possible to cut the average time it takes to develop a drug from 12 years to eight, said Narasimhan.&nbsp;&nbsp; Here’s one way to think about what math means for medicine. Perhaps the AI industry is at a threshold similar to the one it was at in 2016. DeepMind had just taken game-playing AI as far as it could go with AlphaZero, a model that stunned the world by beating a human grand master at the complex boardgame Go. Nobody had seen this coming. What would be next? On the back of that win, DeepMind switched gears and started to apply its technology to the problem of protein folding . The result was AlphaFold (and a Nobel Prize for Hassabis and co-creator John Jumper). It was a clear breakthrough. AlphaFold has since become an everyday tool for scientists around the world. But it has not by itself helped cure any diseases. “We’ve had a summer of very significant surprises, it just felt like a natural next step,” Gower said at last week’s conference, speaking about the Riemann hypothesis. But medicine is not the next step after math. It will require slow and careful work to bridge that gap.",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 67
+      "score": 74
     }
   ]
 }
