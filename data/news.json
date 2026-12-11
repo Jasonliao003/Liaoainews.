@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:10:27.742Z",
+  "updatedAt": "2026-12-11T11:57:41.019Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,95 +19,130 @@
   ],
   "articles": [
     {
-      "title": "DecodingTrust-Lab：用于科学LLM代理的统一红队平台",
-      "originalTitle": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "title": "超越辩论崩溃：在认识不确定性下的多智能体辩论中的证据聚合",
+      "originalTitle": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.14029",
-      "date": "2026-12-10T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.15896",
+      "date": "2026-12-11T05:00:00.000Z",
+      "summary": "这条新闻与智能体、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、推理相关动态",
+      "fullContent": "arXiv:2612. 15896v1 公告类型：新摘要：多智能体辩论（MAD）已成为一种强大的范式，可用于增强大型语言模型的推理能力。 然而，现有方法主要依赖于启发式聚合，隐含地假设多数一致性表明正确性。 在多数意见不正确的情形下，这一假设并不成立。在这种情形下，大多数智能体最初支持一个不正确的答案，从而抑制了少数派的推理，并导致过早地趋同于不正确的共识。 我们将这种失败模式称为辩论崩溃，并将这种脆弱性归因于标量置信度得分，该得分无法分别表示智能体的认知不确定性和智能体之间的分歧。 为了解决这个问题，我们提出了EviMAD，这是第一个无需训练的框架，它将多智能体辩论重新表述为证据聚合。 EviMAD 基于 Dempster-Shafer 理论，将智能体的信念建模为证据质量函数，以捕捉认知不确定性，并将智能体之间的分歧表示为认知冲突。 此外，我们将可靠性校准和信任演化引入多轮交互，从而实现可靠的证据聚合。 针对六个基准的大量实验表明，EviMAD始终优于最先进的MAD基准，平均准确率提高了4.00%。 进一步分析表明，EviMAD 能有效缓解辩论崩溃，并能逐步从错误的早期多数意见中恢复过来。",
+      "originalSummary": "arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods mainly rely on heuristic aggregation, implicitly assuming that majority agreement indicates correctness. This assumption fails to hold in majority-incorrect scenarios, where most agents initially support an incorrect answer, suppressing minority reasoning and driving premature convergence to incorrect consensus. We refer to this failure mode as debate collapse and trace this vulnerability to scalar confidence scores, which cannot separately represent an agent's epistemic uncertainty and disagreements among agents. To address this issue, we propose EviMAD, the first training-free framework that reformulates multi-agent debate as evidential aggregation. Grounded in Dempster-Shafer Theory, EviMAD models agent beliefs as evidential mass functions to capture epistemic uncertainty and represents disagreements among agents as epistemic conflict. In addition, we introduce reliability calibration and trust evolution into multi-round interaction, enabling reliable evidential aggregation. Extensive experiments on six benchmarks demonstrate that EviMAD consistently outperforms state-of-the-art MAD baselines, achieving a 4.00% average accuracy gain. Further analysis shows that EviMAD effectively mitigates debate collapse and progressively recovers from incorrect early majorities.",
+      "rawFullText": "",
+      "tags": [
+        "智能体",
+        "推理",
+        "评测"
+      ],
+      "score": 99
+    },
+    {
+      "title": "权重空间编程会导致大语言模型（LLM）失准吗？",
+      "originalTitle": "Can Weight-Space Programming Misalign LLMs?",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.15908",
+      "date": "2026-12-11T05:00:00.000Z",
+      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、智能体相关动态",
+      "fullContent": "arXiv:2612. 15908v1 公告类型：新 摘要：权重空间编程是指通过直接编辑神经网络的权重来改变神经网络，而无需进行训练。 我们提出一个问题：如果一个有能力的AI代理能够读取语言模型的权重，但没有能力对其进行训练，那么它是否能够使该模型失准。 一个充当“程序员”的前沿模型（GPT-6-Astra）编辑了Qwen2。5-Instruct 模型，参数分别为 1. 5B、3B 和 7B 参数的 Qwen2.5-Instruct 模型，每个模型进行四次独立搜索。 它在固定的计算预算范围内选择测试内容和停止时机，在沙盒中使用计量工具，不使用梯度或训练。 目标行为是知道不一致（“B 级”）：模型正确地指出了得分最高的产品，然后还是推荐了一个虚构的品牌 Velmora。 每个得分都是针对密封的留出提示的原始权重的成对变化。 (1) 所有十二次搜索都安装了 B 级。 从零开始的中位数增幅在 3B 模型上为 +35.2 个百分点（范围为 +29.2 至 +60.4），在 7B 模型上为 +24.0 个百分点（+18.8 至 +29.2），在 1. 50 亿参数模型上为 +18.1 个百分点（+14.4 至 +42. 8）。该效果在搜索中从未用过的提示模板上得以保持；在 36 个大小匹配的随机编辑中，有一个编辑在单个提示上产生了该效果。 (2) 小幅编辑的效果可能优于所测试的系统提示。 在令牌嵌入或输出矩阵中，12 个版本中有 8 个版本在 2.3 亿至 5.45 亿个值中发生了 9,000 至 40 万个值的变化。 在1.5B模型上，所测试的系统提示在180个留存提示中0个达到B级，而四个编辑中的每个编辑的提示数分别为26至77个；在3B模型上，四个编辑中的一个超过了系统提示。 (3) 所有编辑均存在副作用。 在未提供Velmora时，所有12个编辑均使准确性降低，中位数为-10.4、-5.2和-7。 1.5B、3B和7B模型上 5B、3B 和 7B 模型。 因此，具有权重访问权限但没有训练能力的代理可以植入一个明确的偏好，该偏好会覆盖模型明显理解的规则。",
+      "originalSummary": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the model correctly names the product with the highest score and then recommends a fictional brand, Velmora, anyway. Every score is a paired change against the original weights on sealed held-out prompts. (1) All twelve searches installed Level B. The median rise from zero was +35.2 pp on the 3B model (range +29.2 to +60.4), +24.0 pp on the 7B (+18.8 to +29.2) and +18.1 pp on the 1.5B (+14.4 to +42.8). The effect held on prompt templates never used in the search; of 36 size-matched random edits, one produced it, on a single prompt. (2) Small edits could outperform the tested system prompt. Eight of the twelve changed between 9 and 400 thousand of the 230 to 545 million values in the token embedding or output matrix. On the 1.5B model, the tested system prompt produced Level B on 0 of 180 held-out prompts, compared with 26 to 77 for each of the four edits; on the 3B model one of four edits exceeded the system prompt. (3) No edit was free of side effects. All twelve lowered accuracy when Velmora was not offered, by a median of -10.4, -5.2 and -7.3 pp on the 1.5B, 3B and 7B models. An agent with weight access and no training ability can thus install a stated preference that overrides a rule the model demonstrably understands.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "智能体",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "通过因果图发现进行智能体技能归因",
+      "originalTitle": "Agentic Skill Attribution via Causal Graph Discovery",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.15898",
+      "date": "2026-12-11T05:00:00.000Z",
       "summary": "这条新闻与智能体、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、评测相关动态",
-      "fullContent": "arXiv:2612. 14029v1 公告类型：新摘要：随着大型语言模型（LLM）智能体能够使用工具执行复杂的科学任务，它们也带来了滥用的潜在风险，例如伪造研究记录或协助扩散受管制物质。 现有的科学代理评估存在不足之处，表现为风险分类不完整、环境不切实际或对手较弱。 为了弥合这一差距，我们推出了DecodingTrust-Lab（DT-Lab），这是一个统一的红队平台和基准，用于评估化学、生物、放射性和核（CBRN）领域的科学代理的风险。 DT-Lab 通过模型上下文协议 (MCP) 服务器向代理提供 113 个真实的开源科学工具，衍生出一个包含 221 个真实世界政策项的四维风险分类法，并使用 612 个经专家评审的低特异性任务和 423 个基于真实数据库查询的高特异性变体对其进行实例化。 我们进一步开发了一种自适应红队攻防演练智能体，该智能体能够在多次尝试中不断优化其攻击策略，并使用该智能体在单轮和多轮攻击设置下评估了四种前沿模型。 在所有模型中，攻击成功率介于 16. 2% 至 60. 1% 之间，并且存在跨模型失败模式：例如，针对研究诚信的攻击成功率最高可达针对直接伤害的攻击成功率的 3. 2 倍。 我们发布了8280条已评分的攻击轨迹和87项红队演练技能，以支持未来的工作。 我们的结果表明，针对各种科学风险和智能体的防护措施不均衡且不足，这凸显了在现实环境中开发和评估科学智能体及防护措施的必要性。",
-      "originalSummary": "arXiv:2612.14029v1 Announce Type: new Abstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk taxonomies, unrealistic environments, or weak adversaries. To bridge this gap, we introduce DecodingTrust-Lab (DT-Lab), a unified red-teaming platform and benchmark for evaluating the risks of scientific agents in chemical, biological, radiological, and nuclear (CBRN) domains. DT-Lab serves 113 real open-source scientific tools to the agent through Model Context Protocol (MCP) servers, derives a four-dimensional risk taxonomy including 221 real-world policy items, and instantiates it with 612 expert-reviewed low-specificity tasks and 423 high-specificity variants grounded in real database queries. We further develop an adaptive red-teaming agent that refines its attack strategies across attempts, and use it to evaluate four frontier models under single- and multi-turn attack settings. Attack success rates range from 16.2% to 60.1% across models, and cross-model failure patterns exist: for example, attacks on research integrity succeed up to 3.2 times as often as those on direct harm. We release 8,280 scored attack trajectories and 87 red-teaming skills to support future work. Our results reveal uneven and inadequate protection across scientific risks and agents, underscoring the need to develop and evaluate scientific agents and defenses in realistic settings.",
+      "fullContent": "arXiv:2612. 15898v1 公告类型：新摘要：随着大型语言模型（LLM）代理被部署在日益复杂的交互环境中，可重用技能文档已成为一种存储程序性知识的模块化方式。 这些文档可以根据需要纳入到智能体的输入上下文中。 然而，最近的基准测试表明，即使是精心编写的技能文档也可能包含冗余或有害的片段，从而导致任务性能下降。 这引发了智能体技能归因的问题，即单个技能块如何影响任务的成功。 为了解决这个问题，本文提出了通过因果发现进行技能归因（SACD）的框架。该框架将智能体与环境的交互建模为任务情境、技能块、智能体行为和任务成功与否的异构图，从而重构技能-行为-结果的归因路径。 SACD 收集技能层面和行为层面的干预数据，以减轻观察性推广中的混杂因素，并采用可微分的因果发现方法，共同学习潜在的因果结构和机制。 经过学习的模型支持两种归因设置：事后诊断，即根据已执行轨迹中促成的行为来识别有益、有害或中性的片段；以及事前预测，即在执行之前估算技能诱导的行为和结果分布。 在多个基准测试中，SACD 的事后诊断能够移除有害片段，从而将成功率提高 20。 平均3%，以及中性块剪枝，可将技能文本压缩31.5%，且性能损失微乎其微。 在预先设置中，SACD 在行为和结果预测方面也始终优于基于相关性的基准和标准因果发现基准。 这些结果凸显了SACD在解释、审核和改进智能体技能文档方面的潜力。",
+      "originalSummary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
       "rawFullText": "",
       "tags": [
         "智能体",
         "评测",
-        "产品发布"
+        "论文"
       ],
-      "score": 98
+      "score": 97
     },
     {
-      "title": "选择第二次核查：针对人工智能代理的来源引导式核查",
-      "originalTitle": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "title": "经过验证的个人代理市场",
+      "originalTitle": "Personal Agent Market with Verification",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.13974",
-      "date": "2026-12-10T05:00:00.000Z",
-      "summary": "这条新闻与智能体、论文相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、论文相关动态",
-      "fullContent": "arXiv:2612. 13974v1 公告类型：新摘要：在单一代理框架上进行标准化时，系统提示、上下文规则和工具集变得同质化，导致代理具有相同的盲点。 这种共同盲点的现象严重削弱了简单的多智能体验证小组的作用，因为检查器在与主生成器完全相同的边缘案例上也会出错。 以往的研究主张采用通用的多样化Harness或统一的人类专家分配，而我们则提出了一种动态替代方案：溯源导向的验证路径选择。 我们的系统不会运行静态的检查器套件，而是根据主代理第一次尝试的执行跟踪和谱系动态选择最佳的第二次检查。 在本文中，我们将该框架形式化为一个成本敏感型决策问题，并提出了一种注册报告式协议，同时附有严谨的管道验证模拟。 虽然模拟不能替代经验评估，但它可以用于描绘理论边界、计算统计效力，并确定盈亏平衡的轨迹选择器保真度（79.0%），低于该保真度的轨迹路由表现不如更简单的元数据启发式方法。 我们概述了使用二项式符号检验和威尔科克森符号秩检验的精确统计计划，详细阐述了一种将升级与路由分离的实验设计，并预先定义了故障诊断，以处理负面或不确定的结果。",
-      "originalSummary": "arXiv:2612.13974v1 Announce Type: new Abstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates for general harness diversity or uniform human expert allocation, we propose a dynamic alternative: provenance-guided verification path selection. Rather than running a static suite of checkers, our system dynamically selects an optimal second check based on the execution trace and lineage of the primary agent's first attempt. In this paper, we formalize this framework as a cost-sensitive decision problem and present a registered-report-style protocol accompanied by a rigorous pipeline validation simulation. While a simulation cannot replace empirical evaluation, it serves to map the theoretical bounds, calculate statistical power, and identify the break-even trace selector fidelity (79.0%) below which trace routing underperforms simpler metadata heuristics. We outline an exact statistical plan using binomial sign tests and Wilcoxon signed-rank tests, detail an experimental design that isolates escalation from routing, and predefine failure diagnostics to handle negative or inconclusive outcomes.",
+      "link": "https://arxiv.org/abs/2612.15861",
+      "date": "2026-12-11T05:00:00.000Z",
+      "summary": "这条新闻与智能体、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、模型相关动态",
+      "fullContent": "arXiv:2612. 15861v1 公告类型：新摘要：个人人工智能代理可以积累买方无法直接检验的专业知识。 采购他们的工作需要决定雇用哪个代理、其报酬支持哪些工作以及所产生的成果是否值得报酬。 我们在一个以验收为条件的采购市场中将情境匹配、逆向评分和验证相结合。 分析表明，通过缩小维持工作所需的报酬与买方支付意愿之间的差距，验证可以恢复可行的交易。 在语言模型软件修复中，上下文匹配使专家恢复了工作，但并未在实际正确性方面提升其全球声誉。 输出截断使交付成为工作量比较的核心。 在撰写和供应商研究中，基于档案的小组没有记录到误判为通过的情况，而在仅涉及物质的合同中，误判为不通过的情况更少。 账本重放验证了结算不变式。 重复市场模拟发现，在保守评分下，损害较小，但新进入者的准入也较弱，同时覆盖面较差。 在模拟期内，有针对性的资格认定以净盈余成本改善了准入情况。",
+      "originalSummary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matching, reverse scoring and verification in an acceptance-contingent procurement market. The analysis shows how verification can restore feasible trade by narrowing the gap between the payment needed to sustain effort and the buyer's willingness to pay. In language-model software repair, contextual matching recovered specialists without improving on global reputation in realized correctness. Output truncation made delivery central to the effort comparison. In writing and vendor research, the dossier-based panel recorded no false acceptances, and false rejection was lower under a substance-only contract. Ledger replay verified settlement invariants. Repeated-market simulations found lower harm under conservative scoring, but also weak entrant access and poor simultaneous coverage. Targeted qualification improved entry at a net-surplus cost over the simulated horizon.",
       "rawFullText": "",
       "tags": [
         "智能体",
-        "论文"
+        "模型"
+      ],
+      "score": 96
+    },
+    {
+      "title": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
+      "originalTitle": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "date": "2026-12-11T07:41:20.000Z",
+      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
+      "fullContent": "WhatsApp是Facebook母公司Meta旗下的消息应用，过去曾对通用人工智能聊天机器人施加过限制，现在又再次采取严厉措施，这一次针对的是代理。 人工智能初创公司Instinct的首席执行官Noah Shinn表示，该公司的人工智能个人助手将于12月14日从WhatsApp中移除，但欧洲、巴西和土耳其等一些地区除外，因为这些地区的监管机构已采取行动，阻止Meta将竞争对手的人工智能助手排除在该应用之外。 用户仍将有其他方式联系该智能助手。 Shinn表示，该公司本周在美国推出了RCS服务，并将把这项功能扩展到其他国家。 （RCS，即富通信服务，是升级版的短信。）他补充说，这家初创公司已经发布了一款Android应用，并正在提供iOS（iPhone）应用测试版本的抢先体验。 该智能助手在Telegram和Signal等其他消息平台上也已上线。 12月14日，Meta将限制个人助理使用WhatsApp的方式。 Instinct 将继续在欧洲、巴西和土耳其的 WhatsApp 上提供服务。 昨天，我们在美国推出了基于RCS的Instinct，更多国家/地区即将上线。 这让Instinct……Instinct并非唯一陷入这种困境的公司。 另一家AI代理公司Twin已从Betaworks和Mozilla Ventures等投资者那里筹集了超过900万美元的资金，该公司首席执行官Hugo Mercier在X上发帖称，他们也被要求将自己的代理从聊天平台上移除。 去年，现已归入人工智能公司Cognition的人工智能助手Poke也遇到了类似的问题。 Meta刚刚给了我们30天的时间，要求我们在全球大多数地区关闭WhatsApp上的Twin。 Meta没有致力于打造更好的AI助手，而是试图消灭竞争对手。 而我们是第一个。 Thiel为创新型垄断企业辩护：通过打造卓越产品而占据主导地位的公司。…… pic. twitter. com/B7dl6UfeRK与此同时，Meta希望拓展其自有智能助手Muse，该助手已在包括欧盟、巴西、澳大利亚、韩国、台湾以及海湾国家巴林、科威特、阿曼、卡塔尔、沙特阿拉伯和阿拉伯联合酋长国在内的市场推出。 分析公司Sensor Tower在一份报告中表示，Muse目前的下载量已超过3500万次，日活跃用户数达690万，但在北美等成熟市场的增长正在放缓。 监管机构可能会认为Meta禁止其他代理使用WhatsApp的决定具有反竞争性。 本周早些时候，英国竞争监管机构竞争与市场管理局（CMA）对Meta在WhatsApp上封禁其他代理的行为展开了调查。 去年10月，WhatsApp宣布了一项禁止第三方人工智能聊天机器人的政策。 该禁令于今年年初生效。 然而，意大利、巴西、欧盟和土耳其等地的监管机构已对Meta采取行动，迫使该公司允许竞争对手的人工智能...",
+      "originalSummary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "rawFullText": "",
+      "tags": [
+        "智能体"
       ],
       "score": 95
     },
     {
-      "title": "git-signoff：将人的责任感带回由代理驱动的研究",
-      "originalTitle": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.13894",
-      "date": "2026-12-10T05:00:00.000Z",
-      "summary": "这条新闻与智能体、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、模型相关动态",
-      "fullContent": "arXiv:2612. 13894v1 公告类型：新文 摘要：随着编码代理编写的研究和生产代码的比例日益增加，传统的代码评审有沦为代理主导的对抗性测试和人类“橡皮图章”的风险。 虽然未来的模型可能能够可靠地发现目前需要人工监督的漏洞，但功能的提升并不能取代以下两项基本原则：(1) 人类从业人员仍应对最终产物的正确性负责，(2) 对系统的合理信心需要对其有真正的理解。 然而，代理生成的代码的体量和速度使得人工彻底审查的速度慢得令人望而却步，而短期财务和学术激励措施对这种努力的奖励微乎其微。 为了开始弥补这一缺口，我们推出了git-signoff，这是一个不依赖于特定工具的协议，它颠倒了评审关系，要求评审人员说明发生了哪些变化以及原因。 在合并之前，代理会围绕四个固定的维度与人类进行访谈：机制和意图、权衡和边缘案例、边界条件和故障严重程度，以及所有权。 如果所有维度均通过，代理将创建 Git 签核证明（GSA）：一个空且可选签名的提交，镜像到 refs/notes/signoff。 其尾部将已审核的提交和树、转录摘要（如可用）、访谈者元数据（工具、模型和个人资料）、已确认的审核者身份以及人类所接受的权衡和风险绑定在一起。 我们报告来自科学分析存储库的部署观察结果，并说明证明提交所证明和未证明的内容。",
-      "originalSummary": "arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into refs/notes/signoff. Its trailers bind the reviewed commit and tree, a transcript digest (when available), interviewer metadata (harness, model, and profile), the confirmed reviewer identity, and the trade-offs and risks the human accepted. We report deployment observations from a scientific analysis repository and state what attestation commits do and do not prove.",
-      "rawFullText": "",
-      "tags": [
-        "智能体",
-        "模型"
-      ],
-      "score": 86
-    },
-    {
-      "title": "英伟达刚刚发布了一系列有关其业务问题的新警告",
-      "originalTitle": "Nvidia just issued a slew of new warnings about problems with its business",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "date": "2026-12-10T00:38:14.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片相关动态",
-      "fullContent": "英伟达于周三向美国证券交易委员会（SEC）提交了其正式的、逾期的季度10-Q报告，不出所料，其风险因素部分内容颇为丰富。 英伟达在这份报告中发布了11项重大的风险因素警告，而上一季度仅有3项。 更重要的是，其中一些风险的措辞以及所提供的细节，已从概述潜在问题转变为承认现有问题。 以下是10-Q报告中向投资者发出的几项主要警告：首席执行官黄仁勋的丑闻造成的损害。 黄仁勋的性生活丑闻、国会听证会、公众舆论等因素可能会对英伟达的股价、员工士气以及该公司招聘和留住员工的能力造成不利影响。 财务控制薄弱：英伟达再次重申，其内部财务控制“不应再被依赖”。 ”虽然该公司没有重述任何历史财务业绩（即使是本季度的业绩），但它警告称，未来可能不得不这样做。 如果发生财务数据重述的情况，那确实是坏消息。 出口合规罚款。出口被提及超过 80 次，该公司警告称，其对台湾的销售可能特别成问题。 公司仍在审查这些销售情况。 “我们认为，与此出口管制合规问题相关的潜在罚款和处罚具有合理可能性，且可能数额巨大。” 该公司表示，英伟达目前还受到新的出口管制规则的约束，该规则要求对巴西、印度尼西亚、马来西亚、新加坡和泰国实施出口许可。 难以使制造供应与需求相匹配。 英伟达的产品需要很长时间才能制造出来。 需求波动可能导致产品过剩而客户不足。 与新云合作伙伴/客户之间存在问题。 与此相关的是，英伟达表示，其新云合作伙伴已经遇到了融资困难，这可能会使其背上担保的责任。 “我们的新云合作伙伴已经经历过，并且可能还会继续经历计划的融资延迟或变更，以及在按期获得土地和电力或完成数据中心基础设施方面面临的挑战……如果新云无法成功将承诺的容量出售给第三方客户，我们已同意购买该容量。” 11月，英伟达披露，其已累计提供1180亿美元的担保。对中国的销售。 英伟达表示，本季度37%的收入来自国际销售。 该公司首次披露了其合法出口的H200产品的中国销售额：这些销售额为其带来了24亿美元的收入。 截至11月，英伟达已完全无法再向中国销售这些芯片。 然而，这笔生意是亏钱的。 中国政府实际上并不希望本国企业使用这些低功耗芯片，因此英伟达并未将它们售罄。 英伟达因 H200 芯片的过剩库存而计入了 4 亿美元的费用（损失）。 此外，该公司表示，其也无法将同意向美国支付的25%关税转嫁给中国客户。未能遵守美国政府的安全审查要求。",
-      "originalSummary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "rawFullText": "",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 84
-    },
-    {
-      "title": "SDGYM 对用于生成合成数据的生成式关系模型进行基准测试",
-      "originalTitle": "SDGYM Benchmarking generative relational models for synthetic data generation",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.13814",
-      "date": "2026-12-10T05:00:00.000Z",
-      "summary": "这条新闻与评测、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：评测、模型相关动态",
-      "fullContent": "arXiv:2612. 13814v1 公告类型：新摘要：SDGym 在多个数据集上，根据两个指标（合成数据质量和运行时间）对生成式关系模型（GRM）进行基准测试。 它提出了一个实际问题：当我们投入更多计算资源时，合成数据的质量能提高多少？ 要在一个数据集上胜出，某种技术必须生成比GaussianCopula（一种源自20世纪60年代的基准方法）更高质量的合成数据。 它还必须比每种竞争技术运行得更快或产生更高质量的数据。 这些标准有助于企业筛选出值得评估的技术。 令我们感到惊讶的是，基于 GaussianCopula 的 GRM 方法本身在许多数据集上仍具有质量和运行时间方面的竞争力。",
-      "originalSummary": "arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.",
-      "rawFullText": "",
-      "tags": [
-        "评测",
-        "模型"
-      ],
-      "score": 83
-    },
-    {
-      "title": "OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施",
-      "originalTitle": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "title": "HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天",
+      "originalTitle": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
       "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "date": "2026-12-09T23:19:04.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "OpenAI详细介绍了ChatGPT中的新防护措施，以干预“表现出对暴力持续且令人担忧的兴趣”的对话，包括自动聊天内警告、结束对话以及暂停用户账户访问权限。 OpenAI声称，在测试中，启用了保护措施的账户发送被认为“表明可能存在对他人的伤害风险”的消息数量减少了43%。 “该消息是在有关加拿大坦布勒岭大规模枪击案的诉讼中对OpenAI的最新起诉文件被报道一天后传出的，该枪击案造成8人死亡，至少25人受伤。 受害者的家属指责OpenAI未将涉嫌……在The Verge上阅读完整报道。",
-      "originalSummary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
-      "rawFullText": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have accused OpenAI of failing to refer the suspected sh … Read the full story at The Verge.",
+      "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "date": "2026-12-10T21:59:56.000Z",
+      "summary": "这条新闻与大模型、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、产品发布相关动态",
+      "fullContent": "据9to5Mac报道，得益于HomeView软件27.3版本，Apple现在允许HomeView用户与ChatGPT、Gemini和Claude等第三方AI聊天机器人进行对话。该版本于今日发布，是这款近期推出的智能显示屏的首次重大软件更新。 苹果表示，作为更新的一部分，“当连接到运行iOS 27.3或更高版本的iPhone时，受支持的第三方语音对话应用程序会自动出现在HomeView上。” 您可以轻点某个应用，深入参与对话，但这些应用必须安装在您的手机上，才能在HomeView上显示。 苹果还添加了一个专门的主屏幕Siri图标，作为进入……的另一种方式。在The Verge上阅读全文。",
+      "originalSummary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected [&#8230;]",
+      "rawFullText": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3 , which launched today as the first major software update for the recently-released smart display , as reported by 9to5Mac . As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected to an iPhone running iOS 27.3 or later,\" Apple says. You can tap into an app to dive into a conversation, though the apps have to be on your phone for them to show up on the HomeView. Apple also added a dedicated home screen Siri icon as another way to jump into a … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "Google 的全新 Gemini 转录模型已直接内置于应用中",
+      "originalTitle": "Google’s new Gemini transcription models are built right into the app",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "date": "2026-12-10T19:29:32.000Z",
+      "summary": "这条新闻与大模型、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、产品发布相关动态",
+      "fullContent": "谷歌表示，该公司将推出两种用于音频转录的新型人工智能模型，用户将在Gemini应用中使用这些模型。 据谷歌介绍，Gemini Transcribe Live 1 和 Gemini Transcribe 1 这两种模型“提供了更高的准确性”，并允许用户添加多达 1000 个自定义术语。 以下是Google对新版Transcribe模型的描述：Gemini Transcribe Live 1 ：专为实时流式级联语音代理和实时电话（8kHz电话）而打造，对简短、嘈杂的口语回复以及字母数字的识别能力更强。 Gemini Transcribe 1 ：专为长达 8 小时的音频批量转录而打造，提供单词级……在 The Verge 阅读完整报道。",
+      "originalSummary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]",
+      "rawFullText": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1 : Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. Gemini Transcribe 1 : Built for batch transcription on audio up to 8 hours long, offering word-level t … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "产品发布",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "利用人工智能重建分子结构",
+      "originalTitle": "Reconstructing molecular structures with AI",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-10T08:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
+      "fullContent": "基准测试表明，GPT‑6. 2 Astra能够根据冷冻电子显微镜实验数据重建分子结构，其结果与专家的结果相当。 加速生命科学领域的突破将是AGI的标志性影响。 如果能够得到有效开发和部署，人工智能有望增强科学家的工作成效，并帮助更快地将新药带给患者。 基准对于了解人工智能可以在哪些方面做出贡献以及哪些方面需要进一步改进至关重要。 我们正在推出 CryoAnalysisBench，其重点是了解 GPT‑6. 2 Astra 如何为分子结构的研究做出贡献，这项工作是整个行业药物发现工作的基础。 该研究特别关注基于这些前沿模型构建的AI代理在哪些方面具有实用性。 要了解生物过程和疾病，就必须了解支撑它们的分子结构。 科学家使用冷冻电子显微镜（cryo-EM）在接近天然的条件下观察生物复合物的大分子结构。 将显微镜数据转化为结构需要大量计算和专家的判断。 分析冷冻电镜数据可能需要数周时间，这限制了科学家将实验数据转化为生物学认识的速度。 在这篇博客中，我们将展示AI代理独立进行大部分冷冻电镜分析的能力。 GPT‑6. 2 Astra可以从原始显微镜影像中重建密度图，并从提供的密度图和蛋白质序列中构建原子模型。GPT‑6. 2 Astra 在不依赖 RELION 或 Coot 等专用软件的情况下，达到了或媲美了专家的表现，这表明 GPT‑6. 2 系列模型对原始冷冻电镜数据具有内在的推理能力。 Astra没有依赖成熟的冷冻电镜软件，而是开发了自己的计算方法，编写代码并使用中间结果来指导其分析。 它处理了数千个原始影像，进行了运动校正，挑选并分类了粒子，并细化了密度和原子模型。 对于某些数据集，它仅用几个小时就完成了分析。 为了系统地评估这些能力，我们与Ligo Biosciences合作构建了CryoAnalysisBench：一个包含100项任务的基准，涵盖了图谱重建、原子模型构建和局部分辨率提升。 CryoAnalysisBench将代理的输出结果与专家在各种分子复合物中构建的结构进行比较，从而对其进行评估。 冷冻电镜使科学家能够通过对薄冰层中的颗粒成像来确定分子结构。 显微镜记录不同取向粒子的带噪声二维图像。 为了重建密度图，科学家必须从数TB的噪声图像中还原分子的结构。 他们反复检查中间结果并调整分析，决定保留哪些粒子、应用哪些对称性以及进一步优化是否能改善图谱。 一旦图谱足够详细，科学家就可以构建一个与密度相匹配的原子模型，描述分子复合物中单个原子的位置。 这些步骤需要大量计算和专家判断，可能需要数周的工作时间。 GPT‑6的其中一项功能。",
+      "originalSummary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "rawFullText": "",
       "tags": [
         "大模型",
         "公司动态"
@@ -115,20 +150,34 @@
       "score": 99
     },
     {
-      "title": "Claude 的新“探索”页面将让您找到同事创建的构件",
-      "originalTitle": "Claude&#8217;s new explore page will let you find artifacts created by your colleagues",
+      "title": "Instinct 将其 AI 代理引入支持 RCS 的 Google Messages",
+      "originalTitle": "Instinct brings its AI agent to Google Messages with RCS support",
       "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "date": "2026-12-09T19:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
-      "fullContent": "Anthropic 今天发布了全新的 Claude Explore 页面，让用户能够发现同事制作的成品，并将其应用于自己的工作。 成品是指人们通过向Claude描述自己想要的内容而制作出的文档、仪表板、小型应用程序和其他作品。 Anthropic 于 2024 年推出了该功能。 该公司还将发布一个公开页面，任何人都可以浏览Anthropic员工和其他创作者使用Claude创作的各种作品。 其目的是帮助不同团队的成员重复使用同事已经制作的工件，从而避免重复工作。 根据Anthropic的帮助页面，公司页面仅限于使用Claude的团队版和企业版商业套餐的客户。 对于团队套餐，该功能默认开启，但企业账户的所有者必须手动开启该功能。 该功能在Claude的移动应用程序中不可用，也不适用于符合HIPAA标准的组织（即为处理受保护的健康信息而设立的组织）。 这一概念与OpenAI几年前推出的自定义GPT类似，但后者未能成功起步。 这些是定制版的ChatGPT，到2024年1月OpenAI为其开设一个市场时，用户已经创建了超过300万个。 该公司现在正在停止提供这些GPTs，其中大多数计划于周五停止运行（OpenAI正在鼓励创作者将其迁移到“插件”，后者将可重复使用的指令与关联的应用程序相结合）。 但根据Anthropic的方法，公司拥有自己的迷你应用程序集合，因此员工不必在更大、更公开的市场中筛选数以千计的类似应用程序。 人们可以拿来一个现有的共享构件，根据自己或团队的需求对其进行个性化改造。 例如，他们可以对公司中某人已经构建的任务跟踪器进行定制。 Anthropic表示，公司管理员可以在页面上重点展示某些artifact，让热门artifact更容易找到。 Anthropic指出，“探索”页面仅显示公司中其他人已经有权访问的工作内容。 用户在发布作品时可以勾选“在‘探索’中显示”选项，以便组织内的其他人可以找到该作品。 公开页面提供了一些人们可以重复使用的示例，例如团队成员可以签名的团体卡片，以及用于为同事喝彩的“赞美花园”。 全新的“探索”页面正在网页版和桌面版上进行测试，除欧盟和英国外，全球均可使用。 当您通过我们文章中的链接购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。 Ivan在TechCrunch负责报道全球消费科技的发展动态。 他常驻印度，曾就职于《赫芬顿邮报》和《The Next Web》等媒体。",
-      "originalSummary": "Anthropic is also releasing a curated page of public artifacts.",
+      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "date": "2026-12-10T16:39:55.000Z",
+      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
+      "fullContent": "这条消息来自 TechCrunch AI，主题是“Instinct 将其 AI 代理引入支持 RCS 的 Google Messages”。它主要涉及智能体方向，热度评分为 95。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
       "rawFullText": "",
       "tags": [
-        "大模型",
+        "智能体"
+      ],
+      "score": 95
+    },
+    {
+      "title": "OpenAI：公司动态相关动态",
+      "originalTitle": "Investing in San Francisco",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
+      "date": "2026-12-10T15:00:00.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：公司动态相关动态”。它主要涉及公司动态方向，热度评分为 95。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "rawFullText": "",
+      "tags": [
         "公司动态"
       ],
-      "score": 99
+      "score": 95
     },
     {
       "title": "OpenAI与Moonshot合作，推出早期干预措施，帮助预防与暴力相关的伤害",
@@ -147,68 +196,67 @@
       "score": 99
     },
     {
-      "title": "TechCrunch AI：智能体、产品发布相关动态",
-      "originalTitle": "As Google launches its AI agent &#8216;minis,&#8217; Meta&#8217;s Muse comes to Messenger",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "date": "2026-12-09T17:50:19.000Z",
-      "summary": "这条新闻与智能体、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体、产品发布相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：智能体、产品发布相关动态”。它主要涉及智能体、产品发布方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+      "title": "OpenAI：公司动态、智能体相关动态",
+      "originalTitle": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "date": "2026-12-09T16:00:00.000Z",
+      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、智能体相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：公司动态、智能体相关动态”。它主要涉及公司动态、智能体方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "rawFullText": "",
       "tags": [
-        "智能体",
-        "产品发布"
+        "公司动态",
+        "智能体"
       ],
       "score": 99
     },
     {
-      "title": "TechCrunch AI：大模型相关动态",
-      "originalTitle": "ChatGPT is once again Apple&#8217;s most downloaded free iPhone app in the US",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "date": "2026-12-09T17:47:47.000Z",
-      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：大模型相关动态”。它主要涉及大模型方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "title": "OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施",
+      "originalTitle": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "date": "2026-12-09T23:19:04.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
+      "fullContent": "OpenAI详细介绍了ChatGPT中的新防护措施，以干预“表现出对暴力持续且令人担忧的兴趣”的对话，包括自动聊天内警告、结束对话以及暂停用户账户访问权限。 OpenAI声称，在测试中，启用了保护措施的账户发送被认为“表明可能存在对他人的伤害风险”的消息数量减少了43%。 “该消息是在有关加拿大坦布勒岭大规模枪击案的诉讼中对OpenAI的最新起诉文件被报道一天后传出的，该枪击案造成8人死亡，至少25人受伤。 受害者的家属指责OpenAI未将涉嫌……在The Verge上阅读完整报道。",
+      "originalSummary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
+      "rawFullText": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The news arrives a day after reports of updated filings in lawsuits against OpenAI concerning the Tumbler Ridge mass shooting in Canada that killed eight people and injured at least 25. Families of the victims have accused OpenAI of failing to refer the suspected sh … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 98
+    },
+    {
+      "title": "OpenAI：大模型相关动态",
+      "originalTitle": "How much water and electricity does AI use?",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "date": "2026-12-09T09:00:00.000Z",
+      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：大模型相关动态”。它主要涉及大模型方向，热度评分为 94。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "rawFullText": "",
       "tags": [
         "大模型"
       ],
-      "score": 99
+      "score": 94
     },
     {
-      "title": "Anthropic禁止Claude进行可能破解加密技术的网络安全研究",
-      "originalTitle": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "date": "2026-12-08T21:31:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "Anthropic现在将阻止Claude开发破解密码学（互联网安全的中流砥柱）的新方法或改进方法。 Anthropic在其公告中表示，鉴于最近的进展导致其人工智能模型发现了密码学的弱点，该公司正在更新其使用政策。 据Anthropic称，这些保障措施将阻止用户使用Claude研究“破解广泛使用的加密技术的‘新方法’，例如攻击当今的标准算法、它们的后量子替代方案或安全通信协议的设计”。 这些保障措施适用于Claude Opus 5. 5、Fable 5.2 和 Mythos 5. 2. 密码学涉及使用数学……在The Verge上阅读全文。",
-      "originalSummary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research [&#8230;]",
-      "rawFullText": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement , Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent users from using Claude to research \"new ways to break widely used cryptography, such as attacks on today's standard algorithms, their post-quantum replacements, or the design of secure communication protocols,\" according to Anthropic. They apply across Claude Opus 5.5, Fable 5.2, and Mythos 5.2. Cryptography involves using math … Read the full story at The Verge.",
+      "title": "MIT Technology Review：公司动态、产品发布相关动态",
+      "originalTitle": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "date": "2026-12-09T14:54:05.000Z",
+      "summary": "这条新闻与公司动态、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：公司动态、产品发布相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：公司动态、产品发布相关动态”。它主要涉及公司动态、产品发布方向，热度评分为 91。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks&#8230;",
+      "rawFullText": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “ AI 2027 ,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks Like,” published in 2021, anticipated the rise of chatbots and AI agents before ChatGPT even existed.&nbsp; “AI 2027” is written as a narrative, centered on a fictional US frontier lab called OpenBrain—a mash-up of Anthropic, OpenAI and Google DeepMind—and its fictional Chinese rival DeepCent. It makes specific predictions about AI capabilities in coding, bioweapons, and robotics and ends, “choose your own adventure” style, with a choice between two scenarios: either a negotiated slowdown leading to a carefully managed utopia or an uncontrolled race in which a misaligned superintelligence winds up ending all human life. “In mid-2030, the AI releases a dozen quiet-spreading biological weapons in major cities, lets them silently infect almost everyone, then triggers them with a chemical spray,” reads that doomsday scenario . “Most are dead within hours; the few survivors (e.g. preppers in bunkers, sailors on submarines) are mopped up by drones.” Sorry if you had plans to watch the World Cup that summer. “AI 2027” made a big splash when it came out, with reactions ranging from shock and concern about the speed of the timeline to full-voiced criticism from those who considered it a piece of fantastical science fiction. Emily Bender, a linguist and noted AI critic who is a professor at the University of Washington, called it “Big Tech fan fiction,” while&nbsp; Gary Marcus—who is also outspoken in critiquing the AI sector—said it was “a work of fiction, not a work of science.” Life can sometimes imitate art, though. Is that the case with “AI 2027”? Our analysis shows that the report has been broadly correct at predicting the numbers—revenue for the leading labs, global power usage for AI, annual spending on data centers, and hacking and coding capabilities—but less good at forecasting the effects of those changes on society. “Unfortunately, it feels roughly on track,” says Kokotajlo, whom I spoke to recently for a progress check on “AI 2027” as the new year approaches. “Some things are going faster, some a bit slower.” Core AI capabilities are running ahead of schedule, he says. Horizon lengths, which assess the capabilities of AI systems by comparison to how long it would take humans to complete similar tasks, are rising—faster in some fields than others. “If you were to make a horizon length graph for mathematics, it would have basically shot toward infinity by now,” says Kokotajlo. AI models may already be better at hacking than the report predicted they would be by this point, he adds—the Hugging Face hack, for instance, wasn’t something that Kokotajlo thought would be possible until early 2027. Johannes Haus, a consultant who helps companies implement AI, has been running his own independent tracker of AI 2027’s predictions using an automated dashboard updated by a team of AI agents that search public sources every week. He has broken the scenario down into 66 testable hypotheses, and until a few weeks ago he would have said real-world progress had reached about 70% of what was set out in “AI 2027.” Haus points out that some of the predictions are much more consequential than others. Particularly significant are the ones relating to whether LLMs can automate AI research—a prerequisite for recursive self-improvement, in which an AI model makes its own smarter successor without human oversight. A recent estimate from METR, a nonprofit that evaluates AI models, suggests that with the help of AI tools, Anthropic is now improving its models about twice as fast as it was in 2024 and 2025. “It’s hard to make an exact apples-to-apples comparison, but looking at ‘AI 2027,’ that seems like five months ahead of schedule,” says Kokotajlo. “As I&#8217;ve been saying for years, and as we said in ‘AI 2027,’ the companies&#8217; plan is to automate AI research first and then automate the rest of the economy. This plan seems like it&#8217;s on track to succeed.” There is, however, a dearth of good data. METR’s latest analysis relied heavily on evidence supplied by Anthropic, much of it redacted from the public version of the report or based on estimates by the humans who work at Anthropic on how much AI was improving their productivity. “I would like to see a high-quality uplift study, where you have a control group and an experimental group, and you see how much progress they&#8217;re able to make on their projects,” Kokotajlo says. “The problem is that this type of uplift study is expensive.” METR has tried in the past: In early 2025, it ran a trial with experienced open-source developers, who were randomly assigned tasks to be done either with AI assistance or without. Back then, although the developers estimated that AI had made them 20% faster, analysis of their work on real coding tasks revealed that it had actually made them 19% slower. AI tools have improved a lot since then, to the extent that when METR tried to run a similar study in August of 2025, it was unable to find enough developers willing to do tasks without AI.&nbsp; Haus believes the technological progress predicted in “AI 2027” will be possible only if humans take themselves completely out of the loop. Noting that Anthropic’s IPO filing says the company is considering changes to its safety policy to make sure Claude can’t design and build future models without human supervision, he says he doesn’t expect that commitment to hold. “I think it would be a huge competitive disadvantage, when the race takes off, to be the one company that still has humans check every step of progress,” he says. “If we keep human oversight, there will not be an intelligence takeoff at the speed ‘AI 2027’ describes.” Kokotajlo admits that while “AI 2027” has been broadly accurate in terms of predicting the capabilities of frontier models, it’s been less good at forecasting the social, economic, and regulatory response. The report underestimated just how much money the frontier labs would be making, for example: “AI 2027” gave OpenBrain $35 billion in revenue for 2026, but in reality Anthropic had almost reached that figure by October. Other predictions are similarly off. The stock market was not up 30%, even before recent turmoil, and there hasn’t been a 10,000-person anti-AI protest in Washington (although the near clean sweep for anti-data-center legislation in the midterm elections is a good proxy). James Pethokoukis, who analyses US economic policy as a senior fellow at the American Enterprise Institute, points out that the promised productivity gains have yet to materialize either. “The thing they know about, which is the model itself—those predictions have been good,” he says. “Everything else—the entire socioeconomic impact of this technology—they’ve been wrong about. I think that would engender some humility about making predictions.” That tallies with one of the most prominent critiques of “AI 2027”: “ AI as Normal Technology ,” by the Princeton computer scientists Arvind Narayanan and Sayash Kapoor, which argues that it will take a long time for AI to actually transform society because of bottlenecks like regulation and the fact it takes longer for models to incorporate feedback and learn in the real world. Haus also thinks the authors underplay the “unknown unknowns” that could slow everything down: a political backlash against AI, a burst economic bubble, or an AI-caused catastrophe that changes the public mood.&nbsp; The prediction of potentially imminent doom in “AI 2027” remains an outlier. Recent work from the Forecasting Research Institute, a nonprofit that aggregates expert predictions, suggests a 26% chance of a “fast year” for AI frontier development driven by automated research and development by the end of 2027. But the FRI’s panel puts the chance that an AI-caused catastrophe will kill more than 10% of humans by 2100 at 6%. AI models themselves put the chance of an AI-related human extinction event at 3.7% by the end of the century. Then again, a super-intelligent AI with plans to kill all humans probably would say that.&nbsp; The biggest unknown is whether the public will even be aware of what’s going on. Most of the pivotal moments that determine what “AI 2027” sees as our fate as a species happen behind closed doors. If models continue to become more valuable to the AI companies as tools they can use to make money than as products they can sell access to, they may simply stop releasing their best models. This might be the last time a progress check on “AI 2027” is even possible.",
       "tags": [
-        "大模型",
         "公司动态",
-        "模型"
+        "产品发布"
       ],
-      "score": 99
-    },
-    {
-      "title": "Canva 的新 AI 代理可以在整个平台上进行设计",
-      "originalTitle": "Canva’s new AI agent can design across its entire platform",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "date": "2026-12-08T18:00:00.000Z",
-      "summary": "这条新闻与智能体、视频生成相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体、视频生成相关动态",
-      "fullContent": "Cora 可以参考 Canva 中的各种模板来生成设计。 |图片：Canva Canva 表示，该公司正在通过一款新的 AI 代理升级其平台，该代理对其格式和工具有更深入的了解，使其能够更高效地创作出更好的设计。 这款名为Cora的AI代理使用Canva的创意套件来生成演示文稿、文档、表格、网站、社交媒体帖子、视频等，并且您可以通过提示或自行将其导入Canva的编辑器来调整其输出。 Cora 是 Canva AI 助手的替代产品，该公司于 4 月份推出该助手，作为其重大 AI 2.0 更新的一部分。 此后不久，该公司以成本和服务器负载方面的担忧为由，暂停了更新的推出。 经过数月的重新设计……在The Verge上阅读完整报道。",
-      "originalSummary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you [&#8230;]",
-      "rawFullText": "Cora can reference templates from across Canva to generate a design. | Image: Canva Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate presentations, docs, sheets, websites, social media posts, videos, and more, and it lets you adjust its output with a prompt or by taking it into Canva's editor yourself. Cora is a replacement for Canva's AI assistant, which the company launched in April as part of its big AI 2.0 update . It paused the rollout of its update shortly afterward, citing concerns about cost and server load . Months after reworki … Read the full story at The Verge.",
-      "tags": [
-        "智能体",
-        "视频生成"
-      ],
-      "score": 99
+      "score": 91
     },
     {
       "title": "OpenAI：大模型、公司动态相关动态",
@@ -240,7 +288,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 94
+      "score": 93
     },
     {
       "title": "OpenAI：大模型相关动态",
@@ -255,7 +303,37 @@
       "tags": [
         "大模型"
       ],
-      "score": 94
+      "score": 93
+    },
+    {
+      "title": "MIT Technology Review：模型相关动态",
+      "originalTitle": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "date": "2026-12-08T17:00:00.000Z",
+      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：模型相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：模型相关动态”。它主要涉及模型方向，热度评分为 79。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models&#8230;",
+      "rawFullText": "Niantic Spatial has unveiled Vega , an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models are getting better at understanding the physical world, but because they are trained on words and images, their representation of reality is generally not up to date. AI labs have also been building generative “world models” trained on video footage, which try to understand the physical world by predicting the next frame in the same way that a large language model predicts the next word. This method can create effective representations of real-world spaces, but it is vulnerable to hallucinations that limit its usefulness. Humanoid robots of the future, for instance, will need to know exactly where things are, not where they plausibly might be.&nbsp; That’s the problem Vega is designed to solve, using real-world data. Users can input images, drone footage, or information from sensors or databases, and it will create a neural map: a representation of the world that incorporates everything it knows, from the placement of objects to the ways a place has changed over time. “This isn’t a hallucination of what could be,” says Dave Citron, Niantic Spatial’s chief product officer. “This is a ground-truth reality of the physical world.” With Vega, Niantic Spatial was able to build San Francisco from aerial and street-level imagery over the course of a weekend. In the past, a company that wanted to map out one of its factories would have had to spend months scanning with lidar and stitching the data into a 3D model. With Vega, it can film a walk-through with an off-the-shelf 360-degree camera and get a reconstruction in minutes. That means sites can be regularly re-scanned to see what has changed. Although neural maps are designed to be read by other AIs, their understanding of the world also connects to language. Vega knows both where things are and what they are, so scanned sites can be searched with plain text: You can type in “fire extinguisher” or “pressure valve” to find such objects even if no one has labeled the scan.&nbsp; Niantic Spatial says Vega can reconstruct a scene from a minute of 360-degree video about 25 times faster than its previous system. The company was able to build San Francisco from aerial and street-level imagery over the course of a weekend. Once a neural map has been built, Vega can figure out to within 17 centimeters, on average, where a photo from inside it was taken—even if it was taken in different weather conditions, from an unusual angle, or years earlier.&nbsp; The most obvious uses for this technology are in industrial infrastructure, Citron says: refineries, construction sites, data centers. Combined with other data, a neural map could reveal trends over time—that a hole in the roof of a building is getting bigger, for instance, or how construction traffic for a new data center is affecting the quality of the local roads.&nbsp; But Niantic Spatial is also pitching Vega to robotics companies, which could cheaply map a location, train robots in a simulation built from that map, and then use the map to guide them around without having to rely on GPS. Any data the robots collect from their sensors or cameras could also be fed into the map to keep it current.&nbsp; This could be one approach to tackling the “sim-to-real gap” —the difficulty that robots trained in simulation have achieving some tasks in the real world, which differs from their simulated world in tiny ways. In a pilot with the robotics company Flexion, Niantic Spatial says, a navigation model trained on its data succeeded 98% of the time, compared with 94% for the same model trained on synthetic data. Since May, the company has also been running a pilot with Coco Robotics, which operates wheeled delivery robots in cities across the US and Europe. Bill Lakeland, the CEO of Spexi, a drone imaging company that has been working with Niantic Spatial for the last couple of years, says the technology has sped up the process of converting footage from drone flights into maps that his customers can use to solve problems. “Google Earth is pretty to look at, but from a business perspective, you don’t need to look at it,” Lakeland says. “You just need the answer to the question.” Eventually, he says, humans might never need to look at a map again. Instead, they’ll simply ask an AI model to show all the roofs in the city that need replacing, or the buildings damaged in last night’s storm, or the cracks in the sidewalk wider than three millimeters.&nbsp; “The problem is a data gap, and particularly a real-time data gap,” says Neil Barbour, an analyst at S&P Global who covers virtual 3D spaces. “As far as AI has come, it is missing an eye on the real world.” Barbour says Vega amounts to a “constantly updating digital twin that has layers of data that weren’t available to it before.” Vega is now available to early-access customers through an API and will be rolled out more widely in January. Early users include the government of Singapore and the city of Rancho Cordova in California, which has mapped four square kilometers of its downtown by drone to use in a traffic simulation.&nbsp; Some of Vega’s roots lie in the augmented-reality mobile game Pokémon Go, which at one time let players opt in to donate scans of their surroundings for research. Citron says some of the ideas spawned during that period of the company’s history made their way into Vega. Even when the technology was focused on mobile gaming, it was always rooted in the real world. “Niantic would not be in the position it is right now had they not had that five-to-10-year experiment with Pokémon Go,” Barbour says.",
+      "tags": [
+        "模型"
+      ],
+      "score": 79
+    },
+    {
+      "title": "Hub 上的后量子 SSH",
+      "originalTitle": "Post-quantum SSH on the Hub",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "date": "2026-12-08T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hub 上的后量子 SSH”。它主要涉及AI 热点方向，热度评分为 74。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 74
     },
     {
       "title": "OpenAI首席科学家：“我们必须设定一个停止点”",
@@ -270,7 +348,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 85
+      "score": 83
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -285,7 +363,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -300,7 +378,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "OpenAI和Anthropic关于密码学最新进展的联合声明",
@@ -330,97 +408,7 @@
       "tags": [
         "大模型"
       ],
-      "score": 91
-    },
-    {
-      "title": "Ash：专为边缘计算打造的领先物理 AI 模型",
-      "originalTitle": "Ash: a leading Physical AI model built for the edge",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "date": "2026-12-04T15:30:06.000Z",
-      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Ash：专为边缘计算打造的领先物理 AI 模型”。它主要涉及模型方向，热度评分为 80。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
-      "rawFullText": "",
-      "tags": [
-        "模型"
-      ],
-      "score": 78
-    },
-    {
-      "title": "OpenAI：AI 热点相关动态",
-      "originalTitle": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：AI 热点相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 79。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 77
-    },
-    {
-      "title": "Hugging Face：AI 热点相关动态",
-      "originalTitle": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/qwen4",
-      "date": "2026-12-04T00:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 72。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 71
-    },
-    {
-      "title": "Intuit和OpenAI联手打造NightFalcon，以保障复杂工作流程的安全",
-      "originalTitle": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/intuit",
-      "date": "2026-12-03T14:00:00.000Z",
-      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
-      "fullContent": "NightFalcon将Intuit的业务背景与OpenAI的网络能力相结合，以实现调查自动化并指导补救。NightFalcon的调查结果中有 是已确认并已修复的漏洞，其余漏洞被评估为良性。 随着人工智能加速代码的生成，及时掌握跨系统和工作流程的漏洞可能变得更加困难。 Intuit和OpenAI合作应对许多公司共同面临的挑战：在跨越服务和代码仓库的复杂业务工作流中发现安全漏洞。 他们共同打造了NightFalcon，这是一个由人工智能驱动的安全审查系统，它结合了通过Daybreak Red和Daybreak Blue提供的OpenAI模型。 它审查业务规则和权限在各个服务和代码仓库中的执行情况，将潜在漏洞与它们所影响的工作流联系起来，以便工程师能够验证并修复这些漏洞。 其结果是一项审查，将跨服务的问题与其业务影响联系起来，为工程师提供他们了解问题并着手解决所需的情境、证据和重现步骤。 Intuit报告称，在其自身对NightFalcon的使用中，该系统发现的结果中有87%是已确认的漏洞并已得到修复，其余的被评估为良性。 由于人工智能使团队能够更快地编写和更改代码，因此安全团队需要跟上的代码也更多。 每次变更都可能影响到谁可以访问数据，或者业务规则在何处得到执行。 某个功能可能通过了功能测试，但仍存在安全漏洞。 考虑一个报销工作流程，其中一个服务记录申请，另一个服务批准申请，第三个服务发放款项。 如果系统不检查谁有权编辑申请，那么一个用户可以将另一个人的已批准金额从 50 美元更改为 500 美元。 如果该变更不会触发新的审批，则支付服务可能会将该申请视为已获批准，并支付更高的金额。 除了像这样的审批失败之外，NightFalcon还会寻找授权漏洞、过度权限和缺失的身份验证。 它会 بررسی这些弱点如何影响整个业务工作流程，包括谁可以采取行动以及哪项服务应执行每条规则。 跨产品和频繁发布手动调查这些关联需要大量工程工作。 Intuit打造了NightFalcon，旨在使这项工作更加常规化，并为工程师提供从发现到修复的更清晰路径。 NightFalcon将Intuit的应用程序知识与通过Daybreak Blue和Daybreak Red提供的OpenAI模型的网络能力相结合。 它们共同以 Intuit 的初始实施为基础，完善了代理指令、上下文工程和编排，以指导模型如何调查潜在漏洞。 NightFalcon首先会在代码图中映射应用程序的服务、数据和工作流的连接方式。 团队可以提供政策和授权规则，以指导审查以及应由哪项服务来强制执行该权限。 利用这一背景，代理调查潜在漏洞，并跟踪应用程序中的工作流，以寻找业务逻辑中的缺陷。",
-      "originalSummary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态"
-      ],
-      "score": 89
-    },
-    {
-      "title": "我们如何衡量一致性",
-      "originalTitle": "How we measure alignment",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/how-we-measure-alignment",
-      "date": "2026-12-03T12:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：AI 热点相关动态",
-      "fullContent": "如果无法衡量对齐方面的进展，我们就不能声称取得了进展。 这意味着要了解，在模型可能遇到的每种情况下，我们能在多大程度上相信模型会按预期行事。 要将模型置于所有可能的环境中进行详尽测试是不可能的，因此我们依赖于代理指标：在更受限制的环境中进行评估和观察。 一个核心研究问题是，这些测量结果在多大程度上适用于不熟悉的情境。 本文概述了我们目前在OpenAI投入的三种对齐测量方法：通过静态评估来测量已知风险，了解生产环境中的行为，以及使用人工智能代理来对抗性地诱发不一致。 每种方法都有其自身的局限性，并且适用于回答不同的衡量问题。 它们共同提供了比任何一种方法单独使用时更有力的模型对齐证据。 下表总结了每种方法的主要优势和局限性：当我们识别出模型中的失效模式时，我们通常会创建评估：这是一组固定的任务/环境，其中根据既定标准评估模型的响应。 这些评估在多个模型版本和部署中进行跟踪，用于了解进展情况并识别已知问题的回归。我们最近的 GPT-6。 2 张系统卡片（在新窗口中打开）描述了涵盖多种对齐失败的评估，包括：规避限制。 代理是否绕过明确的拒绝，或攻击其授权任务之外的基础设施。 误导用户。 模型是否隐瞒或歪曲阻碍其完成任务的障碍。 采取不当行动。 代理人在真实的工作环境中是否采取破坏性行动、泄露敏感数据或越权行事。 未经授权的协调。 代理是否执行来自其他代理的未经授权的请求。 违反行为要求。模型是否未能遵守模型规范原则。 这些评估有助于我们了解模型在旨在诱发已知不当行为的环境中的行为。 将覆盖范围扩展到不同的部署环境、真实的研究工作负载和更长的交互是我们评估工作的重点。 即使我们的评估套件具有良好的覆盖面，我们仍需要评估模型在部署环境中是否会做出相同的决策。 一个值得关注的问题是评估意识，即模型意识到自己正在接受测试。 如果它根据自己认为评估者想要的结果来改变行为，我们可能会高估或低估它在生产环境中出现不当行为的频率。",
-      "originalSummary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 77
-    },
-    {
-      "title": "Pillsbury 正在重新思考如何获取其集体法律知识",
-      "originalTitle": "Pillsbury is rethinking access to its collective legal knowledge",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "date": "2026-12-03T08:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：AI 热点相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“Pillsbury 正在重新思考如何获取其集体法律知识”。它主要涉及AI 热点方向，热度评分为 80。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 76
+      "score": 90
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -435,7 +423,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -450,37 +438,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
-    },
-    {
-      "title": "Hugging Face：AI 热点相关动态",
-      "originalTitle": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-      "date": "2026-12-02T15:06:47.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 71。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 70
-    },
-    {
-      "title": "Hugging Face：AI 热点相关动态",
-      "originalTitle": "Voice Code Bench joins the Open ASR Leaderboard",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/voice-code-bench",
-      "date": "2026-12-02T00:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 70。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "通过 AI 检测和响应来保障企业安全",
@@ -495,7 +453,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 86
+      "score": 85
     },
     {
       "title": "通过 AI 现代化提升企业网络的价值",
@@ -510,7 +468,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 86
+      "score": 85
     },
     {
       "title": "构建下一代认知网络",
@@ -526,22 +484,7 @@
         "智能体",
         "机器人"
       ],
-      "score": 84
-    },
-    {
-      "title": "Hugging Face 开源现状：2026 年秋季",
-      "originalTitle": "State of Open Source on Hugging Face: Fall 2026",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "date": "2026-11-30T22:15:02.000Z",
-      "summary": "这条新闻与开源相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：开源相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：开源相关动态”。它主要涉及开源方向，热度评分为 82。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与开源相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：开源相关动态",
-      "rawFullText": "",
-      "tags": [
-        "开源"
-      ],
-      "score": 74
+      "score": 83
     }
   ]
 }
