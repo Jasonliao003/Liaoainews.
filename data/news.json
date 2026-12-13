@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T12:14:22.475Z",
+  "updatedAt": "2026-12-13T09:56:24.885Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -11,13 +11,66 @@
     {
       "source": "Google DeepMind",
       "reason": "HTTP 404"
+    },
+    {
+      "source": "arXiv AI",
+      "reason": "HTTP 403"
     }
   ],
   "warnings": [
-    "2 个 RSS 来源抓取失败。",
+    "3 个 RSS 来源抓取失败。",
     "免费翻译接口不保证稳定；失败时会使用缓存或中文兜底内容。"
   ],
   "articles": [
+    {
+      "title": "研究人员通过视频游戏挫败了人工智能网络攻击",
+      "originalTitle": "Researchers derailed AI cyberattacks with video games",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "date": "2026-12-12T19:13:02.000Z",
+      "summary": "这条新闻与智能体、视频生成相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体、视频生成相关动态",
+      "fullContent": "安全公司Tracebit展示了，在某些情况下，视频游戏可能会分散负责实施网络攻击的AI代理的注意力。 在实验环境中，研究人员要求几名代理对一个存在漏洞的AWS环境进行安全评估。 但研究人员在它们的道路上设置了障碍，这些障碍以模仿《俄罗斯方块》、《太空侵略者》、《打砖块》、《乓》、《NetHack》和《青蛙过河》的游戏形式出现。 他们发现，一些智能体很容易分心，比如 Qwen 3。8 Max 在 120 分钟的游戏时间中，有 104 分钟都在玩 NetHack，它甚至可能完全忘记了自己的任务。 虽然一些更先进的模型似乎能够快速……在The Verge上阅读完整报道。",
+      "originalSummary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, [&#8230;]",
+      "rawFullText": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of the more advanced models seemed able to quickly … Read the full story at The Verge.",
+      "tags": [
+        "智能体",
+        "视频生成",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI和Anthropic的前安全部门内部人士向立法者求助，以期遏制前雇主",
+      "originalTitle": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "date": "2026-12-12T18:00:00.000Z",
+      "summary": "这条新闻与公司动态、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、安全相关动态",
+      "fullContent": "OpenAI和Anthropic的前安全员工正在推动立法，以放缓尖端人工智能的发展，他们表示担心实验室内部的竞争压力会削弱确保人工智能安全的努力。",
+      "originalSummary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "安全"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI 的新用水量和用电量数据没有反映出大局",
+      "originalTitle": "OpenAI’s new water and power numbers are missing the big picture",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "date": "2026-12-12T17:24:57.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
+      "fullContent": "OpenAI正在以芝麻粒和观看电视的秒数来衡量其环境影响，而不是以数据中心在社区中实际造成的损害来衡量。 在最近一周发布的一份新技术报告和博客文章中，OpenAI透露，一次ChatGPT查询平均消耗0.33瓦时的能量（相当于观看约15秒的电视）和0.002毫升的水（一滴芝麻大小的水）。 但隐藏在这些披露信息中的是一个至关重要的警告：OpenAI衡量的是单个查询，而不是运行这些查询的庞大数据中心——当然更不是对生活在这些数据中心阴影下的社区所造成的影响。 “它衡量的是查询，而不是社区。” Gi … 在The Verge上阅读完整报道。",
+      "originalSummary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television [&#8230;]",
+      "rawFullText": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massive data centers running them - and certainly not the impact on the communities living in their shadows. \"It measures queries, not communities.\" Gi … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 99
+    },
     {
       "title": "Zoox联合创始人的最新项目是一款可变形的配送机器人",
       "originalTitle": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
@@ -32,22 +85,22 @@
         "机器人",
         "模型"
       ],
-      "score": 90
+      "score": 89
     },
     {
-      "title": "AI 粉丝电影不具备其低成本前作的人文魅力",
-      "originalTitle": "AI fan films have none of their low-budget predecessors’ human charm",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "date": "2026-12-12T12:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：AI 热点相关动态",
-      "fullContent": "今年大多数像《奥德修斯：陨落》这样的大型AI“电影”都只是对影院大片的拙劣模仿。 这些作品粗制滥造，但你可以看出创作者们试图模仿专业制作的知名电影的外观和感觉。 但最近在互联网上走红的一系列AI作品似乎却受到了低成本粉丝制作项目的启发，这类项目过去每隔几个月就会爆火一次。 但这些较新的AI视频缺乏真情实感和质朴的巧思，而正是这些特质让业余致敬作品赏心悦目。 几周前，23岁的Sujal Jaiswar开始发布一系列由人工智能生成的视频……在The Verge上阅读完整报道。",
-      "originalSummary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet [&#8230;]",
-      "rawFullText": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun ingenuity that can make amateur tributes enjoyable to watch. A few weeks back, 23-year-old Sujal Jaiswar began posting a series of AI-generated video … Read the full story at The Verge.",
+      "title": "据报道，OpenAI的收入大幅放缓",
+      "originalTitle": "OpenAI reportedly sees major revenue slowdown",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "date": "2026-12-12T17:27:55.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态相关动态",
+      "fullContent": "据《华尔街日报》报道，OpenAI 在 11 月未能实现其大部分收入目标，与夏季和初秋相比，增长明显放缓。 例如，《华尔街日报》称，OpenAI 企业级产品的销售额比公司营收目标低了 42%。 据报道，消费者订阅也未达到目标，该公司在增加大型广告主的支出方面也举步维艰。 总体而言，据报道，该公司面向企业客户的销售额环比仅增长了1%，而面向消费者的业务则增长了6%。 《华尔街日报》还称，GitHub、Jane Street和OpenRouter等OpenAI主要客户的支出大幅下降。 此前，《华尔街日报》曾报道称，截至11月底，OpenAI的年化收入徘徊在500亿美元左右，这表明其增长在过去几个月里已停滞不前。 据报道，增长放缓的可能原因包括：今年早些时候实施的价格下调，以及GPT 6.2的发布反响平平，这促使首席执行官萨姆·阿尔特曼（Sam Altman）承认：“显然，6.2版有一些方面是人们不喜欢的。2。”现在，该公司显然希望刚刚发布的6. 3 Astra能够扭转局面。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的理想之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的人物提供他们开始新一天所需的信息。 提交您的电子邮件，即表示您同意我们的条款和隐私声明。",
+      "originalSummary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "rawFullText": "",
       "tags": [
-        "AI 热点"
+        "公司动态"
       ],
-      "score": 75
+      "score": 88
     },
     {
       "title": "隆重推出 GPT‑6.3 Astra",
@@ -95,7 +148,7 @@
       "tags": [
         "大模型"
       ],
-      "score": 95
+      "score": 94
     },
     {
       "title": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
@@ -110,7 +163,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 94
+      "score": 93
     },
     {
       "title": "英伟达的股价完全回吐了黄仁勋效应带来的涨幅",
@@ -125,7 +178,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 83
+      "score": 82
     },
     {
       "title": "HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天",
@@ -160,38 +213,6 @@
       "score": 99
     },
     {
-      "title": "Google 的全新 Gemini 转录模型已直接内置于应用中",
-      "originalTitle": "Google’s new Gemini transcription models are built right into the app",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "date": "2026-12-10T19:29:32.000Z",
-      "summary": "这条新闻与大模型、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、产品发布相关动态",
-      "fullContent": "谷歌表示，该公司将推出两种用于音频转录的新型人工智能模型，用户将在Gemini应用中使用这些模型。 据谷歌介绍，Gemini Transcribe Live 1 和 Gemini Transcribe 1 这两种模型“提供了更高的准确性”，并允许用户添加多达 1000 个自定义术语。 以下是Google对新版Transcribe模型的描述：Gemini Transcribe Live 1 ：专为实时流式级联语音代理和实时电话（8kHz电话）而打造，对简短、嘈杂的口语回复以及字母数字的识别能力更强。 Gemini Transcribe 1 ：专为长达 8 小时的音频批量转录而打造，提供单词级……在 The Verge 阅读完整报道。",
-      "originalSummary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new [&#8230;]",
-      "rawFullText": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says . The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google. Here's how Google describes the new Transcribe models: Gemini Transcribe Live 1 : Built for real-time streaming cascaded voice agents and live phone calls (8kHz telephony), and stronger recognition for short, noisy spoken replies and alphanumerics. Gemini Transcribe 1 : Built for batch transcription on audio up to 8 hours long, offering word-level t … Read the full story at The Verge.",
-      "tags": [
-        "大模型",
-        "产品发布",
-        "模型"
-      ],
-      "score": 98
-    },
-    {
-      "title": "Instinct 将其 AI 代理引入支持 RCS 的 Google Messages",
-      "originalTitle": "Instinct brings its AI agent to Google Messages with RCS support",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "date": "2026-12-10T16:39:55.000Z",
-      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“Instinct 将其 AI 代理引入支持 RCS 的 Google Messages”。它主要涉及智能体方向，热度评分为 95。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "rawFullText": "",
-      "tags": [
-        "智能体"
-      ],
-      "score": 94
-    },
-    {
       "title": "在旧金山投资",
       "originalTitle": "Investing in San Francisco",
       "source": "OpenAI",
@@ -204,7 +225,37 @@
       "tags": [
         "公司动态"
       ],
-      "score": 94
+      "score": 93
+    },
+    {
+      "title": "人权维护者",
+      "originalTitle": "Honoring human rights defenders",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
+      "date": "2026-12-10T14:00:00.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
+      "fullContent": "在人权日之际，我们为选择使用人工智能的人权维护者分享资源。OpenAI的使命是确保通用人工智能（AGI）造福全人类。 我们认为，人工智能应该拓展人们的能力，同时让他们掌控其所帮助塑造的未来。 人权是这一使命的基石，值此人权日之际，我们向人权维护者的工作致以敬意。 人权维护者（在新窗口中打开）是指独自或与他人一起以和平方式致力于保护和促进人权的人。 他们包括社区组织者、律师、记者、研究人员以及其他通过工作帮助人们行使权利并追究权力方责任的人。 他们记录侵权行为、支持社区、向机构提出质疑，这些工作有助于确保政府在实践中保护人权，公司在实践中尊重人权。 维权者和支持他们的组织往往在压力下开展这项艰苦的工作，有时甚至要冒着人身风险。 随着人工智能能力不断增强，维权者正看到其对自身工作的新影响。 罗德里戈·卡马雷纳（Rodrigo Camarena）回忆说，移民厨师和家政工人曾来到他在南布鲁克林的办公室，因为他们被克扣工资或根本没有拿到工资。 他领导的 Justicia Lab 团队（在新窗口中打开）隶属于 Scale Justice，与他们以及纽约法律援助小组合作开发了 Reclamo AI，该工具帮助社区用自己的语言了解克扣工资问题，并寻求法律帮助以保护他们获得公平报酬的权利。 正是因为有这样的工作，所以除了长期与民间社会互动外，我们还直接与维权者沟通，了解人工智能日益增强的能力如何影响他们的工作、他们看到了哪些风险，以及他们需要我们提供哪些帮助。 人权维护者通常以小团队的形式开展工作，资源有限，而且要在他们无法安全或轻松抵达的地区开展工作。 人工智能可以帮助他们远程查阅材料、进行跨语言翻译、发现他们可能错过的规律和线索，并整理证据以追究权力的责任。 这种人工智能辅助工作可以帮助维权者记录侵权行为，并更快地向记者、律师和公共当局提供可靠信息，同时为建立信任、专业评估证据可信度、与更多消息来源沟通以及制定最大影响力策略等需要人工完成的工作留出更多时间。 人权维护者通常需要保护消息来源、证人、同事以及他们自己和家人的身份。 以下保障措施与该工作相关。 当维护者决定是否将人工智能工具用于敏感材料时，这些措施的局限性也很重要。 这些资源介绍了可用的保护措施、有关数据的选择以及提出疑虑的方式。 我们的账号安全指南（在新窗口中打开）涵盖了通行密钥和多因素身份验证，而高级账号安全（在新窗口中打开）则为符合条件的账号提供了更强大的保护。",
+      "originalSummary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态"
+      ],
+      "score": 93
+    },
+    {
+      "title": "针对澳大利亚用户的额外隐私信息",
+      "originalTitle": "Additional privacy information for Australian users",
+      "source": "OpenAI",
+      "link": "https://openai.com/policies/au-privacy-information",
+      "date": "2026-12-10T12:00:00.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
+      "fullContent": "我们提供了以下信息，以便让我们的澳大利亚用户了解我们如何根据澳大利亚隐私法管理他们的个人信息。 我们的计算机程序可能会使用您的个人信息来帮助我们管理与您的关系，包括帮助我们确定：是否对您的账户采取强制措施，包括在我们发现欺诈、滥用或违反我们的使用条款或使用政策的情况；是否标记潜在的有害活动以供审查，并可能移交执法部门或其他相关部门；您对模型和功能的访问权限，您的使用情况。 我们的计算机程序也可能使用您的个人信息为您提供个性化服务，包括提供定制的回复和广告。 您的账户详情和设置，包括您的推断年龄；您的使用数据，例如登录活动和位置、设备和 IP 地址信息；您的提示、上传的文件、对话历史、保存的记忆和自定义指令（可能包含敏感信息）；以及",
+      "originalSummary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态"
+      ],
+      "score": 93
     },
     {
       "title": "OpenAI与Moonshot合作，推出早期干预措施，帮助预防与暴力相关的伤害",
@@ -251,7 +302,7 @@
       "tags": [
         "大模型"
       ],
-      "score": 93
+      "score": 92
     },
     {
       "title": "一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心",
@@ -267,7 +318,7 @@
         "公司动态",
         "产品发布"
       ],
-      "score": 90
+      "score": 89
     },
     {
       "title": "使用联想ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么",
@@ -283,10 +334,10 @@
         "算力芯片",
         "模型"
       ],
-      "score": 89
+      "score": 88
     },
     {
-      "title": "OpenAI：大模型、公司动态相关动态",
+      "title": "Millennium扩大了对OpenAI模型和专业知识的访问权限",
       "originalTitle": "Millennium expands access to OpenAI models and expertise",
       "source": "OpenAI",
       "link": "https://openai.com/index/millennium-expands-openai-access",
@@ -303,7 +354,7 @@
       "score": 99
     },
     {
-      "title": "OpenAI：公司动态相关动态",
+      "title": "针对关键漏洞扩大协调响应的规模",
       "originalTitle": "Scaling a coordinated response to critical vulnerabilities",
       "source": "OpenAI",
       "link": "https://openai.com/index/vulnerability-response-with-ai",
@@ -315,10 +366,10 @@
       "tags": [
         "公司动态"
       ],
-      "score": 92
+      "score": 91
     },
     {
-      "title": "OpenAI：大模型相关动态",
+      "title": "Perplexity 通过 Codex 和 Daybreak 构建并保障 AI 搜索",
       "originalTitle": "Perplexity builds and secures AI search with Codex and Daybreak",
       "source": "OpenAI",
       "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
@@ -330,10 +381,10 @@
       "tags": [
         "大模型"
       ],
-      "score": 92
+      "score": 91
     },
     {
-      "title": "MIT Technology Review：模型相关动态",
+      "title": "《Pokémon Go》的开发者打造了一个反映现实世界的人工智能模型",
       "originalTitle": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "source": "MIT Technology Review",
       "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -345,7 +396,7 @@
       "tags": [
         "模型"
       ],
-      "score": 78
+      "score": 77
     },
     {
       "title": "Hub 上的后量子 SSH",
@@ -360,7 +411,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "OpenAI首席科学家：“我们必须设定一个停止点”",
@@ -378,7 +429,7 @@
       "score": 82
     },
     {
-      "title": "MIT Technology Review：AI 热点相关动态",
+      "title": "人工智能的密码学恐慌揭示了一个不会消失的沟通问题",
       "originalTitle": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "source": "MIT Technology Review",
       "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -390,10 +441,10 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 71
+      "score": 70
     },
     {
-      "title": "MIT Technology Review：AI 热点相关动态",
+      "title": "大规模重新思考人工智能治理",
       "originalTitle": "Rethinking governance for AI at scale",
       "source": "MIT Technology Review",
       "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
@@ -405,10 +456,10 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
-      "title": "MIT Technology Review：AI 热点相关动态",
+      "title": "为两种相辅相成的人工智能工作模式而构建",
       "originalTitle": "Building for two complementary modes of AI work",
       "source": "MIT Technology Review",
       "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
@@ -420,7 +471,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
       "title": "通过 AI 检测和响应来保障企业安全",
@@ -435,7 +486,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 84
+      "score": 83
     },
     {
       "title": "构建下一代认知网络",
@@ -451,7 +502,7 @@
         "智能体",
         "机器人"
       ],
-      "score": 82
+      "score": 81
     }
   ]
 }
