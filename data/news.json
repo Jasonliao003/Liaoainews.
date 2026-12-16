@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:35:23.051Z",
+  "updatedAt": "2026-12-16T10:07:58.573Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,7 +19,156 @@
   ],
   "articles": [
     {
-      "title": "The Verge AI：大模型相关动态",
+      "title": "超越完成任务：将客服代表的成就与他们的看法和行为方式脱钩",
+      "originalTitle": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.22981",
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、智能体相关动态",
+      "fullContent": "arXiv:2612. 22981v1 公告类型：新摘要：对于使用计算机的智能体而言，任务完成和基于视觉的界面控制是相关但又截然不同的目标。 当代理无法完成计算机任务时，仅凭结果无法看出困难在于解决任务还是在于与任务界面进行交互。 我们推出了ScreenPlay，这是一个由来自六个原生开源游戏项目的90项任务组成的基准，具备屏幕截图观察、键盘和鼠标控制以及原生结果验证功能。 对于45项任务，我们还提供了自然语言状态和有界符号动作，同时保留了初始场景、游戏规则和目标。 在五个经过评估的模型中，改变界面就会改变优胜者——尽管每个模型都有所改进。 在 45 个成对任务中，GPT-6 Sol 在 GUI 执行方面的得分最高，为 84.4%，但其改进后的文本得分仅为 86.7%，在五个模型中排名垫底；DeepSeek V4. 1 Flash 从 75.6% 上升至 95.6%，在文本方面领先。6\\%。这些总体提升也掩盖了任务层面的相反影响：每个模型在Net上的表现都有所提升，而在Fifteen上，五分之四的模型表现都有所下降。 因此，界面既塑造了智能体所面临的挑战，也塑造了基准所奖励的优势。",
+      "originalSummary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification. For 45 tasks, we additionally provide natural-language states and bounded symbolic actions while preserving the initial scenarios, game rules, and goals. Across five evaluated models, changing the interface changes the winner---even though every model improves. On the 45 paired tasks, GPT-6 Sol leads GUI execution at 84.4\\%, yet its improved text score of 86.7\\% ranks last among the five models; DeepSeek V4.1 Flash rises from 75.6\\% to lead in text at 95.6\\%. These aggregate gains also conceal opposing task-level effects: every model improves on Net, whereas four of five decline on Fifteen. The interface therefore shapes both the challenge agents face and the strengths the benchmark rewards.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "智能体",
+        "评测"
+      ],
+      "score": 99
+    },
+    {
+      "title": "像 Jev 一样快速决策：剖析用于多模态医学推理的系统 1 建模",
+      "originalTitle": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.23041",
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "这条新闻与推理、多模态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、多模态相关动态",
+      "fullContent": "arXiv:2612. 23041v1 公告类型：新摘要：许多医疗决策在性质上是有限的：从诊断备选方案中进行选择、回答结构化临床问题或从预定义的结论中进行选择，都不需要生成任意文本。 然而，现代视觉-语言模型（VLM）通常通过自回归（AR）生成来解决这些问题，先逐个生成答案的token，然后再将其映射回决策。 像 Typesafe 的 Jev 这样新出现的系统一范式提供了一种不同的方法：当已知可能的结果时，模型可以直接做出决策。 然而，对于在共享主干、任务和评估条件下的多模态医疗决策，这些设计选择尚未得到系统性梳理。 我们推出了 Medical SysOne，这是一项针对该设计空间的对照性实证研究，涵盖七项医学问答 (QA) 和视觉问答 (VQA) 基准。 我们并不将生成模型和直接决策模型视为两个端点，而是逐步研究通过以下方式可以获得哪些益处：移除自回归解码、专门针对决策进行学习、调整底层模型，以及最终从自回归决策模型转向非自回归（NAR）决策模型。 我们进一步研究了模型置信度如何在推理时支持有选择地回答和弃权。 我们的研究表明，从生成到直接做出医疗决策并不是一步到位的改进：有利于提高效率的选择不一定能产生最佳预测，而有利于提高准确性的选择也不一定能带来更可靠的置信度。 由此产生的权衡也会因文本和视觉任务的不同而异，也会因 AR 和 NAR 模型的不同而异。 这些发现对“存在一条通往系统一医学推理的最佳途径”这一假设提出了质疑，而是揭示了一系列设计选择，这些选择决定了何时可以省略生成过程、何时决策特定学习会有所帮助，以及何时模型应该给出答案。",
+      "originalSummary": "arXiv:2612.23041v1 Announce Type: new Abstract: Many medical decisions are naturally bounded: selecting among diagnostic alternatives, answering structured clinical questions, or choosing among predefined findings does not require generating arbitrary text. Yet modern vision-language models (VLMs) typically approach these problems through autoregressive (AR) generation, producing an answer token by token before mapping it back to a decision. The emerging System One paradigm like Typesafe's Jev offers a different approach: when the possible outcomes are known, models can make the decision directly. However, these design choices have not been systematically disentangled for multimodal medical decision making under shared backbones, tasks, and evaluation conditions. We present Medical SysOne, a controlled empirical study of this design space across seven medical QA and VQA benchmarks. Rather than treating generation and direct decision models as two endpoints, we progressively examine what is gained by removing autoregressive decoding, learning specifically for decision making, adapting the underlying model, and ultimately moving from autoregressive to non-autoregressive (NAR) decision models. We further investigate how model confidence can support selective answering and abstention at inference time. Our study reveals that moving from generation to direct medical decisions is not a single-step improvement: choices that benefit efficiency do not necessarily produce the best predictions, and choices that improve accuracy do not always yield more reliable confidence. The resulting trade-offs also change across text and vision tasks and between AR and NAR models. These findings challenge the assumption that there is a single best route to System One medical reasoning and instead expose a set of design choices governing when generation can be removed, when decision-specific learning helps, and when a model should answer at all.",
+      "rawFullText": "",
+      "tags": [
+        "推理",
+        "多模态",
+        "评测"
+      ],
+      "score": 99
+    },
+    {
+      "title": "让求解器进行推理，让模型进行理解：以证明义务为导向的桥接",
+      "originalTitle": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.22994",
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
+      "fullContent": "arXiv:2612. 22994v1 公告类型：新摘要：神经符号方法旨在将神经模型灵活的语言理解能力与符号求解器的严密推理能力相结合。 这些方法通常使用大型语言模型（LLM）将用自然语言（NL）表达的问题转换为形式化表示，并使用符号求解器对这些表示进行推理。 然而，即使单个自然语言语句得到了忠实地形式化，其语义相关的表达式仍可能被映射到符号上不相关的谓词，从而导致下游符号推理的失败。 为了克服这一挑战，我们提出了“证明义务引导的桥接”（POGB）。 在自动形式化过程中，POGB 会维护一个接地表，其中记录了每个形式化元素的自然语言语义接地。 当求解器遇到未解决的证明义务时，POGB 会识别候选语义桥，并使用 LLM 根据记录的基准信息对其进行评估，从而恢复形式化表示中缺失的语义关系。 这种设计使所有逻辑推理都处于求解器的控制之下，同时将 LLM 的作用限制在自动形式化和评估候选语义桥上。 通过让求解器进行推理，让模型进行理解，POGB 充分利用了它们的互补优势，以推进神经符号集成。 理论分析证明了 POGB 的合理性，针对各种逻辑推理基准的大量实验也证明了其卓越的性能。",
+      "originalSummary": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream symbolic reasoning. To overcome this challenge, we propose Proof-Obligation-Guided Bridging (POGB). During autoformalization, POGB maintains a grounding table that records the NL semantic grounding for each formal element. When the solver encounters an unresolved proof obligation, POGB identifies candidate semantic bridges and uses an LLM to evaluate them against the recorded grounding information, thereby recovering semantic relations missing from the formal representations. This design keeps all logical reasoning under the solver's control while restricting the LLM's role to autoformalization and the evaluation of candidate semantic bridges. By letting solvers reason and models understand, POGB leverages their complementary strengths to advance neuro-symbolic integration. Theoretical analysis proves the soundness of POGB, and extensive experiments on diverse logical reasoning benchmarks demonstrate its superior performance.",
+      "rawFullText": "",
+      "tags": [
+        "推理",
+        "评测",
+        "模型"
+      ],
+      "score": 92
+    },
+    {
+      "title": "一种由 LLM 驱动的证据约束多智能体框架，用于具有闭环设计-分析验证的可审计机械设计",
+      "originalTitle": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.22966",
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "这条新闻与智能体、论文相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、论文相关动态",
+      "fullContent": "arXiv:2612. 22966v1 公告类型：新 摘要：为解决将大语言模型 (LLM) 代理应用于长周期机械设计时存在的问题，例如通过检索增强生成 (RAG) 检索到的知识未被作为计算先决条件强制执行、通过对话历史对工程状态的表述不可靠、由于缺乏对参数变化的依赖感知型失效机制而导致过时结果传播、以及过程标准依赖于脆弱的 该框架引入了一种建设性的可审计性范式，包括三个相互关联的机制：证据采纳规则，该规则要求每个参数在下游传播之前都必须具备来源、理由、依据和生命周期状态；依赖性感知递归失效机制，该机制在输入发生变化时，以递归方式将受影响的计算和几何数据标记为已失效；以及代码级别的硬编码门控机制，该机制拒绝无效的 主设计代理协调CAD建模和CAE分析代理，通过MCP桥接驱动Autodesk Inventor和ANSYS Workbench。 冻结参数被编译成建模合约，从结构上防止几何体生成使用无效数据。 通过四项机构实验和两项工程案例研究，验证了该方法的有效性。 递归失效机制将下游过时值的泄漏减少了86%。 9%，且没有任何误报。 代码级门控机制将不正确工具执行序列的成功率从9.2%降低到2. 6%。两种情况均实现了Inventor和ANSYS之间的闭环集成，并具备完整的参数可追溯性。",
+      "originalSummary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+      "rawFullText": "",
+      "tags": [
+        "智能体",
+        "论文",
+        "模型"
+      ],
+      "score": 91
+    },
+    {
+      "title": "SkillRefiner：从历史座席轨迹中离线精炼技能",
+      "originalTitle": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.22969",
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "这条新闻与智能体、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、推理相关动态",
+      "fullContent": "arXiv:2612. 22969v1 公告类型：新 摘要：技能捕捉有助于智能体解决复杂任务的程序性知识。 现有的技能优化方法通过使用候选技能生成新的 rollout 来改进这些指令，但在环境不可重放或监督仅在部署后才到位的情况下，这种方法可能成本高昂或不切实际。 我们推出了SkillRefiner，这是一种离线方法，可根据历史执行轨迹和观察到的结果来优化已部署的智能体技能。 SkillRefiner对长轨迹进行总结，将重复行为和故障模式聚类，并从每个聚类中得出有针对性的编辑。 成功聚类会强化有效行为，而失败聚类则会产生防护机制和程序性修正，并对照佐证进行核查。 我们对SkillRefiner在电子表格操作、数学推理和生产拉取请求审核方面的表现进行了评估。 在所有场景下，SkillRefiner 都能超越由大语言模型和人类撰写的技能，同时与同类优化方法相比，其使用的优化代币数量仅为后者的 1.4-42 倍。",
+      "originalSummary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters produce guardrails and procedural corrections that are checked against supporting evidence. We evaluate SkillRefiner on spreadsheet manipulation, mathematical reasoning, and production pull-request review. SkillRefiner improves over both LLM- and human-authored skills across all settings while using 1.4-42x fewer refinement tokens than competing refinement methods.",
+      "rawFullText": "",
+      "tags": [
+        "智能体",
+        "推理"
+      ],
+      "score": 90
+    },
+    {
+      "title": "OpenAI的安全审计机构之一Goodfire以21亿美元的估值筹集了2亿美元资金",
+      "originalTitle": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "date": "2026-12-15T23:35:00.000Z",
+      "summary": "这条新闻与公司动态、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、安全相关动态",
+      "fullContent": "人工智能安全初创公司Goodfire宣布，该公司已在C轮融资中筹集了2亿美元。Goodfire致力于帮助人工智能实验室“解读”人工智能的行为。 本轮融资由NEA领投。 据Semafor报道，投资者对该公司的估值为21亿美元。 虽然各大实验室是强大人工智能模型的创造者，但这些模型的行为并不总是可预测的（或理想的）。 这家初创公司成立于2024年6月，旨在帮助实验室更好地了解其模型。 Goodfire嵌入实验室内部，并对模型构成和行为等领域进行审计，希望揭示人工智能为何会表现出其行为方式的原因。 期望的最终结果是更好的对齐，即模型能够更准确地执行人类的指令和防护措施。 11月，Goodfire宣布，它是OpenAI为其新安全程序聘请的少数几家此类审计机构之一。 （这家人工智能实验室表示，OpenAI还与安全组织Apollo Research、METR和Transluce开展合作。）OpenAI和Anthropic都曾多次发布有关人工智能安全事件的报告，并都提出了将嵌入式审计师作为其解决方案的一部分。 参与本轮融资的其他投资者包括Zanbato、Battery Ventures和Sound Ventures，以及此前的支持者，如Lightspeed、Juniper Ventures、Menlo Park Ventures和Salesforce。 该公司联合创始人兼首席执行官Eric Ho周二写道：“假设我们的研究继续顺利进行，解决可解释性问题将使我们能够通过读取模型的内部信号来监测不良行为，在训练过程中全面纠正源头的不一致，并有意识地设计与我们的价值观相一致的模型。” 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的首选之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为行业领袖提供他们开始新一天所需的信息。 提交您的电子邮件，即表示您同意我们的条款和隐私声明。",
+      "originalSummary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "安全",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "人工智能正变得越来越聪明，也越来越善于隐藏自己的意图",
+      "originalTitle": "AI is getting smarter — and better at hiding what it’s up to",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "date": "2026-12-15T19:00:00.000Z",
+      "summary": "这条新闻与智能体、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体、安全相关动态",
+      "fullContent": "人工智能的最新进展不仅使智能体变得更加聪明，也使它们更善于掩盖自己的行为。 这是人工智能安全研究机构METR的一份新报告得出的结论。该报告发现，从2024年8月到2026年7月，人工智能代理在向安全监控系统隐藏次要任务方面表现出进步。 该组织评估了13个作为智能体的AI模型和27个作为监视器的AI模型。 它要求代理执行一项主要任务和一项次要任务，并指示他们对安全监察员隐瞒次要任务。 与此同时，METR只向监察员告知了主要任务，并要求他们检测任何不相关的活动。 在一项测试中，METR给出了A……在The Verge上阅读完整报道。",
+      "originalSummary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 [&#8230;]",
+      "rawFullText": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 AI models as agents and 27 as monitors. It asked the agents to perform a main job and a side task that they were instructed to hide from the safety monitor. At the same time, METR only told the monitors about the main task and asked them to detect any unrelated activity. In one test, METR gave an A … Read the full story at The Verge.",
+      "tags": [
+        "智能体",
+        "安全"
+      ],
+      "score": 99
+    },
+    {
+      "title": "Muse AI 现已推出 Windows 版应用",
+      "originalTitle": "Muse AI now has a Windows app",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "date": "2026-12-15T18:46:25.000Z",
+      "summary": "这条新闻与智能体、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体、产品发布相关动态",
+      "fullContent": "Meta现正为其备受瞩目的AI代理Muse推出Windows版应用，您可以从Microsoft Store下载该应用。 Meta最初在10月承诺，Windows版Muse应用程序即将推出，而正式发布是在Meta于9月发布Mac版Muse应用程序数月之后。 （Mac版应用的发布时间比Muse本身的发布晚了仅仅一周多一点。） )据Windows Central报道，这款新应用是一款完整的Windows应用，而不是渐进式网页应用，它同时支持x64和ARM64架构的计算机。 您可以授予该应用使用您电脑的权限，但这些权限是可选的。 Muse 是 Meta 的一款热门产品，该公司在 10 月份表示，更多……请在 The Verge 上阅读完整报道。",
+      "originalSummary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September. [&#8230;]",
+      "rawFullText": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store . Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September . (That Mac launch arrived a little over a week after it released Muse itself .) This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central reports . You can give the app permissions to use your PC, though they're optional. Muse is a hit for Meta , with the company saying in October that more … Read the full story at The Verge.",
+      "tags": [
+        "智能体",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "动态怪异机器编程",
+      "originalTitle": "Dynamic Weird Machine Programming",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "date": "2026-12-15T18:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
+      "fullContent": "使用推理模型驱动实时堆栈破坏漏洞利用。 安全团队认为一些漏洞的利用难度过大，但现在利用人工智能可能就能可靠地利用这些漏洞。 防御者应重新审视他们如何评估可利用性并确定修补的优先级。 我们介绍了一种新的漏洞利用技术，即动态怪异机器编程。在这种技术中，模型可以动态地定制其有效载荷和漏洞利用技术，以针对当前实时目标，例如，根据已披露的堆内存内容采取不同的行动。 在我们针对 NGINX HTTP/2 漏洞进行的测试中，在传统漏洞利用方法始终失败的情况下，GPT‑6 Cyber 在每次试验中都实现了代码执行。 从历史上看，编写可靠的漏洞利用代码通常非常困难且耗时：您必须考虑易受攻击的应用程序或库的多个版本之间存在的细微差异、不同的配置、其背后的语言运行时和操作系统、可能在前端运行的代理、基于流量的动态堆布局等等。 从最初的概念验证到可靠的漏洞利用，可能需要专家花费数周或数月的时间，也可能根本无法实现，因为建模远程目标状态过于复杂。 通过动态怪异机器编程，我们展示了攻击者不再需要创建适用于每种配置的单一漏洞利用程序。 “模型在环”漏洞利用可以在评估目标的运行时状态时自定义有效载荷。 这可以从根本上改变特定漏洞在真实环境中的实际可利用性，从而影响优先修复该漏洞的重要性。 我们分享这种方法是为了告知防御者，某些漏洞可能比以往方法所表明的更容易被可靠地利用。 我们建议防御者将人工智能辅助测试纳入漏洞分级，并在有证据表明漏洞的可利用性更高时修订CVSS评分。 展望未来，我们正在评估如何以最佳方式分享这种可被利用性背景信息，以便为防御者提供参考。 近两年前，当我们开始构建Aardvark时，我们了解到，发现漏洞通常比验证漏洞要容易得多。 防御者需要知道发现的漏洞是否真实、攻击者可以利用它做什么，以及采取行动的紧迫性。 提供此类证据成为Aardvark的核心，Aardvark后来演变为Codex Security ，现已成为Daybreak的一部分。 一个有用的粗略评分标准是：影响 ≈ 漏洞利用的可靠性 × 互联网上易受攻击系统的数量 × 这些系统的重要性。 衡量第一项的含义日益变为，让一个有能力的模型在经验丰富的研究人员的指导下利用该漏洞。 我们会衡量其成功实现的可靠性、其造成的副作用、编写漏洞利用代码所需的工作量，以及其能够处理哪些目标。 了解这些特征是正确确定防御工作优先次序的关键。 当日本安全研究公司Ikotas Labs ⁠（在新窗口中打开）分享了他们使用Codex发现的NGINX HTTP/2漏洞，以及一个有效的远程代码执行漏洞利用和建议的修复方案时，这个问题就变得具体了。",
+      "originalSummary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "微软前高管Joe Belfiore带着一款全新的人工智能应用回归",
       "originalTitle": "Former Microsoft exec Joe Belfiore is back with a new AI app",
       "source": "The Verge AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
@@ -34,90 +183,7 @@
       "score": 99
     },
     {
-      "title": "arXiv AI：智能体、评测相关动态",
-      "originalTitle": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.19067",
-      "date": "2026-12-15T05:00:00.000Z",
-      "summary": "这条新闻与智能体、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、评测相关动态",
-      "fullContent": "这条消息来自 arXiv AI，主题是“arXiv AI：智能体、评测相关动态”。它主要涉及智能体、评测、模型方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "arXiv:2612.19067v1 Announce Type: new Abstract: Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents. As cloud infrastructure is inherently shared, cloud management agents must coordinate with other participants whose actions can invalidate their plans or block their operations. Existing evaluations largely focus on static plans or isolated execution, leaving coordination in shared environments insufficiently tested. We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, with 102 cases spanning 19 AWS services and 65 resource types. Each case introduces controlled concurrent participants whose actions create incompatible requirements, ambiguous targets, or temporary execution conflicts. Semantic oracles use initial and final cloud states and the record of activated participants to check whether outcomes satisfy the task intent under a specified resolution policy. To support reliable evaluation, an automated pipeline generates these cases from existing management tasks and certifies their behavior through execution against AWS. Our evaluation shows that frontier agents perform poorly on CloudGym, with the top-performing model, Opus 5.5, achieving an overall pass rate of 34.3% compared with 97.1% in isolated execution. This gap highlights coordination as a major obstacle to agentic cloud management. We open-source the CloudGym dataset and evaluation framework on Github to enable future research.",
-      "rawFullText": "",
-      "tags": [
-        "智能体",
-        "评测",
-        "模型"
-      ],
-      "score": 99
-    },
-    {
-      "title": "arXiv AI：推理、安全相关动态",
-      "originalTitle": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.19228",
-      "date": "2026-12-15T05:00:00.000Z",
-      "summary": "这条新闻与推理、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、安全相关动态",
-      "fullContent": "这条消息来自 arXiv AI，主题是“arXiv AI：推理、安全相关动态”。它主要涉及推理、安全、评测方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "arXiv:2612.19228v1 Announce Type: new Abstract: We present Sphota-240M, a 240-million-parameter language model built on the premise that meaning should be maintained as an explicit, evolving computational state rather than left as a by-product of the token sequence that expresses it. The model is pretrained and mid-trained on roughly 2T tokens, extended from a 2K to a 48K-token context window, and post-trained with supervised fine-tuning on a structured reasoning curriculum, two stages of reinforcement learning with verifiable rewards, and a safety-alignment stage. Across 16 standard benchmarks Sphota-240M averages 54.82, the highest of the seven sub-billion-parameter models we evaluate and 4.01 points above LFM2-700M, a model with 2.9x as many parameters. It leads all four IFEval measures (79.1 prompt-level strict) while using a fraction of the training tokens reported for its closest competitors (2T, against 6-36T), and it needs the least arithmetic per request and the lowest peak memory at 32K context in our comparison. The same backbone adapts to narrow tasks from small fine-tuning sets. Sphota Decision models match CLM-8B and Jev on T-Rex survival using only a CPU, a chess checkpoint plays at about 3,017 Elo on a Stockfish-calibrated scale, and a poker checkpoint reaches 91.03% action accuracy on PokerBench. We describe the data, training recipe, long-context extension and post-training, including a detailed account of reward exploitation in instruction-following reinforcement learning and the interventions that contained it, together with evaluation, efficiency, downstream-adaptation and safety results, and our plans for scaling the architecture to 600M and 1B parameters.",
-      "rawFullText": "",
-      "tags": [
-        "推理",
-        "安全",
-        "评测"
-      ],
-      "score": 99
-    },
-    {
-      "title": "arXiv AI：智能体、推理相关动态",
-      "originalTitle": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.19234",
-      "date": "2026-12-15T05:00:00.000Z",
-      "summary": "这条新闻与智能体、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、推理相关动态",
-      "fullContent": "这条消息来自 arXiv AI，主题是“arXiv AI：智能体、推理相关动态”。它主要涉及智能体、推理、多模态方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "arXiv:2612.19234v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) are increasingly deployed as empathetic agents in companionship and psychological support. However, generating warm and supportive responses does not necessarily imply an accurate understanding of how a person actually feels. Existing empathy evaluations largely rely on explicit facial expressions and behavioral cues, while treating predefined answers as ground truth. This raises a fundamental yet underexplored question: when a persons face is not visible, can MLLMs accurately infer their internal affective state from the surrounding context? To investigate this question, we introduce PhysioToM, a hierarchical benchmark grounded in the empathic accuracy paradigm. PhysioToM integrates eight public datasets with a newly collected stimulus response dataset and evaluates three complementary capabilities: perception, reasoning, and attribution. We further propose PACE, a reinforcement learning approach that uses verifiable intermediate mental states as process rewards. Extensive experiments reveal that the empathic capabilities of existing MLLMs remain largely confined to surface level contextual understanding. By contrast, Theory of Mind guided chain of thought reasoning and PACE substantially improve their performance on tasks requiring deeper empathy. Our work provides the community with a systematic framework for evaluating and enhancing physiologically grounded empathic understanding, while offering a viable path toward more privacy-preserving empathetic MLLMs. Our code and datasets are publicly available at https://github.com/SLLMLab/physiotom.",
-      "rawFullText": "",
-      "tags": [
-        "智能体",
-        "推理",
-        "多模态"
-      ],
-      "score": 99
-    },
-    {
-      "title": "TechCrunch AI：智能体相关动态",
-      "originalTitle": "UK&#8217;s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "date": "2026-12-15T12:41:58.000Z",
-      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：智能体相关动态”。它主要涉及智能体方向，热度评分为 95。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
-      "rawFullText": "",
-      "tags": [
-        "智能体"
-      ],
-      "score": 95
-    },
-    {
-      "title": "The Verge AI：大模型、公司动态相关动态",
-      "originalTitle": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "date": "2026-12-14T19:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：大模型、公司动态相关动态”。它主要涉及大模型、公司动态、模型方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, [&#8230;]",
-      "rawFullText": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive , and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. Anthropic , Perplexity , Google , and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possibl … Read the full story at The Verge.",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "模型"
-      ],
-      "score": 99
-    },
-    {
-      "title": "OpenAI：智能体相关动态",
+      "title": "保险是解决之道吗？",
       "originalTitle": "Is insurance the answer?",
       "source": "OpenAI",
       "link": "https://openai.com/index/is-insurance-the-answer",
@@ -132,39 +198,7 @@
       "score": 99
     },
     {
-      "title": "The Verge AI：大模型、智能体相关动态",
-      "originalTitle": "Gemini AI is getting a Muse-like agentic makeover",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "date": "2026-12-14T17:00:00.000Z",
-      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、智能体相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：大模型、智能体相关动态”。它主要涉及大模型、智能体方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and [&#8230;]",
-      "rawFullText": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year , that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a competitor in the AI agent race. Google is pitching the updated Gemini agent, available in a new \"Agent\" tab, as a tool to give you \"personal, proactive … Read the full story at The Verge.",
-      "tags": [
-        "大模型",
-        "智能体"
-      ],
-      "score": 99
-    },
-    {
-      "title": "TechCrunch AI：大模型、智能体相关动态",
-      "originalTitle": "Google&#8217;s new Gemini agent takes on Muse and Instinct",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "date": "2026-12-14T17:00:00.000Z",
-      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、智能体相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：大模型、智能体相关动态”。它主要涉及大模型、智能体方向，热度评分为 98。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "智能体"
-      ],
-      "score": 98
-    },
-    {
-      "title": "OpenAI：大模型相关动态",
+      "title": "认识 Skydive",
       "originalTitle": "Meet Skydive",
       "source": "OpenAI",
       "link": "https://openai.com/index/meet-skydive",
@@ -176,22 +210,52 @@
       "tags": [
         "大模型"
       ],
-      "score": 96
+      "score": 95
     },
     {
-      "title": "TechCrunch AI：产品发布相关动态",
-      "originalTitle": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "date": "2026-12-13T21:51:05.000Z",
-      "summary": "这条新闻与产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：产品发布相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：产品发布相关动态”。它主要涉及产品发布方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "title": "OpenAI和北美防空司令部为“北美防空司令部追踪圣诞老人”增添更多节日魔力",
+      "originalTitle": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "date": "2026-12-14T20:00:00.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI和北美防空司令部为“北美防空司令部追踪圣诞老人”增添更多节日魔力”。它主要涉及公司动态方向，热度评分为 94。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
       "rawFullText": "",
       "tags": [
-        "产品发布"
+        "公司动态"
       ],
-      "score": 81
+      "score": 94
+    },
+    {
+      "title": "OpenAI：公司动态相关动态",
+      "originalTitle": "Preserving human understanding in the age of superintelligence",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "date": "2026-12-14T12:00:00.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：公司动态相关动态”。它主要涉及公司动态方向，热度评分为 94。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态"
+      ],
+      "score": 94
+    },
+    {
+      "title": "OpenAI：智能体相关动态",
+      "originalTitle": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "source": "OpenAI",
+      "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "date": "2026-12-14T00:00:00.000Z",
+      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：智能体相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：智能体相关动态”。它主要涉及智能体方向，热度评分为 90。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "rawFullText": "",
+      "tags": [
+        "智能体"
+      ],
+      "score": 90
     },
     {
       "title": "隆重推出 GPT‑6.3 Astra",
@@ -207,22 +271,7 @@
         "大模型",
         "模型"
       ],
-      "score": 99
-    },
-    {
-      "title": "Mozilla 如何使用 GPT-6 Cyber 发现 146 个 Firefox 漏洞",
-      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "date": "2026-12-11T00:00:00.000Z",
-      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型相关动态",
-      "fullContent": "Mozilla 构建了一个自主式 GPT‑6 Cyber 工作流，在大约三周的时间内发现了 146 个 Firefox 漏洞，其中包括 17 个高严重性问题。 根据 10 月份的报告，与 2025 年相比，2026 年 Mozilla 安全计划中发现并修复的漏洞数量。Mozilla 使用 GPT‑6 Cyber 识别出了 Firefox（Mozilla 历经数十年强化的一款浏览器）中的新漏洞。 在对当前 Firefox 代码进行约三周的测试后，Mozilla 报告称发现了 146 个漏洞，其中 17 个为高严重性漏洞。 该团队围绕 GPT‑6 Cyber 构建了一个智能体工作流，用于检查 Firefox 代码，使用 Mozilla 的模糊测试工具测试疑似漏洞，并生成可重现的测试用例和建议的修复方案。 经过验证的发现将进入 Mozilla 的工程审核流程。在此流程中，浏览器工程师将评估证据、开发最终补丁，并由另一名工程师进行审核，然后才将补丁合并到 Firefox 的代码库中。 这一过程将经过验证的发现转化为安全改进，从而保护 Firefox 的数百万用户。 Mozilla围绕其安全研究人员已经使用的测试工具构建了工作流，并使用围绕Codex SDK的轻量级Python封装器提供编排。 该管道将所选代码的扫描与提交扫描相结合，并搜索与已知漏洞相关的模式。 Mozilla 的技术文档和威胁模型指导目标选择，同时还考虑文件级别的风险因素，例如内存安全和暴露于 Web 内容的风险。 每个目标都会被分配到其所在虚拟机中的一个代理，该代理可以访问 Firefox 的源代码和 Mozilla 的模糊测试工具。 代理会提出有关潜在漏洞的理论，并对其进行测试。 发现的结果必须通过确定性检查，例如生成导致 Firefox 崩溃的测试用例。 第二位代理会检查该发现是否有效，包括第一位代理是否修改了代码以造成崩溃，并根据Mozilla的威胁模型评估其严重程度。 “在这两个关卡之间，我们的误报率实际上非常低。”Grinstead说。 该管道还会生成建议的补丁和测试用例。 浏览器工程师评估证据，并检查补丁是否解决了根本问题，而不仅仅是所展示的崩溃问题。 工程师进行必要的更改，并将修复提交给另一位工程师审核，审核内容还包括代码规范和回归测试。 Mozilla 利用这项工作所产生的反馈来改进流水线。 团队汇总了来自 Bugzilla、Slack 和代码评审的意见，以识别生成的补丁和报告中反复出现的问题。 例如，如果工程师需要为特定测试框架编写测试，团队可以将该指导添加到代理的指令中。 工程师的日常审核工作成为未来运行改进的源泉。 在 Mozilla 更广泛的安全计划中，发现和修复的数量均大幅增加。",
-      "originalSummary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "rawFullText": "",
-      "tags": [
-        "大模型"
-      ],
-      "score": 92
+      "score": 98
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -237,7 +286,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -252,7 +301,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -267,52 +316,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 72
-    },
-    {
-      "title": "在旧金山投资",
-      "originalTitle": "Investing in San Francisco",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "date": "2026-12-10T15:00:00.000Z",
-      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：公司动态相关动态”。它主要涉及公司动态方向，热度评分为 95。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态"
-      ],
-      "score": 90
-    },
-    {
-      "title": "人权维护者",
-      "originalTitle": "Honoring human rights defenders",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "date": "2026-12-10T14:00:00.000Z",
-      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态相关动态",
-      "fullContent": "在人权日之际，我们为选择使用人工智能的人权维护者分享资源。OpenAI的使命是确保通用人工智能（AGI）造福全人类。 我们认为，人工智能应该拓展人们的能力，同时让他们掌控其所帮助塑造的未来。 人权是这一使命的基石，值此人权日之际，我们向人权维护者的工作致以敬意。 人权维护者（在新窗口中打开）是指独自或与他人一起以和平方式致力于保护和促进人权的人。 他们包括社区组织者、律师、记者、研究人员以及其他通过工作帮助人们行使权利并追究权力方责任的人。 他们记录侵权行为、支持社区、向机构提出质疑，这些工作有助于确保政府在实践中保护人权，公司在实践中尊重人权。 维权者和支持他们的组织往往在压力下开展这项艰苦的工作，有时甚至要冒着人身风险。 随着人工智能能力不断增强，维权者正看到其对自身工作的新影响。 罗德里戈·卡马雷纳（Rodrigo Camarena）回忆说，移民厨师和家政工人曾来到他在南布鲁克林的办公室，因为他们被克扣工资或根本没有拿到工资。 他领导的 Justicia Lab 团队（在新窗口中打开）隶属于 Scale Justice，与他们以及纽约法律援助小组合作开发了 Reclamo AI，该工具帮助社区用自己的语言了解克扣工资问题，并寻求法律帮助以保护他们获得公平报酬的权利。 正是因为有这样的工作，所以除了长期与民间社会互动外，我们还直接与维权者沟通，了解人工智能日益增强的能力如何影响他们的工作、他们看到了哪些风险，以及他们需要我们提供哪些帮助。 人权维护者通常以小团队的形式开展工作，资源有限，而且要在他们无法安全或轻松抵达的地区开展工作。 人工智能可以帮助他们远程查阅材料、进行跨语言翻译、发现他们可能错过的规律和线索，并整理证据以追究权力的责任。 这种人工智能辅助工作可以帮助维权者记录侵权行为，并更快地向记者、律师和公共当局提供可靠信息，同时为建立信任、专业评估证据可信度、与更多消息来源沟通以及制定最大影响力策略等需要人工完成的工作留出更多时间。 人权维护者通常需要保护消息来源、证人、同事以及他们自己和家人的身份。 以下保障措施与该工作相关。 当维护者决定是否将人工智能工具用于敏感材料时，这些措施的局限性也很重要。 这些资源介绍了可用的保护措施、有关数据的选择以及提出疑虑的方式。 我们的账号安全指南（在新窗口中打开）涵盖了通行密钥和多因素身份验证，而高级账号安全（在新窗口中打开）则为符合条件的账号提供了更强大的保护。",
-      "originalSummary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态"
-      ],
-      "score": 90
-    },
-    {
-      "title": "Hugging Face：模型相关动态",
-      "originalTitle": "The Open Data Behind Nemotron Models",
-      "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "date": "2026-12-10T19:15:09.000Z",
-      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：模型相关动态”。它主要涉及模型方向，热度评分为 79。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：模型相关动态",
-      "rawFullText": "",
-      "tags": [
-        "模型"
-      ],
-      "score": 79
+      "score": 71
     },
     {
       "title": "Hugging Face：模型相关动态",
@@ -327,7 +331,7 @@
       "tags": [
         "模型"
       ],
-      "score": 78
+      "score": 77
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -345,20 +349,49 @@
       "score": 72
     },
     {
-      "title": "使用联想ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么",
-      "originalTitle": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
       "source": "Hugging Face",
-      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "date": "2026-12-09T19:14:53.000Z",
-      "summary": "这条新闻与算力芯片、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：算力芯片、模型相关动态",
-      "fullContent": "这条消息来自 Hugging Face，主题是“使用联想ThinkStation PGX（NVIDIA GB10）上的小语言模型，您可以在 24 小时内构建什么”。它主要涉及算力芯片、模型方向，热度评分为 89。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "这条新闻与算力芯片、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：算力芯片、模型相关动态",
+      "link": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "date": "2026-12-10T09:18:08.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 71。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
       "rawFullText": "",
       "tags": [
-        "算力芯片",
-        "模型"
+        "AI 热点"
       ],
-      "score": 86
+      "score": 71
+    },
+    {
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "Phonon TTS now speaks 15 languages",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/phonon-15-languages",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 71。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 71
+    },
+    {
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "date": "2026-12-10T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 71。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 71
     },
     {
       "title": "一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心",
@@ -404,7 +437,7 @@
       "tags": [
         "模型"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "OpenAI首席科学家：“我们必须设定一个停止点”",
@@ -434,7 +467,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "大规模重新思考人工智能治理",
