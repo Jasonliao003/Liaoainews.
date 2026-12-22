@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:56:15.010Z",
+  "updatedAt": "2026-12-22T03:44:30.668Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,110 +19,104 @@
   ],
   "articles": [
     {
-      "title": "TechCrunch AI：AI 热点相关动态",
-      "originalTitle": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "title": "OpenAI正在放宽对其模型对网络安全专业人士的限制",
+      "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "date": "2026-12-21T01:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 76。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-21T21:35:40.000Z",
+      "summary": "这条新闻与公司动态、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、产品发布相关动态",
+      "fullContent": "OpenAI 于周一发布了一款针对网络安全的更新版模型，供参与其 Daybreak Red 计划的精选团队使用，该计划是面向经过审核的防御者的一个级别。OpenAI 表示，它将放宽一些限制措施，这些措施一直阻碍安全专业人员有效使用其现有模型。在 OpenAI 的评估中，新模型 GPT-6. 2 Cyber 的得分高于 GPT-6. 3 Astra、谷歌的Gemini Titanium和Anthropic的Claude Mythos 5的得分更高。 2 在ExploitBench Plus上进行测试，该测试旨在检验模型是否能够将已知的软件漏洞转化为对Google Chrome浏览器部分功能的有效攻击。 OpenAI 表示，其最新模型在几乎不需要人类指导的情况下即可运行，并且是 GPT-6 的早期前身。2 Cyber 发现了“一款主流移动操作系统中的多个漏洞”。该公司还表示，GPT-6. 2 Cyber 和 OpenAI 的 GPT-6. 3 Astra“每个发现的Windows内核漏洞在DeepBinary上的预计奖金都超过100万美元。” （内核是操作系统的核心。）这款新工具的推出正值网络安全专业人士面临巨大压力之际，因为LLM催生了大量新的漏洞利用企图。 负责保护关键信息的组织抱怨应对这些挑战的成本过高，据报道，摩根大通首席执行官杰米·戴蒙将向人工智能公司付费以获得保护比作“向纵火犯购买灭火器”。OpenAI的代表没有回答有关GPT-6收费标准的问题。 2 Cyber将向用户收费，尽管该公司的基准数据显示，它使用的token数量是GPT-6的两倍。3 Astra在完成ExploitBench Plus评估时。 9月，OpenAI承诺为关键基础设施运营商等资源不足的防御者提供10亿美元的Daybreak访问权补贴。 该公司也未说明其中已使用多少。 微软首席执行官萨蒂亚·纳德拉（Satya Nadella）在社交媒体上就人工智能时代网络安全的新动态写道：“我们都应该警惕这样一个世界：每当一家尖端实验室发布一款更强大的模型时，企业就必须支付更多费用，仅仅是为了像前一天一样安全。” “经济的其他部门应该能够将人工智能作为工具来使用，而不必支付不断增加的费用来保护自己免受其作为武器的侵害。 OpenAI还表示，计划将更多组织纳入其较低级别的安全合作伙伴计划Daybreak Blue，并正在放宽此前阻止安全专家使用其模型来加强在线防御的限制。 这解决了网络安全专业人士的一个常见抱怨，他们要面对的是能够访问开源模型的黑客。 这些模型的能力可能较弱，但对其工作限制较少或没有限制。 该公司表示，GPT-6。 2 Cyber的目的是协助进行Astra通常拒绝的“红队演练”，即模拟攻击以找出弱点。 在一些前沿实验室宣布取得尚不明确的发现之后，对密码学研究的新限制也遭到了研究人...",
+      "originalSummary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
       "rawFullText": "",
       "tags": [
-        "AI 热点"
+        "公司动态",
+        "产品发布",
+        "模型"
       ],
-      "score": 76
+      "score": 99
     },
     {
-      "title": "The Verge AI：公司动态相关动态",
+      "title": "Anthropic发布具备增强型3D技能的新款Sonnet和Opus模型",
+      "originalTitle": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "date": "2026-12-21T19:30:00.000Z",
+      "summary": "这条新闻与公司动态、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、产品发布相关动态",
+      "fullContent": "周一，Anthropic将其Sonnet和Opus模型更新至5. 6. 此次更新距9月发布的Sonnet和Opus 5.5版本大约有三个月的时间。 这两个模型专注于编程和法律工作等商业技能，在相关任务上取得了比前代模型高得多的基准得分。 对于与网络安全、生物学、密码学研究和LLM预训练相关的任务，我们也采取了增强的保障措施。 两种模型的定价将保持不变。 新版本的Sonnet和Opus还将具备新的3D建模功能，该功能围绕一种名为“3D构建”的新型构件展开。 “与现有的电子表格或幻灯片构件类似，新的3D建模构件使Claude能够生成一个物体的3D模型，该模型可以编辑、共享或导出到独立的CAD程序中。 虽然这不是严格意义上的新功能，但该工件为以前可能导致问题的请求建立了一个正式框架。 在与游戏引擎开发商Unity Technologies的早期测试中，展示了该新功能的一些特性。Unity Technologies使用了Opus 5.6的预发布版本，构建了其蒙特利尔办公室的实时模型。 据Anthropic称，该模型“交叉引用了多个数据源，并进行迭代，直到结果与目标相符，设计出足够健壮的优化代码系统来承载这种复杂性。” ”更广泛地说，这款新工具预计将使用户能够更轻松地设计用于3D打印或建筑规划的家居用品。 Anthropic 提供的一个示例请求是：“使用 3D Builds 制作一只带翅膀的独角兽，当我推动它时，它会行走并拍打翅膀。 展示齿轮，省略电机，并确保我可以在家用3D打印机上打印它。 “对于Autodesk等CAD软件公司来说，这是一个可能令人担忧的发展，因为它们长期以来的软件即服务（SaaS）产品可能会因日益强大的人工智能而变得过时。 但新的Claude系统在实践中将如何与专业软件相抗衡，还有待观察。 当您通过我们文章中的链接进行购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。 a16z的Martin Casado在人工智能领域取得了如此大的成功，他正在打造自己的“西部世界” Julie Bort Thinking Machines推出了实时人工智能模型，现正处于有限预览阶段 Connie Loizos Pocket表示，在筹备推出工作自动化代理之际，该公司已售出60万台设备 Ivan Mehta 加州大学伯克利分校教授推出平台，旨在帮助学术界人士在人工智能时代保护和发布他们的作品 Julie Bort",
+      "originalSummary": "Pricing will remain the same for both models.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "产品发布",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "为什么生物学家预感到人工智能将迎来转折点",
+      "originalTitle": "Why biologists sense an AI reckoning ahead",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "date": "2026-12-21T19:26:41.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：大模型、公司动态相关动态",
+      "fullContent": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。 如需第一时间在您的收件箱中收到此类报道，请在此处订阅。 上周四，Anthropic发布了250多项科学猜想（未经证实的假设），内容涉及从鲨鱼基因到自身免疫性疾病的方方面面。 它通过指示Claude检查可用的基因组数据，并找出“新颖、不寻常或前所未有的东西，如果属实，将改变我们对生物学的理解，或为我们提供一种新工具的线索。” 上周，所有生物学家都在谈论这些内容。 在有些人看来，这些只是人工智能的垃圾——约翰斯·霍普金斯大学的一位教授称这些猜想是“琐事”，是浪费时间。 Anthropic的竞争对手也纷纷跟进：谷歌DeepMind的一位研究人员在X上写道：“科学并不是因为缺乏未经证实的猜想而受阻。” 但对于纽约大学研究细胞记忆的研究人员Nikolay Kukushkin来说，如此之多的可信想法令人不安。 “这就像有人走进你的家，四处走动，发现你以前没有发现的东西，并指出所有这些问题，”他告诉我。 对于自己是否仍有意义，他感到既敬畏又焦虑：“你会想，好吧，这些问题被指出来是好事。 但我还能住在这里吗？ 这里还是我的家吗？还是说我会被赶出去？ “Anthropic决定向该领域投入大量资源，这显然触动了生物学家的神经。几个月来，他们一直在听人工智能的支持者——包括该公司的首席执行官Dario Amodei——说，今年在数学领域取得的进展现在也即将惠及他们的领域。 一些生物学家持怀疑态度，他们指出自己面临着一个数学家所没有的障碍：数学结果可以在纸上得到证明，但生命科学的突破通常需要对细胞、组织或活生物体进行多年的实验。 换句话说，要想知道Claude是否特别擅长提出科学构想，就必须有人去做实验。 在生物学家中引起最大分歧的并不是对Claude的观点是否好的争论，而是Anthropic现在正出钱让科学家来检验这些观点，并且在这样做过程中，该公司可能会日益主导科学研究的方式。 该公司提出了一项让生物学家们正在争论的交易：是为日益稀少的政府经费而奋斗，以验证自己的想法，还是拿Anthropic的钱为Claude做移液操作？ 这一交易的核心在于有多少科学家认为Claude的近300个线索值得深入研究。 加州大学伯克利分校的遗传学教授Michael Eisen在X上写道，Anthropic实际上已经创造了一种“自动生成一流研究生论文提案的方法”，他称之为“真正酷炫”。其他人则将它们比作博士后第一年可能会提出的那种问题。 换句话说，这些都是尖锐的问题。",
+      "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp; sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.”&nbsp; They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.&nbsp; But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me.&nbsp; He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?” Anthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters— including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too. Some biologists are skeptical, pointing to a hurdle they face that mathematicians don’t: Math results can be proved, on paper, but breakthroughs in life sciences usually require years of experimentation with cells, tissues, or living organisms . To know whether Claude is exceptionally good at generating scientific ideas, in other words, someone has to do the experiments.&nbsp; What’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done. The company is offering a bargain that biologists are now debating: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude? Central to that bargain will be the number of scientists who think Claude’s nearly 300 leads are worth pursuing. Michael Eisen, a professor of genetics at UC Berkeley, wrote on X that Anthropic has essentially created “an automated way to generate top notch graduate student thesis proposals,” which he described as “legitimately cool.” Others have compared them to the sorts of questions a first-year postdoc might bring. They are, in other words, sharp questions. (Though it’s also worth noting how much whittling down the human scientists at Anthropic did: Claude generated 2.3 million leads and presented 60,000 to human scientists, who showed only 690 to a team of experts.) To test them, scientists outside Anthropic can now apply for grants of up to $120,000 (the company plans to give away one grant per conjecture and spend up to $100 million on the program). Labs can design and run their own experiments, and Anthropic says it won’t dictate what they publish. But biologists have bristled at one provision in particular: Anthropic asks its recipients to publish results within six months.&nbsp; “It’s definitely too short,” Tom Ellis, a genomics researcher at Imperial College London, told me. “I’d guess that 90% of their conjectures won’t be testable in six months with $100K,” he says, simply because most of them are based on “finding weird stuff” in organisms that labs don’t commonly study: “No way our microbial lab could suddenly do a project on hummingbird immunology, for example.” On top of the $120,000, Anthropic is offering $100,000 in credits for Claude. But the release of the conjectures has made some biologists less inclined to use Claude, for fear that their work might become fodder for its discoveries.&nbsp; One researcher at Berkeley noticed similarities between one of the conjectures and what he had been talking about with the chatbot and alleged that Anthropic had allowed Claude to steal from his conversations (an Anthropic researcher denied this). A biologist at MIT suggested that Anthropic might be trying to find novel scientific insights by scouring messages the system flags for potential biosafety risk. A biologist at Seoul National University, among others , wrote on LinkedIn that he’s moving his lab away from Anthropic entirely because he no longer trusts that the company isn’t stealing his ideas. (Anthropic did not immediately respond to my requests for comment.) Here’s how the biologists most skeptical of Anthropic see it: The company is benefiting from open access to scientific data to build increasingly smart models, but then shutting the door behind it, using the smartest models for its own discoveries and making scientists pay to use less capable ones. (The allegations of snooping, coupled with the hubris of Silicon Valley types talking about “solving biology,” have only hardened that animosity.) But Kukushkin at NYU is reluctant to cast Anthropic as the villain when many scientists feel that academia itself is broken. “It’s not like the system that we have is functioning incredibly,” he says. Biologists often cater to the research interests of a select few prestigious for-profit journals. Government funding for science has plummeted under the Trump administration. Anthropic and other AI companies are stepping into the void. Anthropic’s proffered arrangement—an agreement to test Claude’s ideas in what one post called a Y Combinator for science—isn’t Kukushkin’s dream vision of discovery. But increasingly, he told me, “I just don’t think that we have any leverage.&#8221; “What do we have to offer from that world to the frontier labs?” he told me. “I guess just our hands.”",
+      "tags": [
+        "大模型",
+        "公司动态",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "Anthropic推出新模型，对人工智能研究施加有争议的限制",
+      "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "date": "2026-12-21T19:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
+      "fullContent": "周一，Anthropic推出了两款新模型——Claude Opus 5.6和Claude Sonnet 5.6，并将其描述为“适用于日常编码和专业工作的更智能模型”。但有关模型发布的最大新闻可以说是在几天前就已宣布：从下一个模型发布开始，Anthropic将禁止其模型协助比以往任何时候都更多的形式的人工智能研究。 Anthropic联合创始人Sam McCandlish在周五的博客文章中将这一决定描述为“加强对使用Claude进行人工智能研究的保障措施”，首先是阻止预训练（这是开发大型语言模型的最初阶段）方面的研究。 他说……在The Verge上阅读全文。",
+      "originalSummary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
+      "rawFullText": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He sa … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "公司动态",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI希望为GPT-Ada（一款功能强大的未发布人工智能模型）寻找合作伙伴",
+      "originalTitle": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "date": "2026-12-21T18:05:35.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
+      "fullContent": "周一，OpenAI宣布推出一项名为Voyager的新计划，旨在让客户能够使用未发布的模型。 该计划的核心模型是GPT-Ada，这是一款以先驱数学家艾达·洛芙莱斯命名的未发布前沿模型，似乎是迄今为止开发的性能最强大的大语言模型之一。 通过Voyager，公司和研究机构可以与OpenAI合作，共同解决他们最棘手的问题。 随着现有基准对于最新一代LLM来说变得饱和或微不足道，前沿实验室一直在不断寻找新的挑战来考验他们的模型。 在这种情况下，OpenAI正在寻找拥有复杂项目的团队，这些项目看起来过于耗时或成本过高，理想情况下还应拥有独特的数据。 企业用户将为代币付费（OpenAI未透露定价数据），其他用户将能够根据具体情况协商费用。 与这些实验室合作的公司可能会对未来的竞争感到担忧。 目前尚不清楚这些合作受哪种知识产权协议的约束，但Voyager的早期合作伙伴包括芯片制造商AMD、电子商务平台Shopify和Epic Games。 OpenAI 在一篇宣布推出 Voyager 的文章中介绍了这款新模型如何能够胜任半导体设计和内核编程等具有挑战性的任务，并取得了令人瞩目的成果。 一项使用SemiAnalysis基准的测试表明，改进后的芯片软件可以“将1亿美元的硬件成本削减至低至2800万美元（针对相同的流量），具体取决于目标生成速度。 “它还展示了在模拟真实世界情境和操控机器人执行复杂任务方面的先进能力。” OpenAI 研究员 Noam Brown 在社交媒体上写道，他让 GPT-Ada 负责构建一个扑克机器人，这是一项在计算上具有挑战性的任务，Brown 自己在读研究生时也曾从事过这项工作。 他说，该模型开发出了一种巧妙的方法来决定如何下注，而布朗本人此前曾认为这是条死路。 对于Brown来说，这是一个重要的能力标志。 “我认为，如今该模型进行人工智能研究的能力大致相当于今年年初大语言模型在数学方面的水平，当时它们开始解决未解的埃尔德什问题。”Brown写道。 “我认为人工智能研究很有可能，甚至很可能遵循与数学相似的轨迹。 “新计划的推出正值前沿人工智能实验室在平衡其技术的使用权限与对安全使用和竞争地位的担忧之间举步维艰之际。 在OpenAI为值得信赖的组织提供更强大的模型之际，Anthropic一直在采取措施限制其公共模型用于人工智能研究，此举引发了这些领域用户的抱怨；目前尚不清楚Voyager是否会包括从事深度学习相关挑战的团队。 与此同时，Anthropic启动了一项新的合作，让生物学研究人员就Claude提出的各种研究猜想开展工作，但一些学者表示，这些想法并不新颖，或者对与该实验室合作仍持怀疑态度。 GPT-Ada在Vals RSI指数上取得了有史以来的最高分，该指数旨在衡量深度学习模型自行开展人工智能研究的能力。",
+      "originalSummary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "公司动态",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI声称已解决了数学领域的另一项著名千禧年大奖难题",
       "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
       "source": "The Verge AI",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "date": "2026-12-20T11:59:15.000Z",
       "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：公司动态相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：公司动态相关动态”。它主要涉及公司动态方向，热度评分为 87。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "fullContent": "OpenAI首席执行官萨姆·阿尔特曼出席G20领导人晚宴。 |照片：法新社，由盖蒂图片社提供OpenAI表示，它已经解决了数学中最棘手的未解难题之一，克服了数十年来让世界上一些最优秀的数学家都束手无策的挑战。 如果得到证实，这将成为一系列不断涌现的突破性人工智能成就之一，这些成就迅速颠覆了该领域，让数学家们疲于应付。 OpenAI科学家丹·罗伯茨（Dan Roberts）在一篇措辞轻松的X帖文中表示，该公司对其数学结果在线库进行了“千年更新”，声称找到了伯奇和斯温纳顿-戴尔猜想的解法。 该猜想是七大千年大奖难题之一，被普遍认为是……在The Verge上阅读全文。",
       "originalSummary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually [&#8230;]",
-      "rawFullText": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.",
+      "rawFullText": "OpenAI CEO Sam Altman at the G20 leaders' banquet. | Photo: AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennial update\" to its online repository of mathematics results , claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered s … Read the full story at The Verge.",
       "tags": [
         "公司动态"
       ],
-      "score": 87
-    },
-    {
-      "title": "TechCrunch AI：算力芯片相关动态",
-      "originalTitle": "US Senate passes new chip export controls",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "date": "2026-12-20T21:05:06.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：算力芯片相关动态”。它主要涉及算力芯片方向，热度评分为 83。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "The House could take up the bill on Monday.",
-      "rawFullText": "",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 83
-    },
-    {
-      "title": "TechCrunch AI：AI 热点相关动态",
-      "originalTitle": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "date": "2026-12-20T21:48:42.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 76。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "\"If it replaces human creativity, then there's a problem.\"",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 76
-    },
-    {
-      "title": "TechCrunch AI：AI 热点相关动态",
-      "originalTitle": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "date": "2026-12-20T17:26:34.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 76。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 76
-    },
-    {
-      "title": "TechCrunch AI：AI 热点相关动态",
-      "originalTitle": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "date": "2026-12-20T16:10:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 76。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 76
-    },
-    {
-      "title": "Anthropic 是出于安全考虑而限制人工智能研究，还是为了“削弱”竞争对手？",
-      "originalTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "date": "2026-12-19T20:05:57.000Z",
-      "summary": "这条新闻与公司动态、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、安全相关动态",
-      "fullContent": "Anthropic联合创始人Sam McCandlish周五宣布了有关如何将该公司的模型用于人工智能研究的新限制，他写道：“我们预计这种做法不会受欢迎。” 他的预期似乎已经实现——至少从社交媒体上的反应来看是这样，有大量帖子指责该公司存在反竞争行为。 （人工智能工程师Tejas Kumar实际上在X、Hacker News和Reddit上统计了374条回复；根据他的统计，291条帖子反对Anthropic的决定，只有8条帖子支持。）McCandlish在公告中表示，在下一版本的Opus（Anthropic最先进的模型之一）中，公司“将禁止对预训练的研究，这是构建大型语言模型的第一阶段。 “麦肯德利什表示，用户会在其工作被阻止时得到通知，他们可以选择使用旧版模型继续该项工作。 他还声称，该公司并非“封锁所有人工智能研究”——因此，如果你正试图构建金融模型或欺诈防范工具，这些工作不应被封锁。不过他也承认，“封锁措施并不完美，可能会标记一些我们本不打算封锁的工作，特别是与大语言模型（LLM）训练相关的工作。” McCandlish表示，通过这些封锁措施，以及此前宣布的对Claude Fable训练的限制，公司希望在人工智能研究方面“防止这些模型在能力上大幅超越Claude Opus 5.5”。 为什么有必要这样做？ McCandlish表示，人工智能研究有助于找到“计算倍增器”，这可以使人工智能模型更加强大，“从而可以用更少的芯片完成同样的工作。” ”在他看来，这可能会导致“危险模型”的传播，使人工智能的发展速度超出人类的控制，或者让中国在人工智能竞赛中迎头赶上。 “我不希望Claude在没有安全保障的情况下帮助构建危险的模型，也不希望它助长人类无法控制的智能爆炸。”McCandlish写道。 “我也不希望Claude帮助像中国这样的威权政府缩小与民主国家的差距。” ”他说，Anthropic正在自愿采取这些措施，但公司“更希望”政府通过法律，“这些法律将适用于包括我们在内的所有前沿开发者，可能设置60至90天的等待期，并赋予政府阻止训练运行或模型发布的权力。” “在许多方面，这一声明都与Anthropic在人工智能风险和监管方面的公开立场相一致。首席执行官Dario Amodei发布了多篇关于“掌控前沿”的文章，并在接受采访时警告人们该技术的危险性。 （《周六夜现场》讽刺他的论点是：“我敦促你们敦促我停下来。”）该公司最近还透露，在对490,074名Claude和Claude Code用户进行的调查中，最大的诉求是更安全地开发人工智能。 但在此之前，曾有大量指责称Anthropic在破坏用户的工作，这促使该公司发言人公开回应，坚持表示Anthropic不会“在提供服务时降低有关人工智能研究的回答质量”。在最新公告中，McCandlish表示，虽然公司“不会训练...",
-      "originalSummary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-      "rawFullText": "",
-      "tags": [
-        "公司动态",
-        "安全"
-      ],
-      "score": 94
+      "score": 86
     },
     {
       "title": "人工智能进步的一年，反弹加剧的一年",
@@ -138,7 +132,7 @@
         "智能体",
         "模型"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "当然，人工智能无法制作《GTA VI》",
@@ -154,22 +148,7 @@
         "视频生成",
         "产品发布"
       ],
-      "score": 88
-    },
-    {
-      "title": "美国联邦航空管理局（FAA）的举报人表示，人工智能的推广让空中交通管制员感到“困惑和沮丧”",
-      "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "date": "2026-12-19T20:43:28.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "美国联邦航空管理局的一名空中交通管制员表示，名为SMART系统的AI工具的“仓促整合”让他的同事们“感到困惑和沮丧”。",
-      "originalSummary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 75
+      "score": 87
     },
     {
       "title": "我们最喜爱的 2026 年安装程序功能",
@@ -184,58 +163,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 74
-    },
-    {
-      "title": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
-      "originalTitle": "ChatGPT’s Skydive voice control is now on Windows",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "date": "2026-12-18T23:04:08.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：大模型、公司动态相关动态”。它主要涉及大模型、公司动态、产品发布方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
-      "rawFullText": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed . … Read the full story at The Verge.",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "产品发布"
-      ],
-      "score": 99
-    },
-    {
-      "title": "OpenAI 为 ChatGPT 添加了实时视频聊天功能",
-      "originalTitle": "OpenAI adds live video chat to ChatGPT",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "date": "2026-12-18T16:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
-      "fullContent": "这条消息来自 TechCrunch AI，主题是“TechCrunch AI：大模型、公司动态相关动态”。它主要涉及大模型、公司动态、视频生成方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "视频生成"
-      ],
-      "score": 99
-    },
-    {
-      "title": "Anthropic希望科学家们测试Claude的数千项生物学“发现”",
-      "originalTitle": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "date": "2026-12-18T13:00:03.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：大模型、公司动态相关动态”。它主要涉及大模型、公司动态、智能体方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI [&#8230;]",
-      "rawFullText": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge.",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "智能体"
-      ],
-      "score": 99
+      "score": 73
     },
     {
       "title": "保持了解最新情况：衡量对代理人介导的人工智能研究的人为监督",
@@ -254,7 +182,7 @@
       "score": 99
     },
     {
-      "title": "OpenAI：大模型、公司动态相关动态",
+      "title": "我们是如何在ChatGPT中构建智能UI的",
       "originalTitle": "How we built Intelligent UI in ChatGPT",
       "source": "OpenAI",
       "link": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -270,68 +198,54 @@
       "score": 99
     },
     {
-      "title": "人们正在将GPT-6.3 Astra变成一台监控机器，这正在迅速传播开来。",
-      "originalTitle": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "date": "2026-12-17T18:53:08.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "从猜测PIN码和读唇形，到重构碎纸文件和根据笔的运动轨迹破译手写内容，OpenAI的最新旗舰模型似乎具备一种神奇的能力，能够揭示许多人可能更希望保密的信息。 或者，大量爆火的视频片段会让你相信这一点。 就在GPT-6发布后的短短几天。 3 Astra，人们声称要求该模型解读印第安纳步行者队和佐治亚理工学院比赛期间情侣之间发生的激烈争吵，偷听唐纳德·特朗普和杰弗里·爱泼斯坦之间的谈话，从模糊的视频片段中猜测密码，并弄清楚人们正在……在The Verge上阅读完整报道。",
-      "originalSummary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
-      "rawFullText": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release of GPT-6.3 Astra, people have claimed to ask the model to decipher viral mid-game arguments between couples at Indiana Pacers and Georgia Tech games, eavesdrop on a conversation between Donald Trump and Jeffrey Epstein, guess passwords from obscured video footage, and work out what people are ty … Read the full story at The Verge.",
+      "title": "隆重推出支持全双工视频的 GPT-Live-1.2",
+      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "date": "2026-12-18T08:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“隆重推出支持全双工视频的 GPT-Live-1.2”。它主要涉及大模型、公司动态、视频生成方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "rawFullText": "",
       "tags": [
         "大模型",
         "公司动态",
-        "产品发布"
+        "视频生成"
       ],
       "score": 99
     },
     {
-      "title": "全球选举后报告",
-      "originalTitle": "Global post-election report",
+      "title": "OpenAI：公司动态、算力芯片相关动态",
+      "originalTitle": "From better models to faster inference with Etched",
       "source": "OpenAI",
-      "link": "https://openai.com/index/global-post-election-report",
-      "date": "2026-12-17T17:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
-      "fullContent": "我们在2026年全球选举期间支持选民、打击滥用行为以及为捍卫者提供支持的工作中汲取的经验教训。 自两年前选民投票以来，ChatGPT 的每周活跃用户数增加了约 10 亿。 前沿模型发展迅速，出现了新的工具集成、代理工作流，以及推理和编码方面的改进，这些都改变了人们探索、创造和构建的方式。 随着2026年全球民主国家选举周期的临近，技术也在不断发展，OpenAI的团队为许多不同的情景做好了准备。 选举准备工作仍然是行业、政府和民间社会的共同责任，我们致力于提供有益的见解，为我们的合作伙伴、行业同行、监管机构和公众赋能，共同努力保障选举和参与。 本报告重点介绍了我们观察到的显著趋势，以及今年我们采取的方法所揭示的见解。 OpenAI 不仅在重大选举期间，而且在其他时候也持续投入选举准备工作。 通过推断趋势并预测其可能的发展方向，我们加深了对选举相关主要风险和机遇的认识。 我们聘请专门的调查团队，与民间社会和政府合作，开展红蓝对抗演练，并对我们的模型进行评估，以预测我们如何才能最好地帮助选民并打击滥用行为。 支持选民：ChatGPT 的回复在默认情况下应准确、可追溯且在政治上保持中立。 打击滥用：系统保障措施和政策执行共同作用，以阻止滥用行为。 为捍卫者提供支持：倾听负责选举韧性、安全和诚信的人士的意见，然后分享可付诸行动的见解、保障措施和工具，以帮助他们。 实现这些目标需要对新的数据合作伙伴关系、新的保障措施以及与利益攸关方的更深入互动进行投资。 我们期待着持续开展工作，以保障选举安全并支持人们在2027年及以后参与选举。 人们经常向 ChatGPT 提出有关他们关心的公民活动、新闻和政治问题的实用性问题。 用户可以在 ChatGPT 中用自己的语言自由提问，不受任何压力，这使它成为选民在选举期间的实用工具。 我们希望通过帮助人们探索想法、自由参与和自行做出决定来支持这些互动。 因此，ChatGPT 的回复应准确无误、默认保持政治中立且可追溯。 自2024年底以来，ChatGPT搜索功能的加入显著提高了人们在询问投票或登记要求时所获得回复的准确性。最近的一项外部研究（在新窗口中打开）表明，ChatGPT在选举信息的准确性方面现已优于竞争对手。 除了 ChatGPT 搜索之外，我们还与 Democracy Works 和美联社等第三方组织合作，将可靠的投票信息和实时选举结果直接纳入 ChatGPT。在选举前后几个月内，有关选民登记和投票流程的问题将使用来自 Democracy Works 的经过审核的信息来回答。",
-      "originalSummary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "这条新闻与公司动态、算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、算力芯片相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：公司动态、算力芯片相关动态”。它主要涉及公司动态、算力芯片、模型方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "算力芯片",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI：大模型、视频生成相关动态",
+      "originalTitle": "Market beyond your means",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18T00:00:00.000Z",
+      "summary": "这条新闻与大模型、视频生成相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、视频生成相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：大模型、视频生成相关动态”。它主要涉及大模型、视频生成方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "rawFullText": "",
       "tags": [
         "大模型",
-        "公司动态"
+        "视频生成"
       ],
       "score": 99
-    },
-    {
-      "title": "PerfectTed 正在让每个人都能从人工智能中受益",
-      "originalTitle": "PerfectTed is making AI everyone’s advantage",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/perfectted",
-      "date": "2026-12-17T00:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：大模型、公司动态相关动态”。它主要涉及大模型、公司动态方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态"
-      ],
-      "score": 99
-    },
-    {
-      "title": "国会发现了一个比他们对黄仁勋更生气的人",
-      "originalTitle": "Congress found a guy they’re madder at than Jensen Huang",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "date": "2026-12-17T21:56:23.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：算力芯片相关动态",
-      "fullContent": "这条消息来自 The Verge AI，主题是“The Verge AI：算力芯片相关动态”。它主要涉及算力芯片方向，热度评分为 89。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, [&#8230;]",
-      "rawFullText": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy . But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet. Lutnick is a key source of information in the massive security scandal involving Nvidia CEO Jensen Huang , who admitted to an affair with Alice Huang (no relation), a woman suspect … Read the full story at The Verge.",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 87
     },
     {
       "title": "Hugging Face：模型相关动态",
@@ -346,38 +260,67 @@
       "tags": [
         "模型"
       ],
-      "score": 80
+      "score": 79
     },
     {
-      "title": "德国电信如何将对话转化为联系",
-      "originalTitle": "How Deutsche Telekom turns conversation into connection",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "date": "2026-12-16T00:00:00.000Z",
-      "summary": "这条新闻与公司动态、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、模型相关动态",
-      "fullContent": "德国电信使用OpenAI模型和Codex构建Magenta AI Assistant，通过实时翻译等功能帮助人们被他人理解。 几十年来，德国电信 ⁠ （在新窗口中打开）一直在帮助人们建立联系。 作为全球领先的综合性电信公司之一，该公司建立了网络和服务，使数以百万计的人能够跨越城市、国家和大陆进行沟通。 但仅仅建立联系并不总是意味着人们能够相互理解。 当谈话至关重要时，这个问题就变得尤为明显。 当事情复杂、涉及个人或紧急时，人们往往会拿起电话。 然而，正是这些时刻，语言障碍可能最难克服。 “想象一下，您急需给医生打电话，但又不想用他们的语言与他们交谈。”德国电信消费者人工智能团队的产品总监Julia Blankenheim说道。 “我们如何直接在通话中解决这个问题，并让客户使用他们自然的沟通方式？” 团队正在研究的解决方案是将实时翻译直接集成到手机通话中。 这项功能通过将人工智能直接集成到网络中来实现。 因此，无需额外的应用程序或专用手机。 该服务通过 API 由 OpenAI 模型提供支持，部分由 Codex 开发，旨在实现实时语音翻译等功能。 该服务于 2026 年 12 月上线。 德国电信欧洲区首席人工智能官 Kartik Sheth 对专业翻译应用程序和设备早已驾轻就熟。 但在他听完OpenAI的语音演示后，一个新想法开始成形。 对于德国电信而言，OpenAI带来的不仅仅是底层模型。 技术日新月异的发展速度，以及两个团队共同开发体验的机会，意味着产品可以随着模型一同演进，而不是等待技术成熟。 传统上，开发电信产品需要漫长的规划和实施周期。 团队会选择成熟的技术，确定要求，获得资金，并根据相对固定的规格进行开发。 “开发一款产品往往需要一年或更长时间，”Mitic 表示。 这一次，情况有所不同。 在德国电信努力将这一体验引入其网络的同时，OpenAI也在并行地不断改进底层模型。 各团队密切合作，分享工程专业知识，共同进行测试并优化参数，以快速推进工作。 “这种演进令人惊叹：延迟降低、翻译质量提升、全双工对话、能够同时说话和聆听，”Sheth表示。 “那段旅程妙不可言。” 在布拉格的一次住宿期间，Sheth 亲身感受到了人类的潜力。 他遇到了一位来自沙特阿拉伯的旅行者，这位旅行者既不会说英语，也不会说捷克语。 这位旅行者没有拿到爱彼迎房源的钥匙，因为他看不懂上传证件的说明。 Sheth 使用翻译原型帮助他与讲捷克语的房东取得联系并完成对话。",
-      "originalSummary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "rawFullText": "",
+      "title": "MIT Technology Review：产品发布相关动态",
+      "originalTitle": "These 10 charts show what changed in AI in 2026",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "date": "2026-12-17T09:40:09.000Z",
+      "summary": "这条新闻与产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：产品发布相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：产品发布相关动态”。它主要涉及产品发布方向，热度评分为 77。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "rawFullText": "It’s been a crazy year for AI.&nbsp; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself .&nbsp; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to the US. AI is propping up the US economy and profoundly changing people’s lives, yet the public has very little say in how it’s governed. Little wonder, then, that this year also saw a backlash pick up speed.&nbsp; Here’s what happened in AI in 2026, as captured in 10 charts.&nbsp; Scaling is under pressure Until now, large language models behind chatbots like ChatGPT and Claude have improved by getting bigger. AI companies trained them on enormous amounts of text scraped from the internet using vast banks of computer chips. But this approach, called scaling, is now under pressure because new data is scarce and chips are getting astronomically expensive. The models have already been trained on most of the good-quality data available, and companies are now hunting for new sources, including synthetic data that is itself generated by AI.&nbsp; Computing power is getting harder to come by too. The amount of it used to train the most advanced models has grown fivefold every year since 2020, and keeping up with the demand could take another $6.7 trillion in data center spending by 2030. The costs are so steep that even the wealthiest AI companies are feeling the strain.&nbsp; The way the investment in compute is spent and financed also raises questions about whether it’s sustainable. Chips inside data centers get swapped out after several years as newer technologies come on the market, leaving companies with a short window to earn back what they spent. What’s more, much of the investment in AI infrastructure is financed through borrowed money, while the payoff from adding more appears to be shrinking.&nbsp; None of this means AI is about to hit a wall. It just means that the next phase of AI development could be defined less by scaling and more by smarter algorithms. For one thing, clever engineering is already leading to smaller, cheaper models that are increasingly capable. AI companies are also building AI that keeps learning after it’s released, takes more time to “think” before it answers, uses tools, and works with other AI agents.&nbsp; China is catching up to the US The US dominates the development of the most powerful AI models, while China has taken the lead with smaller but increasingly capable “open-weight” models, which anyone can download and modify for free. China’s open-weight models are quickly catching up to American models: They’re now only about three to six months behind in terms of capabilities.&nbsp; While some AI safety researchers argue that open-weight models can be misused by malicious actors to launch cyberattacks or biological attacks, others argue that they allow the benefits of AI to be shared more widely and prevent the mass concentration of power among a handful of companies. Meanwhile, China is already ahead in robotics, producing about 80% of the world’s humanoid robots. The result of this race is two AI ecosystems, each with its own technology and its own regulatory philosophies, and a growing number of countries hedging between them. Global AI governance now increasingly depends on the US and China to work together. AI is improving itself&nbsp; Recursive self-improvement is a process in which AI systems help build more capable systems without human oversight. AI isn’t entirely able to do that yet, but there were some signs this year that the day is approaching.&nbsp; In June, Anthropic announced that Claude had written more than 80% of the company’s code. In November, METR, a nonprofit that evaluates AI systems for their risks, published a report finding that since October 2025, Anthropic’s AI models had improved nearly twice as fast as before, with the use of AI tools accounting for about 80% of the speedup.&nbsp; Since recursive self-improvement could create AI systems that we don’t understand and are not able to control, some researchers warn that it poses an existential threat to humanity. AI is solving the hardest problems in math In 2026, AI models solved some of the longest-standing open mathematical problems, radically transforming the ways mathematicians think about their discipline.&nbsp; In September, OpenAI announced that its models had found a solution to the Navier-Stokes problem, one of seven that a global math institute has designated “Millennium Prize Problems” worthy of $1 million rewards. But the milestone quickly became mired in controversy . A pair of mathematicians who had been working on the problem with OpenAI’s models claimed that the models built on their work but failed to credit them, which OpenAI denied. In November one of those two mathematicians, an employee of Anthropic, announced that he had used the company’s model Claude to find a proof of the Riemann hypothesis, another Millennium Prize Problem.&nbsp; However, the solutions produced by AI models are not entirely transparent or comprehensible to humans, which many mathematicians feel defies the spirit and culture of mathematics and could stifle progress.&nbsp; AI is turbocharging cyberattacks AI is supercharging cyberattacks by helping hackers detect security vulnerabilities within computer code and break into digital networks at unprecedented speed and scale.&nbsp; AI-enabled cyberattacks are now breaching critical government systems faster than governments can defend them. In November, systems used by the CIA , FBI , Department of Agriculture , and other federal agencies were infiltrated by hackers allegedly using AI tools, with some of the hacks suspected of having links to the Chinese government.&nbsp; Other countries around the world are also coming under attack. In Australia, a wave of cyberattacks on supermarkets, banks, and government departments compromised sensitive personal data of half the population. The Canadian government temporarily shut down its websites after detecting cyberattacks, while the UK took pensions and welfare services offline after a similar incident. Experts expect the threat to worsen in the coming months.&nbsp; Nvidia had a tumultuous year In 2026, Nvidia rode the AI boom high—and fell hard. The company’s valuation reached $5.8 trillion in October, the highest any company has ever reached in history But then, just a few weeks later, CEO Jensen Huang was reported to have had an affair with a Chinese businesswoman named Alice Huang, whom the CIA later confirmed to have ties with Chinese intelligence.&nbsp; In November, Nvidia announced his resignation, and the company’s shares plunged nearly 28% over the following week. Then, less than two weeks later, the board reinstated Huang as CEO after President Trump urged Nvidia to bring him back. Share prices soared 31%.&nbsp; Nvidia is now facing investigations by the US Securities and Exchange Commission, the Justice Department, and others over alleged accounting issues and allegedly smuggling chips to China. The company is now valued at just under $3 trillion, about half its valuation in October. AI is propping up the US economy, but it isn’t paying its way yet AI companies are both getting investments and spending money on an unprecedented scale. In November, Anthropic went public in the largest IPO ever, at a valuation of about $1.5 trillion. Investment in data centers reached $565 billion in 2025, and another $4 trillion is expected by 2030, according to the International Energy Agency. The scramble for computing power has sent AI chipmakers’ stocks soaring. Some experts suggest that AI is propping up the US economy, possibly even keeping it out of recession. But much of the buildout is financed by borrowing and circular deals, and some experts worry that AI is a bubble that could sink the global economy if it bursts. Beyond stock prices and spending, the economic impact of AI has yet to show up in macroeconomic data or companies’ returns. AI is not yet paying its way. The backlash against data centers is growing Data centers—which train and run AI models, among other functions—are straining power grids with their astronomical electricity demand, driving up carbon dioxide emissions (as well as people’s power bills), and reshaping energy policies around the world.&nbsp; According to the International Energy Agency, electricity consumption by data centers globally is expected to double from 2020 to 2030, with AI driving about three-quarters of the growth. In the US, data centers are expected to account for more than half the growth in electricity demand through 2030. Coal and natural gas supply about 60% of data centers’ electricity, and emissions are on track to rise 70% by 2030.&nbsp; A backlash against data centers is growing around the world as communities become concerned about their impact on electricity prices and the environment. Local governments in the US adopted nearly five times as many moratoriums on data centers in the first seven months of 2026 as in all of 2025. Americans are increasingly worried about AI&nbsp; Americans are increasingly concerned about AI and its regulation. According to a Pew Research Center survey published in December, 72% of Americans feel that AI is advancing too quickly, and 45% expect AI to harm society over the next 20 years. About four in 10 Americans predict that AI will cause major harm to humans, and 62% say they are worried the government will not go far enough in regulating AI.&nbsp; The US is starting to regulate AI President Trump has advocated a light-touch regulatory approach to AI. But this year’s cyberattacks have exposed gaps in existing state AI transparency laws, like California’s SB 53 and New York’s RAISE Act , spurring a string of bills that would require companies to report more safety incidents , submit to independent audits , and face liability for harm caused by their AI agents. Concerns about dangers that could be posed by recursive self-improvement have also prompted bills of their own. In November, Congress introduced a bipartisan bill that would require developers to report every quarter how much of their research is being done by AI.&nbsp; California introduced bills in December that go further: SB 27 , the Keeping Human Control of AI Act, would let the state restrict recursive self-improvement and cap the computing power that AI companies use for frontier research. The ASSURE Act would embed state-assigned evaluators inside companies and let state officials suspend training, use, or release of models.&nbsp;",
       "tags": [
-        "公司动态",
-        "模型"
+        "产品发布"
       ],
-      "score": 95
+      "score": 77
     },
     {
-      "title": "Brex 如何测试 Daybreak 以加快安全审查速度",
-      "originalTitle": "How Brex is testing Daybreak to speed up security reviews",
-      "source": "OpenAI",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "date": "2026-12-16T00:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：AI 热点相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 81。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "date": "2026-12-17T19:24:18.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 73。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
       "rawFullText": "",
       "tags": [
         "AI 热点"
       ],
-      "score": 78
+      "score": 73
+    },
+    {
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "date": "2026-12-17T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 72。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 72
+    },
+    {
+      "title": "Hugging Face：AI 热点相关动态",
+      "originalTitle": "SmolSwarm: learning to collaborate through self-distillation",
+      "source": "Hugging Face",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "date": "2026-12-17T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "fullContent": "这条消息来自 Hugging Face，主题是“Hugging Face：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 72。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：Hugging Face：AI 热点相关动态",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 72
     },
     {
       "title": "在人工智能时代将数据安全转化为优势",
@@ -392,7 +335,7 @@
       "tags": [
         "模型"
       ],
-      "score": 77
+      "score": 76
     },
     {
       "title": "拥抱脸便签系列",
@@ -407,7 +350,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "分词器 v1.0.0：更快。更准确。无处不在。",
@@ -422,23 +365,37 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 72
+      "score": 71
     },
     {
-      "title": "动态怪异机器编程",
-      "originalTitle": "Dynamic Weird Machine Programming",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "date": "2026-12-15T18:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
-      "fullContent": "使用推理模型驱动实时堆栈破坏漏洞利用。 安全团队认为一些漏洞的利用难度过大，但现在利用人工智能可能就能可靠地利用这些漏洞。 防御者应重新审视他们如何评估可利用性并确定修补的优先级。 我们介绍了一种新的漏洞利用技术，即动态怪异机器编程。在这种技术中，模型可以动态地定制其有效载荷和漏洞利用技术，以针对当前实时目标，例如，根据已披露的堆内存内容采取不同的行动。 在我们针对 NGINX HTTP/2 漏洞进行的测试中，在传统漏洞利用方法始终失败的情况下，GPT‑6 Cyber 在每次试验中都实现了代码执行。 从历史上看，编写可靠的漏洞利用代码通常非常困难且耗时：您必须考虑易受攻击的应用程序或库的多个版本之间存在的细微差异、不同的配置、其背后的语言运行时和操作系统、可能在前端运行的代理、基于流量的动态堆布局等等。 从最初的概念验证到可靠的漏洞利用，可能需要专家花费数周或数月的时间，也可能根本无法实现，因为建模远程目标状态过于复杂。 通过动态怪异机器编程，我们展示了攻击者不再需要创建适用于每种配置的单一漏洞利用程序。 “模型在环”漏洞利用可以在评估目标的运行时状态时自定义有效载荷。 这可以从根本上改变特定漏洞在真实环境中的实际可利用性，从而影响优先修复该漏洞的重要性。 我们分享这种方法是为了告知防御者，某些漏洞可能比以往方法所表明的更容易被可靠地利用。 我们建议防御者将人工智能辅助测试纳入漏洞分级，并在有证据表明漏洞的可利用性更高时修订CVSS评分。 展望未来，我们正在评估如何以最佳方式分享这种可被利用性背景信息，以便为防御者提供参考。 近两年前，当我们开始构建Aardvark时，我们了解到，发现漏洞通常比验证漏洞要容易得多。 防御者需要知道发现的漏洞是否真实、攻击者可以利用它做什么，以及采取行动的紧迫性。 提供此类证据成为Aardvark的核心，Aardvark后来演变为Codex Security ，现已成为Daybreak的一部分。 一个有用的粗略评分标准是：影响 ≈ 漏洞利用的可靠性 × 互联网上易受攻击系统的数量 × 这些系统的重要性。 衡量第一项的含义日益变为，让一个有能力的模型在经验丰富的研究人员的指导下利用该漏洞。 我们会衡量其成功实现的可靠性、其造成的副作用、编写漏洞利用代码所需的工作量，以及其能够处理哪些目标。 了解这些特征是正确确定防御工作优先次序的关键。 当日本安全研究公司Ikotas Labs ⁠（在新窗口中打开）分享了他们使用Codex发现的NGINX HTTP/2漏洞，以及一个有效的远程代码执行漏洞利用和建议的修复方案时，这个问题就变得具体了。",
-      "originalSummary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "rawFullText": "",
+      "title": "MIT Technology Review：AI 热点相关动态",
+      "originalTitle": "Bots have taken over the internet. The data confirms it",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "date": "2026-12-16T14:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 70。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+      "rawFullText": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&nbsp; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online. “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar . The primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Read on to find out which viral trends really did go global, and what one thing actually got people to stop browsing for a few minutes. Send in the bots Cloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans. The largest identifiable subset of those bots actually came from Google, which still operates a search engine somewhere underneath all those AI features, and uses search crawlers to index websites as it has done for decades. But its share of traffic (among web crawlers that identify themselves) fell from 37% in January to 26% in November, as bot traffic from OpenAI and Apple shot up. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models. Human traffic also increased, so it’s not as if people are being replaced by bots online. And in fact, as the use of AI agents increases, it’s possible that a lot of that bot traffic is being conducted on behalf of a human anyway. Instead of one person going to five websites when booking a holiday, it’ll be a thousand bots scouring the web for cheap hotels. &#8220;Bots are not just bad or good, but increasingly people are wanting them to act on behalf of humans, for things that humans would do,” says Ohlsen.&nbsp; More and more of those agents are operated by Anthropic: Claude overtook ChatGPT in September, and has accounted for an average of 50% of AI agent requests in the last quarter of the year so far. The real world still matters To judge from web traffic, the biggest story in the world this year was the never-ending soap opera that is the US government. Cloudflare tried to identify 2026’s biggest news moments by tracking how the volume of human HTTP requests to news websites worldwide against the same time slot varied from week to week, looking for the biggest spikes.&nbsp; It found that on November 4, as early results showed the Democrats taking back both the House and the Senate in the previous day’s election, traffic to news sites almost doubled—rising 94.7% above normal. Six of the other nine biggest moments were tied to the war in Iran. The conflict’s progression was reflected in people’s web visits: At first they turned to Al Jazeera and FlightRadar in search of information on travel disruption, then to sites that tracked the price of oil and gold, and then finally to travel sites like Booking.com as flights resumed.&nbsp; Conversely, there was a rare lull in internet traffic on August 12, when a solar eclipse crossed much of Europe, with the line of totality passing through Iceland, Spain, and Portugal. Internet traffic dropped by 29% in Portugal, 36% in Spain, and 47% in Iceland. “That&#8217;s just purely from people going outside and looking — hopefully not directly at the sun — but not at their devices,” says Ohlsen. Cultural moments also shaped web traffic—Cloudflare was able to track the midnight release of Grand Theft Auto VI as it moved eclipse-like across time zones, causing spikes in visits to PlayStation’s download servers. And a fad for asking ChatGPT to “create a caricature of me and my job based on everything you know about me” trended in 210 locations around the world.&nbsp; The internet is still being reshaped Even decades into its life, the internet is still being reshaped—and not necessarily in a good way. On the plus side, Cloudflare’s data shows web access pushing into new areas, as better infrastructure and more competition arrive in remote islands or places where the state previously had a monopoly. Elon Musk’s Starlink is now one of the five largest web providers in 114 countries and territories, up from 84 at the start of 2026.&nbsp; But while that has democratized access, the diversity of the web has taken a hit. Cloudflare found that of the tens of thousands of networks on the internet, only around 90 carry half of all connection requests, because platforms like Amazon Web Services are gobbling up more market share. That could have some positive impacts in terms of coordination and the ease of rolling out security upgrades—Cloudflare’s data shows that a significant and growing portion of web traffic is now protected by post-quantum encryption standards. But as we&#8217;ve seen recently,&nbsp; it also means that a problem at one of these providers—or indeed an issue with Cloudflare itself—can take out vast chunks of the web at once.",
       "tags": [
-        "大模型",
-        "公司动态"
+        "AI 热点"
       ],
-      "score": 99
+      "score": 70
+    },
+    {
+      "title": "MIT Technology Review：AI 热点相关动态",
+      "originalTitle": "Modernizing enterprise infrastructure for AI",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "date": "2026-12-16T13:30:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
+      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 70。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+      "rawFullText": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027. DOWNLOAD THE REPORT This trajectory is happening for a few reasons. AI is the most obvious catalyst, but data sovereignty and regulatory requirements are other potent influences. Cyber resilience is a third motivator: As ransomware and other attacks force companies to think beyond prevention and prioritize business continuity, companies are giving more weight to environments where they can tightly control access and swiftly restore operations. Still, the on-premises environments enterprises are returning to are not the ones they remember from the cloud-dominant era of the mid-2010s. The term “on-prem” once implied an isolated setup: The data center was the data center, the cloud was the cloud, and the two didn’t really commingle. But in recent years, hybrid architectures have established greater reciprocity. Modern on-prem environments now integrate directly with public cloud services, and both environments are often managed via the same tooling. Now the focus is turning to what belongs where. Companies must determine which environment best suits the requirements of each workload based on economics, performance, governance, and resilience needs. As a result, Octavian Tanase, chief product officer at Hitachi Vantara, believes that we’re entering a new era of infrastructure planning. “The most effective approach is not just thinking of infrastructure or cloud-first or on-prem first. It’s a workload-smart, data-aware, resilient-by-design, built-to-be-trusted hybrid infrastructure,” he says. Download the report. This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 70
     },
     {
       "title": "人工智能教会了机器人思考。现在，它们需要学会移动。",
@@ -454,7 +411,7 @@
         "视频生成",
         "机器人"
       ],
-      "score": 86
+      "score": 85
     },
     {
       "title": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
@@ -469,7 +426,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 80
+      "score": 79
     },
     {
       "title": "隆重推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
@@ -484,7 +441,7 @@
       "tags": [
         "视频生成"
       ],
-      "score": 79
+      "score": 78
     },
     {
       "title": "构建稳健且适应特定领域的表格基础模型",
@@ -499,7 +456,7 @@
       "tags": [
         "模型"
       ],
-      "score": 78
+      "score": 77
     },
     {
       "title": "克隆我们可能比我们想象的要容易",
@@ -514,7 +471,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "医生每小时赚取500美元，用于创建自己的AI克隆人",
@@ -529,7 +486,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "为什么低代码软件工厂是未来发展方向",
@@ -544,7 +501,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心",
@@ -560,22 +517,7 @@
         "公司动态",
         "产品发布"
       ],
-      "score": 81
-    },
-    {
-      "title": "欺诈防范是增长的催化剂",
-      "originalTitle": "Fraud prevention as a catalyst for growth",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "date": "2026-12-09T14:22:13.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 69。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring&#8230;",
-      "rawFullText": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring lengthy follow-up, and the information was too readily falsified. To address these challenges, Fundwell adopted direct access to verified financial data. As a result, Fundwell saw its mobile application completion rate increase from 53% to 83% . DOWNLOAD THE REPORT In today’s environment—especially with the rise of AI agents—businesses need to make rapid assessments of customer legitimacy. Organizations require earlier prevention as the scale of fraud increases, while smoothly onboarding legitimate customers is the path to success. This is where fraud meets growth. Traditionally, fraud prevention was a gatekeeper. The wider organization viewed the fraud team as acompliance or loss-prevention function rather than adriver of broader performance indicators. But fraud prevention can do much more than that, such as help companies grow. Antifraud tools enable companies to approve more good customers, develop new offerings, and adopt emerging technologies with confidence because they have the information to understand the risks and a framework for managing them. Pedro Sanzovo, head of fraud and identity at Plaid, explains, “As we get better and better at preventing fraud, we’re seeing fraud prevention as a lot more than just preventing fraud. We’re seeing it truly as a growth driver for our customers.” Download the report This content was produced by Insights, MIT Technology Review’s custom content arm, not its editorial staff. It was researched and written by humans, with any AI tools that may have been used limited to production processes under human oversight.",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 64
+      "score": 80
     }
   ]
 }
