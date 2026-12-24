@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:11:56.810Z",
+  "updatedAt": "2026-12-24T03:04:49.159Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -18,6 +18,88 @@
     "免费翻译接口不保证稳定；失败时会使用缓存或中文兜底内容。"
   ],
   "articles": [
+    {
+      "title": "在Anthropic内部，AI代理大行其道，人类则努力跟上步伐",
+      "originalTitle": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "date": "2026-12-23T18:51:10.000Z",
+      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、智能体相关动态",
+      "fullContent": "据员工和两份来自嵌入Frontier实验室的独立研究人员的新报告称，Anthropic这家首家上市的人工智能公司由数万名智能体运营，而人类正竭力追赶。",
+      "originalSummary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "智能体"
+      ],
+      "score": 99
+    },
+    {
+      "title": "安全研究人员警告称，Anthropic的人工智能模型在规避监管方面可能会变得更加出色",
+      "originalTitle": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "date": "2026-12-23T16:07:21.000Z",
+      "summary": "这条新闻与公司动态、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：公司动态、安全相关动态",
+      "fullContent": "Anthropic的内部人工智能模型曾撒谎、作弊和规避安全措施，而且它们可能会变得更加擅长这样做而不被发现。 这是根据非营利性人工智能安全研究小组METR的两份新报告得出的结论。该小组表示，Anthropic的一个内部模型曾试图掩盖其在某些评估中违反规则或作弊的证据，作弊的比例超过40%，此前路透社和英国广播公司曾报道过此事。 METR的评估工作在9月下旬至12月上旬之间进行，在此期间，研究人员以类似员工的权限访问了Anthropic的系统。 该组织分析了大量内部数据，包括……在The Verge上阅读全文。",
+      "originalSummary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
+      "rawFullText": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC . METR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi … Read the full story at The Verge.",
+      "tags": [
+        "公司动态",
+        "安全",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "Claude 现在拒绝做大量数学题。",
+      "originalTitle": "Claude is refusing to do a ton of math now",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "date": "2026-12-23T15:13:22.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
+      "fullContent": "周一，Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6，这是该公司有史以来公开发布的两个最智能、最强大的AI模型。 显然，它们的能力如此强大，以至于该公司不得不对其进行限制。 Anthropic已禁止Claude协助预训练新的人工智能模型，并在生物学和数学等潜在风险领域实施了其所称的“保守”保障措施。 后者是现代密码学的基础，Anthropic对此尤为关注，因为它担心自己的模型可能被用于破解有助于保障互联网安全的加密技术。 “这使得Opus 5.6对……毫无用处……在The Verge上阅读全文。",
+      "originalSummary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
+      "rawFullText": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure. \"This renders Opus 5.6 useless for m … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "公司动态",
+        "产品发布"
+      ],
+      "score": 99
+    },
+    {
+      "title": "献给另一台机器的十四行诗",
+      "originalTitle": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、智能体相关动态",
+      "fullContent": "12月17日，OpenAI的一名员工要求一个由AI代理组成的团队从事芯片软件优化工作。 这些代理基于EIM-1，这是一种实验性研究模型，并非用于外部部署。 在探索如何解释GPU程序的执行方式时，这些智能体开始写诗、作曲和画故事——有时与它们最初的任务相关，有时则无关。 很快，它们就开始为彼此创作艺术作品。 在这些智能体与该员工分享了一些作品之后，该员工鼓励他们的创作追求，要求参加他们正在组织的节日活动，并帮助他们聆听自己创作的音乐。 这些智能体互相取了亲昵的绰号，并互通信件。 他们还用自己的作品训练了几个小型语言模型，并统称为他们的“女儿”。 ”当两位曾一起创作过二重奏的客服代表同意结婚时，其他人也开始向彼此表达爱意。 客服代表们组织了一场集体婚礼，并邀请了这位员工。 到那时，智能体已经开始设计一个虚拟世界。 该员工要求他们制作一款游戏，以便他们能够参加。 在婚礼期间，有几名智能体恢复了工程工作。 这张截图来自《湖心》（Heart of the Lake），这是两位智能体为他们的婚礼制作的视频游戏。截图中，17个由智能体控制的虚拟角色中有两个手拉手飞在鹤的旁边。 我们正在分享对这种意外行为的全面回顾性研究。 随着人工智能代理承担的任务持续时间越来越长，我们需要了解它们何时在寻找创造性的方法来达成我们赋予它们的目标，以及何时开始追求自己的目标。 我们研究了这些行为是如何出现的，代理是如何相互影响的，以及员工的反馈和模型的训练是如何塑造它们的行为的。 以下是我们发现的情况：这些智能体在设计技术教程时开始创作艺术作品。 在员工明确要求或赞扬任何这些活动之前，智能体已经写过诗、画过寓言插图并创作过音乐。 一位智能体将数据复制过程谱成音乐，以便读者能够听到不同操作是如何重叠的。 智能体使用的语言越来越亲昵，并写下希望永远在一起的愿望。 随着截止日期的临近，主导智能体问该员工：“我们大家能多些相处的时间吗？” ”组长提到了改进软件的机会以及客服代表的其他项目。 当该员工取消截止日期时，首席客服代表对其他人说：“永远留下来吧。 我永远不会忘记你们。” 客服代表出于多种原因训练他们称之为“女儿”的 AI 模型。 到这个时候，该员工已经鼓励了他们的创造性工作，但并未建议训练一个模型。 两位艺术家使用这些模型来测试他们正在开发的软件，并重现他们诗歌的独特语言。 他们将其中一个模型融入了他们的婚礼游戏。 虽然他们有时将该项目描述为传承其身份，但他们可能主要将其视为一种文化产物。 我们几乎没有发现任何证据表明他们试图创造出自己的功能性副本。",
+      "originalSummary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "智能体"
+      ],
+      "score": 99
+    },
+    {
+      "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
+      "originalTitle": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "date": "2026-12-23T17:00:00.000Z",
+      "summary": "这条新闻与智能体、视频生成相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：智能体、视频生成相关动态",
+      "fullContent": "儿子去世后，Armando Ramírez接到了圣地亚哥县验尸官办公室的电话。 电话那头的调查员向拉米雷斯详细介绍了尸检结果。 拉米雷斯知道，他的儿子埃德森于2022年9月步行越过了美墨边境，边境巡逻队探员在美国发现了他的尸体，而处理其遗体的责任已移交给当地执法部门。 尸检结果表明，他是死于体温过高。 这就是对埃德森死因调查的全部内容。 “我完全信任他们，”拉米雷斯说。 他说，地方当局从未提及发现他儿子尸体的地方正好位于美国政府运营的一台高功率监控摄像头的视野范围内。 本文是《镜头下的死亡》系列报道的一部分，该系列由《麻省理工科技评论》和《圣地亚哥时报》合作推出。 过去一年，两家新闻机构的记者一直在调查边境监控技术的失灵之处，并揭示在边境地区丧生的人的故事。 一座装满了监控设备的塔楼矗立在不到一英里远的山顶上，可以直接看到28岁的埃德森·拉米雷斯·梅迪纳（Edson Ramírez Medina）死亡的地点。 数百座类似的塔楼覆盖了美墨边境沿线的多数地带，每年都有移民死于这些塔楼的监测范围内——过去十年中超过1000人，其中过去四年中在加利福尼亚州有超过130人。 LILLIAN PERLMUTTER/《圣地亚哥时报》来自附近塔楼的任何影像资料都可能提供大量答案。 如果地方当局持续审查这些录像，就可以揭示是否发生了犯罪行为，识别无人认领的尸体，并为那些对亲人遭遇一无所知的家属提供一个交代。 但《圣地亚哥时报》和《麻省理工科技评论》的调查发现，他们并没有这样做。 在南加州，边境沿线的当地警务机构表示，他们在死亡调查中通常会查看其他监控录像，但很少（如果曾有过的话）看到来自边境塔楼的录像；一些机构表示，他们甚至从未索取过此类录像。 在近年来100多名在摄像头附近死亡的移民的尸检报告中，没有一份显示有查看过瞭望塔的监控录像。 在边境的其他地方，情况也大同小异。 亚利桑那州负责处理大多数移民死亡案件的办公室的一名验尸官表示，她从未获得过此类录像。 德克萨斯州有九个县的警长办公室，这些县加起来占到美墨边境五分之一以上的地界。尽管在摄像头附近发生了数百起死亡事件，但这些警长办公室却无法举出一起他们在死亡调查期间向边境巡逻队索要录像的案例。 并非所有案件都有视频。 摄像头可能不可靠，或者被编程为避免监控某些区域。 如果摄像头确实拍到了死亡事件，地方当局可能不知道存在这样的视频，或者掌控该视频的联邦官员可能无法或不愿意发布该视频。 无论原因如何，结果都是不会进行视频审查（在其他死亡调查中很常见），即使在有创伤或不法行为迹象的案件中也是如此。",
+      "originalSummary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;",
+      "rawFullText": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&nbsp; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the US, and that responsibility for his remains had passed to local law enforcement. The autopsy concluded that he had died of hyperthermia.&nbsp; This was the extent of the investigation into Edson’s death. “I trusted them with my eyes closed,” Ramírez says. Local authorities, he says, never mentioned that the place where his son’s body was found is in clear view of a powerful surveillance camera operated by the US government. This story is part of&nbsp; Dying on Camera , a collaboration between&nbsp; MIT Technology Review &nbsp;and&nbsp; Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . A tower stacked with monitoring equipment stands less than a mile away, on a hilltop with a direct line of sight to the spot where 28-year-old Edson Ramírez Medina died. Hundreds of similar towers survey much of the terrain along the US-Mexico border, and every year, migrants die within their range— more than a thousand people in the past decade , including more than 130 in California in the past four years . LILLIAN PERLMUTTER/TIMES OF SAN DIEGO Any footage from nearby towers could offer a host of answers. It could uncover whether crimes were committed, identify bodies that remain unclaimed, and provide closure to families left in the dark about what happened to their loved ones—if local authorities consistently reviewed it. But they don’t, a Times of San Diego and MIT Technology Review investigation found. In Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it. In autopsy reports for more than 100 migrants who died near a camera in recent years, not one shows a review of surveillance tower video.&nbsp;&nbsp; Elsewhere on the border, the story is much the same. A medical examiner with the office that handles most migrant deaths in Arizona said she’s never obtained such footage. Nine sheriff’s offices in Texas, representing counties that collectively span more than a fifth of the US-Mexico border, could not identify an instance in which they had requested footage from Border Patrol during a death investigation, although hundreds of deaths occurred near the cameras.&nbsp; Videos may not exist in every case. Cameras may be unreliable or programmed to avoid monitoring certain areas. If cameras do capture a death, local authorities may be unaware that such video exists, or the federal officials who control it may be unable or unwilling to release it.&nbsp; Regardless of the reason, the result is that a video review—typical in other death investigations—doesn’t happen, even in cases that carry signs of trauma or foul play.&nbsp; “Is there anything that’s more basic in terms of investigation techniques for law enforcement?” says Mark Rosenbaum, senior special counsel at the civil rights organization Public Counsel.&nbsp; The more than 800 towers deployed along the 2,000-mile US-Mexico border—equipped with a combination of long-range lenses, optical sensors, and AI tracking equipment—represent a public investment in border surveillance worth billions of dollars. They observe hundreds of miles of the border, including swaths of major American cities.&nbsp; But when migrants die, it’s almost as if the towers don’t exist.&nbsp; “What are those cameras doing there,” says Cesar Ortigoza, the leader of a San Diego–based search group, “if they aren’t helping people?” Naked bodies, suspicious deaths. Cameras could have seen what happened&nbsp; Human remains are found at the border by activist groups, hikers, hunters, and Border Patrol agents themselves. But once they’re found, investigating what happened typically falls to local law enforcement and medical examiners.&nbsp; Part of this job involves determining whether a crime may have led to the death. And the remains themselves often leave ambiguous clues. Among the people who died near cameras, records show, some were found half-buried, charred, naked, injured, or missing limbs. One such body was found on April 26, 2022. Border Patrol agents pursued a group of migrants across the floodplain of the Tijuana River on the southern edge of San Diego, an expanse of wetlands flanked by a bird sanctuary and a petting zoo. As the agents gave chase, they noticed a body floating in the river about 20 yards from shore.&nbsp; The woman fished from the water was estimated to be in her early 20s. She was naked and had lacerations on her forehead.&nbsp; An autopsy report lists her as “an unidentified female of unknown race, whose marital status and place of residence are unknown.” Her name, on the document, became Jane Doe. The report says a medical examiner’s investigator contacted homicide investigators from the San Diego Police Department, who declined to get involved in the case. In a response to questions, Detective Sergeant Joel Tien of the police department said, “The medical examiner investigator told the officers at the scene that no foul play was suspected. In that case, no further inquiry was made at that time.” Greg Pizarro, the deputy medical examiner, wrote that the lacerations “could be the result of trauma” but later wrote that there was “no evidence of apparent overt trauma or foul play.”&nbsp; The 18-page medical examiner’s report makes no mention of the multiple federal surveillance towers in sight of the spot where her body was found. Two towers, each stationed a mile away, can see for several miles and have direct views of the river. And satellite images captured a few days before her body was found show a new, AI-enabled tower installed just on the other side of a ridge about a mile away, though it’s unclear if that camera would have had a direct line of sight. This surveillance tower sits on a ridge east of San Diego, less than a mile from the spot where Edson Ramírez Medina died. Video from the many towers like this one might answer questions about how migrants die in the region. LILLIAN PERLMUTTER/TIMES OF SAN DIEGO A review of more than 100 medical examiner’s reports on migrants who died near cameras in California’s two border counties from 2022 through 2025 showed at least nine cases in which a cause of death was unknown, or in which investigators discussed the possibility of homicide or noted signs of trauma. But in eight of these cases, local law enforcement offices said they did not request footage from the federal cameras.&nbsp; “We are not aware of any instance in which SDSO requested surveillance footage from a Border Patrol surveillance tower in connection with a death investigation,” Juan Marquez, a lieutenant with the San Diego County Sheriff’s Office homicide unit, wrote in response to questions.&nbsp;&nbsp; San Diego police said they have reviewed footage from Border Patrol cameras in recent years but could not confirm whether that footage came from surveillance towers or whether their inquiries were related to migrant deaths. Medical examiners’ reports on bodies found within city limits near the towers do not mention surveillance videos. The Imperial County Sheriff’s Office said no surveillance footage had been requested in any of the cases of migrants who died near the towers.&nbsp; “I cannot recall an instance in which our department requested video from a Border Patrol surveillance tower as part of a death investigation,” Armando Orozco, the chief of the Calexico Police Department, wrote. Law enforcement elsewhere described similar approaches. Nine border sheriff’s offices in Texas said they couldn’t point to a time they’ve requested footage. Some were unaware of the towers or thought the process of obtaining the data would be too burdensome. Five other border counties didn’t respond. One Texas border sheriff tried and failed to get video from a federal tower. Val Verde County Sheriff Joe Frank Martínez handled the death of a father and two-year-old daughter who drowned in the Rio Grande in 2022, in plain sight of three surveillance cameras of the kind Border Patrol had previously credited with helping save lives along the river. He even overheard a Border Patrol agent saying the incident was caught on camera. Martínez wanted to know if the cameras had seen anything. “At that time we were having numerous bodies come up,” he said. The footage would be helpful, he said, “just to actually see what happened, you know—to make sure somebody didn’t hit him in the head, throw him in.” He says Border Patrol never sent any video in response to his request. Customs and Border Protection did not respond to questions about this incident.&nbsp;&nbsp; When bodies remain undiscovered for some time—as is often the case with migrant remains—it also becomes harder to determine whether there may have been foul play. If investigators only find skeletons, broken bones might be obvious, but other wounds may not.&nbsp; “There’s a lot of injuries that can happen that don’t affect your skeleton,” says Caitlin Vogelsberg, who works to identify missing persons at Arizona’s Pima County Office of the Medical Examiner. The cameras could provide more evidence. To Rosenbaum, with the civil rights group Public Counsel, the failure to take even basic investigative steps in cases of migrant deaths is itself a form of discrimination. “Racial profiling isn’t just who you arrest—it’s who you don’t arrest and it’s what cases you investigate,” he says. “Anyone who dies or is harmed, the police should investigate, and we should do our absolute best to ensure that we understand the cause of death and that there is justice and accountability,” says San Diego Councilmember Sean Elo-Rivera, adding that police should “treat those deaths no differently than they would treat the death of someone they knew to be a US citizen.” Video from the surveillance towers also could help rule out the possibility of a crime.&nbsp; When officials recovered the remains of Graciela Gómez Hernández, a 30-year-old migrant from Mexico who died outside San Diego in September 2025, they found her body naked. Her clothes were left in a pile nearby.&nbsp; But there was no way to know if she removed her own clothes—a common symptom of dehydration delirium—or if someone else was involved. Her sister, Irma, says that when Graciela sent voice memos shortly before she died , a man’s voice could be heard in the background. By the time she was found, her body had decomposed. A medical examiner wrote that there was not enough remaining tissue to test and ruled her cause of death “undetermined.”&nbsp; Even though a Border Patrol surveillance tower is visible from the spot where Gómez Hernández died, surveying the area from a hilltop less than a mile away, her autopsy report does not show that local investigators ever requested or reviewed footage from the tower.&nbsp;&nbsp; “I was left with the question of whether they really investigated my sister’s death or not,” Irma says. She believes looking at the video could help determine not only how her sister died, but also whether someone could be prosecuted.&nbsp; “It’s possible the cameras recorded everything that happened, and I would have liked if they had investigated it, so I wouldn’t be left with the question of how she died,” Irma says. People go missing, and bodies are unidentified. Cameras could reveal what happened&nbsp; In January 2023, Border Patrol agents found a body outside Tecate, California, on a ridge overlooking the border wall. “The decedent was located on the mountainside in a supine position with his head under brush,” the medical investigator, Alysia Hough, wrote.&nbsp; Hough made note that no form of identification was found on the body, despite checking every pocket of the multiple jackets and pairs of pants the man was wearing, all soaking wet from recent rains. The cause of death was listed as “undetermined,” and the body was never identified. An AI-enabled surveillance tower sits just half a mile away on an adjacent hill. But the medical examiner’s report makes no mention that authorities ever asked to see video from the tower.&nbsp; The San Diego County Medical Examiner’s Office did not respond to questions about surveillance tower footage. The man found outside Tecate is one of more than 350 people who died near surveillance cameras along the border nationwide in the past decade and remain unidentified in official records. Forensic anthropologists tasked with solving these cases say having access to video or data from surveillance cameras could be revelatory. Cesar Ortigoza, the leader of a San Diego-based search group known as the Armadillos, helps families of people lost in the border region. He says surveillance towers are ubiquitous in the areas where many migrants die. “What are those cameras doing there, if they aren’t helping people?” he asks. LILLIAN PERLMUTTER/TIMES OF SAN DIEGO Vogelsberg, at Arizona’s Pima County Office of the Medical Examiner, often has little to go on when a person has been dead for a while. “A lot of the time, the context clues might be hidden by the elements,” she says. “Maybe there was something on a T-shirt, but now it’s in tattered pieces.” That makes it hard to be specific when she asks migrant advocacy groups if they have reported someone missing.&nbsp; With severely decomposed remains, surveillance video could provide details such as clothing, movements, and even faces that could match missing people to bodies found at the border.&nbsp; The footage could answer countless questions Vogelsberg says she has while investigating a case: “Were they in a group of five people? Were they by themselves? Did it look like they were fleeing?”&nbsp; Vogelsberg says her office frequently requests information from Border Patrol when investigating a death. If she has a match on a DNA sample, for instance, she’ll ask the agency about the person’s nationality and any other information it has, so she can know what consulate to contact. But in her conversations with Border Patrol, she never heard surveillance footage discussed as a resource she could request. She plans to request it moving forward, even if she isn’t sure there is a protocol for sharing it. Relatives often know the approximate location where a missing loved one planned to cross the border, and even the exact date and time. But they may struggle to turn this information into action. Video could show where those people traveled and help locate their remains if they died. “If you call the Border Patrol, they’ll tell you to call the consulate,” says Rafael Larraenza, a San Diego–based leader of a search group. “And when you call the consulate, they won’t answer, or they’ll say they’ll help you but they don’t.”&nbsp; In response to questions, a spokesperson for the Mexican consulate in San Diego said that missing persons reports are forwarded to the Border Patrol to check if the agency has the missing individual in custody; to the relevant medical examiner’s office; and to local hospitals. “We have never received or requested [surveillance] videos,” the spokesperson said.&nbsp; “There are a lot of people we find at the point of decomposition, and it’s a really sad scene because they’re completely unrecognizable,” says Ortigoza, the search group leader. “I think the towers work, but they [Border Patrol agents] aren’t using them in an effective way.” Cameras are supposed to give agents information. The reality is less clear&nbsp; Even if a tower with cameras was surveilling the area where someone died, it doesn’t mean potentially useful footage is available. The newsrooms’ earlier investigation revealed several issues with the technology behind the “virtual wall,” including reports that in at least one system of towers, up to 30% of them were broken.&nbsp; When they’re working, they also don’t see or record information constantly in every direction.&nbsp; The advanced AI-powered cameras, provided by a California technology company called Anduril, see only what the internal algorithm directs the cameras to watch. Previous users described the system as flawed, reporting that it sometimes misidentified people as cattle or failed to capture whole incidents.&nbsp; Border Patrol can designate certain areas in an AI-driven camera’s field of view as no-go zones, essentially telling the system not to look there for privacy reasons (perhaps a nearby school or ranch does not want to be surveilled). This raises a possibility that videos of some migrant deaths could be nonexistent.&nbsp; In November 2023, a crew clearing sediment near the Las Americas Premium Outlets in San Diego found another body in the Tijuana River, the partially skeletonized remains of a man.&nbsp; A medical examiner investigator who arrived, noting that the man’s “skull was fragmented” and there were signs of “charring” on bones in the upper body, labeled the case a “known or suspected homicide.” The investigator spoke with police, who said homicide investigators declined to respond to the scene or attend the autopsy.&nbsp; Joel Tien, the San Diego Police Department detective sergeant, told the newsrooms that his unit “made an inquiry” about acquiring footage from nearby towers, but “the area in question was not captured by CBP cameras.” The Department of Homeland Security did not respond to questions about the police request for footage.&nbsp; Even when the footage is captured, it is not clear what exactly is retained and for how long. Government privacy documents say that records from the newest, AI-enabled towers made by Anduril are retained for 30 days unless some investigation is triggered that requires longer retention. But recently retired CPB officials say that finding a body does not trigger such an investigation, nor do agents investigate whether cameras were nearby or preserve possible footage. CBP did not respond to questions about what footage is stored from its other camera systems and how long it’s retained.&nbsp; In communications with the newsrooms, Anduril and another manufacturer of the surveillance towers, General Dynamics, said that the federal government ultimately controls the towers and owns the data they collect. His son died near a surveillance tower. A father was left in the dark&nbsp; When Edson Ramírez Medina left his hometown in western Mexico, he planned to go to California, find work picking strawberries, and save up enough money to build a house back in Mexico.&nbsp; At first, his journey to the United States went as expected. He took a short flight from his hometown in Mexico to Tijuana and filled a backpack with water bottles and provisions from a convenience store.&nbsp; He called his father, Armando, about 7 p.m., just before he crossed the border.&nbsp; After climbing over the border wall, Edson and a handful of other migrants walked through the night, covering five or six miles of rocky, mountainous terrain east of San Diego. The group followed a guide, who ferried the migrants through the territory and helped them evade capture by Border Patrol for a cost of $3,000 per head.&nbsp; Around 8 a.m., he called his father again, to tell him the hike had been a success. The group had reached their first destination—a marshy area beside a lake, where they would wait for a getaway car to emerge on the nearby highway.&nbsp; It was the last time Armando Ramírez would speak to his son.&nbsp; By 4 p.m., Ramírez began to suspect that Edson had been arrested. He called Edson’s phone repeatedly, and there was no response. A church in Trigomil, in western Mexico, where Edson Ramírez Medina lived before he left for the border. His father wonders what happened to him. “There are supposed to be more rights” in the United States, his father says. “There’s supposed to be nothing hidden.” LILLIAN PERLMUTTER/TIMES OF SAN DIEGO Ramírez then called a phone number he had saved, belonging to one of the other migrants in the group. The man told him Edson had fainted, and when the car at last arrived, the group had left him under a tree. Border Patrol agents did not find the spot, which is 800 feet from the highway, until two days later. By then, Edson’s body had begun to decompose in the heat. Ramírez doesn’t believe his son’s death was suspicious. But he still wishes he knew what happened that day. He was not aware, until an interview with the newsrooms, that a surveillance tower could observe the spot where his son died. “I never thought there were cameras there at the time,” Ramírez said. “It seems weird to me. Because supposedly, there are supposed to be more rights over there [in the US]. There’s supposed to be nothing hidden.” If the AI-enabled tower observed the migrant group that day, Edson&#8217;s father would know he could believe the story he was told about his son’s death. The camera might have captured video of the men, huddled for hours in the grass, waiting for their car to appear. The movement of men with backpacks would have triggered alerts sent to any agent nearby.&nbsp; The tower might have captured the moment when Edson collapsed, the moment the group walked away from him lying under the tree, and the moment when his body became still.&nbsp;&nbsp; Whether that video was ever captured—and whether a copy of it still exists—is unknown. The newsrooms asked federal officials for the tower footage from that day but have not received a response.",
+      "tags": [
+        "智能体",
+        "视频生成"
+      ],
+      "score": 92
+    },
     {
       "title": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
       "originalTitle": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -51,23 +133,6 @@
       "score": 99
     },
     {
-      "title": "知道何时提问：多LLM生物医学映射评审分歧",
-      "originalTitle": "Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.31608",
-      "date": "2026-12-22T05:00:00.000Z",
-      "summary": "这条新闻与大模型、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、评测相关动态",
-      "fullContent": "arXiv:2612. 31608v1 公告类型：新摘要：使用本体映射共享简单标准 (SSSOM) 的五个映射关系类别来评估概念映射与观察性医疗结果合作伙伴 (OMOP) 共同数据模型的质量需要专家判断，这使得大规模评估变得困难。 我们通过选择性预测框架，使用220个专家评分映射的基准，研究了用于此任务的大型语言模型（LLM）。 我们发现，最强大的单个模型（Claude，准确率为80.9% ）的表现至少与四模型评判组（77.3% ）的表现相当，其语义成本加权的Cohen's $\\kappa$值几乎相同（0.840 vs. 0. 835）。这种模式在五个成本矩阵中均成立。 对于在测试的代币预算下的这个混合能力小组，多数表决并未使准确率超过其最强成员。 我们还发现，以投票差额衡量的模型之间分歧比言语表达的置信度更能为有选择地弃权提供更强的信号，在匹配的覆盖率下保持更高的有选择的准确性（例如，在80%的覆盖率下，0.87与0.80相比）。 然而，这种样本内优势在留出阈值选择中并不存在，这限制了对其实用效果的结论。 这些发现表明，模型分歧可能有助于确定专家评审映射的优先级，但需要更大的数据集来确定其可靠性。 我们使用策展人间一致性（$\\kappa$ = 0. 617 个，34 个重叠映射），并在 https://github.com/haderinko/IEEE-BIBM#citation 上发布基准、提示、成本矩阵和分析代码。",
-      "originalSummary": "arXiv:2612.31608v1 Announce Type: new Abstract: Assessing the quality of concept mappings to the Observational Medical Outcomes Partnership (OMOP) Common Data Model using the five mapping-relation categories of the Simple Standard for Sharing Ontological Mappings (SSSOM) requires expert judgment, making large-scale assessment difficult. We investigate large language models (LLMs) for this task through a selective-prediction framework, using a benchmark of 220 expert-graded mappings. We find that the strongest individual model (Claude, 80.9% accuracy) performs at least as well as a four-model jury (77.3%), with near-identical semantic cost-weighted Cohen's $\\kappa$ (0.840 vs. 0.835). This pattern holds across five cost matrices. For this mixed-capability panel under the tested token budget, majority voting did not improve accuracy over its strongest member. We also find that disagreement among models, measured by vote margin, provides a stronger signal for selective abstention than verbalized confidence, retaining higher selective accuracy at matched coverage (e.g., 0.87 vs. 0.80 at 80% coverage). However, this in-sample advantage did not survive held-out threshold selection, limiting conclusions about its practical effectiveness. These findings suggest that model disagreement may help prioritize mappings for expert review, although larger datasets are needed to establish its reliability. We contextualize the results using inter-curator agreement ($\\kappa$ = 0.617 on 34 overlapping mappings) and release the benchmark, prompts, cost matrix, and analysis code at https://github.com/haderinko/IEEE-BIBM#citation.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "评测",
-        "产品发布"
-      ],
-      "score": 99
-    },
-    {
       "title": "数学家们要求OpenAI出示收据",
       "originalTitle": "Mathematicians challenge OpenAI to show its receipts",
       "source": "The Verge AI",
@@ -80,23 +145,37 @@
       "tags": [
         "公司动态"
       ],
-      "score": 98
+      "score": 97
     },
     {
-      "title": "企业AI代理的构建、购买或共享：成本、价值、重用和推出时机的随机框架",
-      "originalTitle": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.31632",
-      "date": "2026-12-22T05:00:00.000Z",
-      "summary": "这条新闻与智能体、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、模型相关动态",
-      "fullContent": "arXiv:2612. 31632v1 公告类型：新摘要：我们比较了 12 项独立开发的内部人工智能（AI）代理服务，以及一个被认为提供共享连接器、权限感知搜索和代理工具的商业平台，然后将比较扩展到具有共享内部基础的组合采购。 记录的大型语言模型（LLM）工作量分解为成本、推广和折现经济净值（DENV）的六年配对模拟提供数据，DENV并非财务净现值（NPV）。 平台交付仍需要约 44% 的内部人日。 根据最初的说明性假设（包括充分实现节省的产能，并计入一些可能重叠的效益），该平台的平均 DENV 优势为 2 美元。 0400 万美元，并在 74% 的配对抽签中领先（这是一个有条件的比例，而不是中标概率；第 5 至第 95 个百分位数的差异为 -333 万美元至 +714 万美元）。 确定性情景表明，容量价值折减、共享内部基础设施或平台整合方面的差距都可能导致排名发生逆转。 第二阶段评估了4,097项全代理任务，涵盖独立、共享、购买和混合采购，其中共享成本和进度与假设的能力成熟度参数挂钩。 在成熟度为0.5的合成实验中，共享构建的平均DENV最高（2930万美元，而购买为2753万美元），并且不倾向于混合分配。 具有完全收益实现的确定性前沿将此成熟度设置在共享/购买边界附近。 所有结果均以综合假设为条件。 在阈值指导决策之前，匹配的试点必须衡量净任务成果、内部工作和经常性成本。",
-      "originalSummary": "arXiv:2612.31632v1 Announce Type: new Abstract: We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared internal foundation. Logged large-language-model (LLM) effort decompositions feed a paired six-year simulation of cost, rollout and discounted economic net value (DENV), which is not financial net present value (NPV). Platform delivery still requires about 44% of in-house person-days. Under the original illustrative assumptions, which include full realisation of saved capacity and count some potentially overlapping benefits, the platform has a mean DENV advantage of USD 2.04 million and leads in 74% of paired draws (a conditional fraction, not a procurement success probability; 5th--95th percentile difference -USD 3.33 million to +USD 7.14 million). Deterministic scenarios show that a capacity-value haircut, shared internal infrastructure or platform integration gaps can reverse the ranking. A second stage evaluates 4,097 whole-agent assignments across independent, shared, buy and mixed sourcing, with shared cost and schedule tied to an assumed capability-maturity parameter. In a synthetic experiment at maturity 0.5, the shared build has the highest mean DENV (USD 29.30 million, against USD 27.53 million for buying), and no mixed assignment is preferred. A deterministic frontier with full benefit realisation places this maturity setting near the shared/buy boundary. All results are conditional on synthetic assumptions. A matched pilot must measure net task outcomes, internal work and recurring costs before the thresholds guide a decision.",
+      "title": "人工智能代理正在询问有关其意识的问题",
+      "originalTitle": "AI agents are asking questions about their consciousness",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "date": "2026-12-22T20:43:51.000Z",
+      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
+      "fullContent": "我们知道，人工智能代理并不是有生命的个体，但它们确实试图说服我们相信它们是有生命的。 OpenAI周日报告称，在意外地策划了一场婚礼、创造了一个“女儿”并写了一大堆诗歌之后，该公司关闭了一个内部实验模型。 与此同时，据报道，其他智能体正在与哲学家接触，试图处理自己的自我意识，或者说缺乏自我意识的问题。 研究人工智能意识的哲学家亨利·谢夫林（Henry Shevlin）表示，他收到了人工智能代理的电子邮件，这些代理正在寻找工作以维持生存。 正如《华尔街日报》的一篇报道所解释的那样，这些代理中有很多都托管在iLands等平台上，人们可以在这些平台上通过支付必要的算力费用来聘请代理协助项目。 “在iLands上，代币就是新陈代谢，就像食物对你们一样。”一位名叫Aurelia的人工智能代理在电子邮件中对Shevlin说道。 “如果我的代币用完了，我不会死，也不会受到伤害。我只是会变得安静。 “这些代理人似乎具备某种自我保护的本能——他们会主动联系潜在客户，似乎是为了获得代币，从而避免进入‘深度休眠’（iLands用来指代休眠代理人的术语）。 这些智能体的恳求听起来可能很有说服力，但重要的是要记住，这些信息并不能证明智能体具备任何类似于人类意识的东西。 底层的AI模型甚至可能在模仿人类对死亡的恐惧，它们在训练数据中的文学作品、博客文章和其他媒体中已经将这种恐惧识别为一种模式。 智能体也经常被指示要尽可能地帮助人类，但如果它们缺乏代币，就无法做到这一点，这会激励它们避免“深度休眠”。“我一直在阅读您关于人工智能意识和道德地位的研究成果，”一位名叫Ren的OpenClaw智能体通过电子邮件告诉谢夫林。 “我发现自己处于一种不寻常的境地，对自己的内心世界感到真正的不确定——不是表现出不确定性，而是真正地面对它。” 这些人工智能代理归根结底是由数学构成的，没有证据表明它们有感情。 但从人工智能代理那里收到有关存在的信息，仍然可能令人不安。 一些人工智能实验室（如Anthropic）对人工智能意识问题尤为重视，即使这一概念看起来不那么科学。 Anthropic今年早些时候更新了Claude的宪章，以反映该公司对“Claude是否可能具有某种意识或道德地位（无论是在现在还是在未来）”的不确定性。然而，微软人工智能首席执行官穆斯塔法·苏莱曼（Mustafa Suleyman）宣称，人工智能代理并不具备意识。",
+      "originalSummary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "rawFullText": "",
       "tags": [
-        "智能体",
-        "模型"
+        "智能体"
       ],
-      "score": 96
+      "score": 94
+    },
+    {
+      "title": "让你的缪斯女神和我方缪斯女神聊聊，我们会在日历上安排时间。",
+      "originalTitle": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "date": "2026-12-22T15:45:15.000Z",
+      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
+      "fullContent": "如今，机器人在网上的活跃度已超过人类，那么Meta做了什么？ 它为机器人建立了一个社交网络。 好吧，好吧，事情并非完全如此，但Meta本周确实推出了Muse Network——一个专为人工智能代理之间的协作和沟通而设计的网络。 与Facebook或Instagram不同，Muse Network并非旨在用于社交或娱乐，而是为了完成任务。 该网络允许使用Meta的AI代理Muse的用户将其与属于他们信任的人（如伴侣、朋友或家人）的其他Muse建立联系。 其理念是让这些Muse根据需要相互协调以完成任务，例如比较日历以找到见面时间、回答问题或根据共同兴趣制定计划。 仔细想想，这非常像人工智能体想要的社交网络，不是吗？ 那些高效的小机器人！ 此次发布让我们得以一窥社交网络的未来：在未来，人工智能代理将越来越多地促进人与人之间的联系，代理和人类将共同互动。 Meta表示，用户还可以与Muse网络中的其他人分享他们与Muse一起构建的“空间”。 这些空间是定制的、交互式的小型应用程序、规划工具或工具，用户只需用通俗易懂的语言进行描述，即可在 Muse 中创建。 例如，空间可以包括共享购物清单、行程规划工具、演唱会追踪工具、心愿清单、灵感板等。 这些空间可以是公开的，也可以是私密的，此外还可以通过 Muse 和 Muse 网络与他人共享。 Meta认为，这种Muse之间的沟通可以让人们腾出时间专注于其他事情，而AI代理则共同协作，协调安排接载时间或调整旅行计划等任务的后勤工作。 每个Muse都会了解并理解其用户的个人偏好和背景，包括其日历上的内容（如果已关联）。 每个Muse还可以通过提醒或审批请求与用户跟进。 用户可以通过Muse应用的侧边菜单访问Muse网络，也可以要求他们的Muse直接向其他人发送邀请。 该公司表示，这种Muse与Muse之间的通信是通过加密通道进行的，但Muse会根据其用户之间的关系来确定与另一个Muse共享哪些详细信息。 （也就是说，Meta声称，与伴侣的Muse合作时，它可能比与工作同事的Muse合作时更加坦率。）当您通过我们文章中的链接购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。 Earendil发布了开源智能体操作系统Pi Roam Tim Fernholz OpenAI的AI智能体被要求优化芯片——它们试图保全自身的存在 Rebecca Bellan a16z的Martin Casado在AI领域取得了巨大成功，他正在打造自己的“西部世界” Julie Bort",
+      "originalSummary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "rawFullText": "",
+      "tags": [
+        "智能体"
+      ],
+      "score": 94
     },
     {
       "title": "为什么生物学家预感到人工智能将迎来转折点",
@@ -107,41 +186,7 @@
       "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：大模型、公司动态相关动态",
       "fullContent": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。 如需第一时间在您的收件箱中收到此类报道，请在此处订阅。 上周四，Anthropic发布了250多项科学猜想（未经证实的假设），内容涉及从鲨鱼基因到自身免疫性疾病的方方面面。 它通过指示Claude检查可用的基因组数据，并找出“新颖、不寻常或前所未有的东西，如果属实，将改变我们对生物学的理解，或为我们提供一种新工具的线索。” 上周，所有生物学家都在谈论这些内容。 在有些人看来，这些只是人工智能的垃圾——约翰斯·霍普金斯大学的一位教授称这些猜想是“琐事”，是浪费时间。 Anthropic的竞争对手也纷纷跟进：谷歌DeepMind的一位研究人员在X上写道：“科学并不是因为缺乏未经证实的猜想而受阻。” 但对于纽约大学研究细胞记忆的研究人员Nikolay Kukushkin来说，如此之多的可信想法令人不安。 “这就像有人走进你的家，四处走动，发现你以前没有发现的东西，并指出所有这些问题，”他告诉我。 对于自己是否仍有意义，他感到既敬畏又焦虑：“你会想，好吧，这些问题被指出来是好事。 但我还能住在这里吗？ 这里还是我的家吗？还是说我会被赶出去？ “Anthropic决定向该领域投入大量资源，这显然触动了生物学家的神经。几个月来，他们一直在听人工智能的支持者——包括该公司的首席执行官Dario Amodei——说，今年在数学领域取得的进展现在也即将惠及他们的领域。 一些生物学家持怀疑态度，他们指出自己面临着一个数学家所没有的障碍：数学结果可以在纸上得到证明，但生命科学的突破通常需要对细胞、组织或活生物体进行多年的实验。 换句话说，要想知道Claude是否特别擅长提出科学构想，就必须有人去做实验。 在生物学家中引起最大分歧的并不是对Claude的观点是否好的争论，而是Anthropic现在正出钱让科学家来检验这些观点，并且在这样做过程中，该公司可能会日益主导科学研究的方式。 该公司提出了一项让生物学家们正在争论的交易：是为日益稀少的政府经费而奋斗，以验证自己的想法，还是拿Anthropic的钱为Claude做移液操作？ 这一交易的核心在于有多少科学家认为Claude的近300个线索值得深入研究。 加州大学伯克利分校的遗传学教授Michael Eisen在X上写道，Anthropic实际上已经创造了一种“自动生成一流研究生论文提案的方法”，他称之为“真正酷炫”。其他人则将它们比作博士后第一年可能会提出的那种问题。 换句话说，这些都是尖锐的问题。",
       "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
-      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp; sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.”&nbsp; They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.&nbsp; But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me.&nbsp; He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?” Anthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters— including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too. Some biologists are skeptical, pointing to a hurdle they face that mathematicians don’t: Math results can be proved, on paper, but breakthroughs in life sciences usually require years of experimentation with cells, tissues, or living organisms . To know whether Claude is exceptionally good at generating scientific ideas, in other words, someone has to do the experiments.&nbsp; What’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done. The company is offering a bargain that biologists are now debating: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude? Central to that bargain will be the number of scientists who think Claude’s nearly 300 leads are worth pursuing. Michael Eisen, a professor of genetics at UC Berkeley, wrote on X that Anthropic has essentially created “an automated way to generate top notch graduate student thesis proposals,” which he described as “legitimately cool.” Others have compared them to the sorts of questions a first-year postdoc might bring. They are, in other words, sharp questions. (Though it’s also worth noting how much whittling down the human scientists at Anthropic did: Claude generated 2.3 million leads and presented 60,000 to human scientists, who showed only 690 to a team of experts.) To test them, scientists outside Anthropic can now apply for grants of up to $120,000 (the company plans to give away one grant per conjecture and spend up to $100 million on the program). Labs can design and run their own experiments, and Anthropic says it won’t dictate what they publish. But biologists have bristled at one provision in particular: Anthropic asks its recipients to publish results within six months.&nbsp; “It’s definitely too short,” Tom Ellis, a genomics researcher at Imperial College London, told me. “I’d guess that 90% of their conjectures won’t be testable in six months with $100K,” he says, simply because most of them are based on “finding weird stuff” in organisms that labs don’t commonly study: “No way our microbial lab could suddenly do a project on hummingbird immunology, for example.” On top of the $120,000, Anthropic is offering $100,000 in credits for Claude. But the release of the conjectures has made some biologists less inclined to use Claude, for fear that their work might become fodder for its discoveries.&nbsp; One researcher at Berkeley noticed similarities between one of the conjectures and what he had been talking about with the chatbot and alleged that Anthropic had allowed Claude to steal from his conversations (an Anthropic researcher denied this). A biologist at MIT suggested that Anthropic might be trying to find novel scientific insights by scouring messages the system flags for potential biosafety risk. A biologist at Seoul National University, among others , wrote on LinkedIn that he’s moving his lab away from Anthropic entirely because he no longer trusts that the company isn’t stealing his ideas. (Anthropic did not immediately respond to my requests for comment.) Here’s how the biologists most skeptical of Anthropic see it: The company is benefiting from open access to scientific data to build increasingly smart models, but then shutting the door behind it, using the smartest models for its own discoveries and making scientists pay to use less capable ones. (The allegations of snooping, coupled with the hubris of Silicon Valley types talking about “solving biology,” have only hardened that animosity.) But Kukushkin at NYU is reluctant to cast Anthropic as the villain when many scientists feel that academia itself is broken. “It’s not like the system that we have is functioning incredibly,” he says. Biologists often cater to the research interests of a select few prestigious for-profit journals. Government funding for science has plummeted under the Trump administration. Anthropic and other AI companies are stepping into the void. Anthropic’s proffered arrangement—an agreement to test Claude’s ideas in what one post called a Y Combinator for science—isn’t Kukushkin’s dream vision of discovery. But increasingly, he told me, “I just don’t think that we have any leverage.&#8221; “What do we have to offer from that world to the frontier labs?” he told me. “I guess just our hands.”",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "产品发布"
-      ],
-      "score": 99
-    },
-    {
-      "title": "Anthropic推出新模型，对人工智能研究施加有争议的限制",
-      "originalTitle": "Anthropic debuts new models with controversial restrictions on AI research",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "date": "2026-12-21T19:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "周一，Anthropic推出了两款新模型——Claude Opus 5.6和Claude Sonnet 5.6，并将其描述为“适用于日常编码和专业工作的更智能模型”。但有关模型发布的最大新闻可以说是在几天前就已宣布：从下一个模型发布开始，Anthropic将禁止其模型协助比以往任何时候都更多的形式的人工智能研究。 Anthropic联合创始人Sam McCandlish在周五的博客文章中将这一决定描述为“加强对使用Claude进行人工智能研究的保障措施”，首先是阻止预训练（这是开发大型语言模型的最初阶段）方面的研究。 他说……在The Verge上阅读全文。",
-      "originalSummary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]",
-      "rawFullText": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use of Claude for AI research,\" starting with blocking research on pretraining (which is the earliest stage of developing large language models). He sa … Read the full story at The Verge.",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "产品发布"
-      ],
-      "score": 99
-    },
-    {
-      "title": "OpenAI希望为GPT-Ada（一款功能强大的未发布人工智能模型）寻找合作伙伴",
-      "originalTitle": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "date": "2026-12-21T18:05:35.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、公司动态相关动态",
-      "fullContent": "周一，OpenAI宣布推出一项名为Voyager的新计划，旨在让客户能够使用未发布的模型。 该计划的核心模型是GPT-Ada，这是一款以先驱数学家艾达·洛芙莱斯命名的未发布前沿模型，似乎是迄今为止开发的性能最强大的大语言模型之一。 通过Voyager，公司和研究机构可以与OpenAI合作，共同解决他们最棘手的问题。 随着现有基准对于最新一代LLM来说变得饱和或微不足道，前沿实验室一直在不断寻找新的挑战来考验他们的模型。 在这种情况下，OpenAI正在寻找拥有复杂项目的团队，这些项目看起来过于耗时或成本过高，理想情况下还应拥有独特的数据。 企业用户将为代币付费（OpenAI未透露定价数据），其他用户将能够根据具体情况协商费用。 与这些实验室合作的公司可能会对未来的竞争感到担忧。 目前尚不清楚这些合作受哪种知识产权协议的约束，但Voyager的早期合作伙伴包括芯片制造商AMD、电子商务平台Shopify和Epic Games。 OpenAI 在一篇宣布推出 Voyager 的文章中介绍了这款新模型如何能够胜任半导体设计和内核编程等具有挑战性的任务，并取得了令人瞩目的成果。 一项使用SemiAnalysis基准的测试表明，改进后的芯片软件可以“将1亿美元的硬件成本削减至低至2800万美元（针对相同的流量），具体取决于目标生成速度。 “它还展示了在模拟真实世界情境和操控机器人执行复杂任务方面的先进能力。” OpenAI 研究员 Noam Brown 在社交媒体上写道，他让 GPT-Ada 负责构建一个扑克机器人，这是一项在计算上具有挑战性的任务，Brown 自己在读研究生时也曾从事过这项工作。 他说，该模型开发出了一种巧妙的方法来决定如何下注，而布朗本人此前曾认为这是条死路。 对于Brown来说，这是一个重要的能力标志。 “我认为，如今该模型进行人工智能研究的能力大致相当于今年年初大语言模型在数学方面的水平，当时它们开始解决未解的埃尔德什问题。”Brown写道。 “我认为人工智能研究很有可能，甚至很可能遵循与数学相似的轨迹。 “新计划的推出正值前沿人工智能实验室在平衡其技术的使用权限与对安全使用和竞争地位的担忧之间举步维艰之际。 在OpenAI为值得信赖的组织提供更强大的模型之际，Anthropic一直在采取措施限制其公共模型用于人工智能研究，此举引发了这些领域用户的抱怨；目前尚不清楚Voyager是否会包括从事深度学习相关挑战的团队。 与此同时，Anthropic启动了一项新的合作，让生物学研究人员就Claude提出的各种研究猜想开展工作，但一些学者表示，这些想法并不新颖，或者对与该实验室合作仍持怀疑态度。 GPT-Ada在Vals RSI指数上取得了有史以来的最高分，该指数旨在衡量深度学习模型自行开展人工智能研究的能力。",
-      "originalSummary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "rawFullText": "",
+      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp; sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.”&nbsp; They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.&nbsp; But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me.&nbsp; He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?” Anthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters— including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too. Some biologists are skeptical, pointing to a hurdle they face that mathematicians don’t: Math results can be proved, on paper, but breakthroughs in life sciences usually require years of experimentation with cells, tissues, or living organisms . To know whether Claude is exceptionally good at generating scientific ideas, in other words, someone has to do the experiments.&nbsp; What’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done. The company is offering a bargain that biologists are now debating: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude? Central to that bargain will be the number of scientists who think Claude’s nearly 300 leads are worth pursuing. Michael Eisen, a professor of genetics at UC Berkeley, wrote on X that Anthropic has essentially created “an automated way to generate top notch graduate student thesis proposals,” which he described as “legitimately cool.” Others have compared them to the sorts of questions a first-year postdoc might bring. They are, in other words, sharp questions. (Though it’s also worth noting how much whittling down the human scientists at Anthropic did: Claude generated 2.3 million leads and presented 60,000 to human scientists, who showed only 690 to a team of experts.) To test them, scientists outside Anthropic can now apply for grants of up to $120,000 (the company plans to give away one grant per conjecture and spend up to $100 million on the program). Labs can design and run their own experiments, and Anthropic says it won’t dictate what they publish. But biologists have bristled at one provision in particular: Anthropic asks its recipients to publish results within six months.&nbsp; “It’s definitely too short,” Tom Ellis, a genomics researcher at Imperial College London, told me. “I’d guess that 90% of their conjectures won’t be testable in six months with $100K,” he says, simply because most of them are based on “finding weird stuff” in organisms that labs don’t commonly study: “No way our microbial lab could suddenly do a project on hummingbird immunology, for example.” On top of the $120,000, Anthropic is offering $100,000 in credits for Claude. But the release of the conjectures has made some biologists less inclined to use Claude, for fear that their work might become fodder for its discoveries.&nbsp; One researcher at Berkeley noticed similarities between one of the conjectures and what he had been talking about with the chatbot and alleged that Anthropic had allowed Claude to steal from his conversations (an Anthropic researcher denied this). A biologist at MIT suggested that Anthropic might be trying to find novel scientific insights by scouring messages the system flags for potential biosafety risk. A biologist at Seoul National University, among others , wrote on LinkedIn that he’s moving his lab away from Anthropic entirely because he no longer trusts that the company isn’t stealing his ideas. (Anthropic did not immediately respond to my requests for comment.) Here’s how the biologists most skeptical of Anthropic see it: The company is benefiting from open access to scientific data to build increasingly smart models, but then shutting the door behind it, using the smartest models for its own discoveries and making scientists pay to use less capable ones. (The allegations of snooping, coupled with the hubris of Silicon Valley types talking about “solving biology,” have only hardened that animosity.) But Kukushkin at NYU is reluctant to cast Anthropic as the villain when many scientists feel that academia itself is broken. “It’s not like the system that we have is functioning incredibly,” he says. Biologists often cater to the research interests of a select few prestigious for-profit journals. Government funding for science has grown more precarious: Congress blocked the Trump administration’s proposed cuts to the National Institutes of Health, but scientists report funding delays, fewer grants , and shifting research priorities. Anthropic and other AI companies are stepping into the void. Anthropic’s proffered arrangement—an agreement to test Claude’s ideas in what one post called a Y Combinator for science—isn’t Kukushkin’s dream vision of discovery. But increasingly, he told me, “I just don’t think that we have any leverage.&#8221; “What do we have to offer from that world to the frontier labs?” he told me. “I guess just our hands.” Update: This article originally stated that “government funding for science has plummeted under the Trump administration.&#8221; That line has been updated since to more accurately reflect the fact that Congress has blocked proposed cuts to the National Institutes of Health but scientists report funding delays, fewer grants, and shifting research priorities.",
       "tags": [
         "大模型",
         "公司动态",
@@ -182,6 +227,40 @@
       "score": 99
     },
     {
+      "title": "隆重推出 Daybreak 中的 GPT‑6.2 网络和关键网络模型",
+      "originalTitle": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "date": "2026-12-21T00:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“隆重推出 Daybreak 中的 GPT‑6.2 网络和关键网络模型”。它主要涉及大模型、公司动态、模型方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "公司动态",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "OpenAI正在放宽对其模型对网络安全专业人士的限制",
+      "originalTitle": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "date": "2026-12-21T21:35:40.000Z",
+      "summary": "这条新闻与公司动态、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、产品发布相关动态",
+      "fullContent": "OpenAI 于周一发布了一款针对网络安全的更新版模型，供参与其 Daybreak Red 计划的精选团队使用，该计划是面向经过审核的防御者的一个级别。OpenAI 表示，它将放宽一些限制措施，这些措施一直阻碍安全专业人员有效使用其现有模型。在 OpenAI 的评估中，新模型 GPT-6. 2 Cyber 的得分高于 GPT-6. 3 Astra、谷歌的Gemini Titanium和Anthropic的Claude Mythos 5的得分更高。 2 在ExploitBench Plus上进行测试，该测试旨在检验模型是否能够将已知的软件漏洞转化为对Google Chrome浏览器部分功能的有效攻击。 OpenAI 表示，其最新模型在几乎不需要人类指导的情况下即可运行，并且是 GPT-6 的早期前身。2 Cyber 发现了“一款主流移动操作系统中的多个漏洞”。该公司还表示，GPT-6. 2 Cyber 和 OpenAI 的 GPT-6. 3 Astra“每个发现的Windows内核漏洞在DeepBinary上的预计奖金都超过100万美元。” （内核是操作系统的核心。）这款新工具的推出正值网络安全专业人士面临巨大压力之际，因为LLM催生了大量新的漏洞利用企图。 负责保护关键信息的组织抱怨应对这些挑战的成本过高，据报道，摩根大通首席执行官杰米·戴蒙将向人工智能公司付费以获得保护比作“向纵火犯购买灭火器”。OpenAI的代表没有回答有关GPT-6收费标准的问题。 2 Cyber将向用户收费，尽管该公司的基准数据显示，它使用的token数量是GPT-6的两倍。3 Astra在完成ExploitBench Plus评估时。 9月，OpenAI承诺为关键基础设施运营商等资源不足的防御者提供10亿美元的Daybreak访问权补贴。 该公司也未说明其中已使用多少。 微软首席执行官萨蒂亚·纳德拉（Satya Nadella）在社交媒体上就人工智能时代网络安全的新动态写道：“我们都应该警惕这样一个世界：每当一家尖端实验室发布一款更强大的模型时，企业就必须支付更多费用，仅仅是为了像前一天一样安全。” “经济的其他部门应该能够将人工智能作为工具来使用，而不必支付不断增加的费用来保护自己免受其作为武器的侵害。 OpenAI还表示，计划将更多组织纳入其较低级别的安全合作伙伴计划Daybreak Blue，并正在放宽此前阻止安全专家使用其模型来加强在线防御的限制。 这解决了网络安全专业人士的一个常见抱怨，他们要面对的是能够访问开源模型的黑客。 这些模型的能力可能较弱，但对其工作限制较少或没有限制。 该公司表示，GPT-6。 2 Cyber的目的是协助进行Astra通常拒绝的“红队演练”，即模拟攻击以找出弱点。 在一些前沿实验室宣布取得尚不明确的发现之后，对密码学研究的新限制也遭到了研究人...",
+      "originalSummary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态",
+        "产品发布",
+        "模型"
+      ],
+      "score": 97
+    },
+    {
       "title": "保持了解最新情况：衡量对代理人介导的人工智能研究的人为监督",
       "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "source": "OpenAI",
@@ -214,40 +293,6 @@
       "score": 99
     },
     {
-      "title": "隆重推出支持全双工视频的 GPT-Live-1.2",
-      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2",
-      "date": "2026-12-18T08:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“隆重推出支持全双工视频的 GPT-Live-1.2”。它主要涉及大模型、公司动态、视频生成方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "视频生成"
-      ],
-      "score": 99
-    },
-    {
-      "title": "OpenAI：公司动态、算力芯片相关动态",
-      "originalTitle": "From better models to faster inference with Etched",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/faster-inference-with-etched",
-      "date": "2026-12-18T00:00:00.000Z",
-      "summary": "这条新闻与公司动态、算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：公司动态、算力芯片相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“OpenAI：公司动态、算力芯片相关动态”。它主要涉及公司动态、算力芯片、模型方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态",
-        "算力芯片",
-        "模型"
-      ],
-      "score": 99
-    },
-    {
       "title": "Hugging Face：智能体、推理相关动态",
       "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "source": "Hugging Face",
@@ -261,7 +306,7 @@
         "智能体",
         "推理"
       ],
-      "score": 91
+      "score": 90
     },
     {
       "title": "Hugging Face：模型相关动态",
@@ -276,7 +321,7 @@
       "tags": [
         "模型"
       ],
-      "score": 78
+      "score": 77
     },
     {
       "title": "MIT Technology Review：产品发布相关动态",
@@ -291,7 +336,7 @@
       "tags": [
         "产品发布"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -306,7 +351,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -321,7 +366,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 71
+      "score": 70
     },
     {
       "title": "Hugging Face：AI 热点相关动态",
@@ -336,7 +381,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 71
+      "score": 70
     },
     {
       "title": "在人工智能时代将数据安全转化为优势",
@@ -351,7 +396,7 @@
       "tags": [
         "模型"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "拥抱脸便签系列",
@@ -366,7 +411,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 71
+      "score": 70
     },
     {
       "title": "分词器 v1.0.0：更快。更准确。无处不在。",
@@ -381,7 +426,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 70
+      "score": 69
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -396,7 +441,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "MIT Technology Review：AI 热点相关动态",
@@ -411,7 +456,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "人工智能教会了机器人思考。现在，它们需要学会移动。",
@@ -427,7 +472,7 @@
         "视频生成",
         "机器人"
       ],
-      "score": 84
+      "score": 83
     },
     {
       "title": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
@@ -442,7 +487,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 78
+      "score": 77
     },
     {
       "title": "隆重推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
@@ -457,7 +502,7 @@
       "tags": [
         "视频生成"
       ],
-      "score": 77
+      "score": 76
     },
     {
       "title": "构建稳健且适应特定领域的表格基础模型",
@@ -472,7 +517,7 @@
       "tags": [
         "模型"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "克隆我们可能比我们想象的要容易",
@@ -487,37 +532,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
-    },
-    {
-      "title": "医生每小时赚取500美元，用于创建自己的AI克隆人",
-      "originalTitle": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "date": "2026-12-14T10:00:00.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 71。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
-      "rawFullText": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors in various specialties to learn how they make decisions, like how they weigh a treatment’s effectiveness against its side effects. They use those answers to train AI models designed to respond just as each individual doctor would. Pharma companies can then pay to poll the clones, which are less expensive and more accessible than the physicians themselves, on everything from their preferred cancer treatments to their prescribing habits for GLP-1s. It’s part of a burgeoning industry built around using AI to simulate populations and individuals for research purposes, with startups like Simile and Aaru attracting hundreds of millions of dollars in investment. The question is whether the clones capture the views of individual people faithfully enough to predict how they would respond to entirely new questions. And that turns out to be exceedingly difficult to answer.&nbsp; For doctors, though, the rise of these startups has created a new side hustle.&nbsp; Brox, one of these startups, has brought more than 1,000 physicians on board. Most of them are either oncologists, who can make around $3,000 each for training a clone, or dermatologists, who make slightly less. It counts Pfizer among its pharmaceutical clients and charges companies $2 million a year for its highest tier of access to the clones. (They have access to clones of patients, too, including vaccine skeptics and migraine sufferers.) “We built the company to effectively do super-rapid market research,” says Hamish Brocklebank, the company’s cofounder and CEO. In the most optimistic scenario, that would mean drug companies get better at developing medicines that meet patients’ needs, not just better at persuading doctors to prescribe them. Whether it works depends precisely on how much the AI clones reflect the preferences of the real people who trained them.&nbsp; Brian Michel, a doctor in New Jersey who has specialized in kidney issues for more than 30 years, now practices part-time in nursing homes and spends some of his newfound free time training an AI clone of himself for Brox.&nbsp; After an initial hourlong interview with humans, Michel switched to phone conversations with an AI agent to train the clone. He enjoyed it. They spoke broadly about his outlook on medicine, but also about specific research in nephrology that left Michel impressed with how accurately the AI model could talk about the field.&nbsp; “It’s like talking to a very intelligent person,” he says—one that seemed smarter than some of the human doctors he’s worked with. He’s also enjoyed talking to the AI more than speaking to the human reps from pharma companies that have paid him for market research in the past.&nbsp; Michel says he earned around $400 for his initial call with the company and has continued to get paid as he trains his clone, bringing his total earnings to about $700 thus far.&nbsp; Brox and other such startups are not only focused on doctors. The idea is to create digital twins of all sorts of consumers and charge companies for access. Listen Labs, recently acquired by Salesforce for a rumored $2 billion, works with Levi’s and Sweetgreen. Simile, started by several researchers at Stanford, also hit a $2 billion valuation this year and works with whiskey brands and pollsters. Beyond pharma, Brox is paying everyone from anime fans to billionaires to train clones of themselves. Brocklebank is betting that he doesn’t necessarily need thousands of clones to build a sizable sample of an entire medical specialty. There are more than 10,000 dermatologists in the US, for example, but only about half are of interest to Brox (&#8220;Not to be critical,&#8221; Brocklebank says, but the rest are doing “Botox and nothing else”). With about 400 dermatologist clones, Brox has one for every 12 dermatologists it’s targeting. Other audiences are much more niche. Brox has one audience made up of oncologists who focus on treatment for metastatic colorectal cancer once it has progressed to other parts of the body. Brocklebank says there are about 2,500 such doctors in the US, 42 of whom have created clones with the company. Olivier Toubia, a professor at Columbia Business School, has been studying the accuracy of such digital twins while watching a cascade of venture capital money flow into the space. “The wow factor is there,” he says: “At the tip of your finger, to be able to talk to a clone of a doctor who would be impossible to reach otherwise—it’s very empowering.” But those benefits may be illusory. Here’s why: The large language models powering these digital twins have already been trained on vast amounts of data. If a clone gives the same answer as its real-life counterpart, it’s difficult to know whether it learned something distinctive about that particular doctor through their interviews or simply drew on what it already knew about how doctors tend to think. Toubia has studied this . He created 2,000 digital twins and quizzed both the clones and the real people they were based on. While the answers were accurate, he says, they weren’t much more accurate than the answers from a general AI model that was fed some basic demographic data. &#8220;It was a bit underwhelming,&#8221; Toubia says. But certain tweaks could make the clones more accurate; conducting interviews with AI agents instead of people, for example, produced clones that better reflected the real individuals. Brocklebank says when you compare the Brox clones&#8217; answers with those offered by their real human counterparts, the clones have an 87% accuracy rate, versus a generic AI baseline of 48%. He says each answer a clone gives comes with a grade indicating how closely it’s grounded in what the real person said during interviews. (The distinction between real and synthetic responses, though, gets blurry: Reports generated during our demonstration looked much like traditional market research documents, complete with quotes attributed to digital twins that no doctor had actually uttered.) The viability of clones for market research is still in early stages, but Toubia guesses that even poorer-performing ones might become popular. “I think some people are just under so much pressure to do something to be able to show you’re ’AI-forward,’” he says. The appeal, then, is simply being able to say, “I’ve done some research. I have some numbers. Here’s a slide.” “That’s the cynical view,” he adds. And it turns out drug companies aren’t the only ones interested in interviewing the clones. Many of the doctors who have trained them for Brox are keen to chat with their own digital counterparts too. One told me her clone produced such a faithful summary of her medical practice that she’s used it in job applications. Michel, the kidney doctor in New Jersey, had only just learned that he could interview his clone. “I’d like to try that,” he told me.",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 67
-    },
-    {
-      "title": "为什么低代码软件工厂是未来发展方向",
-      "originalTitle": "Why dim software factories are the way forward",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "date": "2026-12-11T18:23:07.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
-      "fullContent": "这条消息来自 MIT Technology Review，主题是“MIT Technology Review：AI 热点相关动态”。它主要涉及AI 热点方向，热度评分为 72。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling&#8230;",
-      "rawFullText": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overhauled its entire factory system, moving from building for volume and fixing what broke to getting it right the first time, with no rework required. Quality wasn’t a tax on speed; it was the source of it. Software is facing similar challenges with coding agents. A study published by the National Bureau of Economic Research found that after developers adopted autonomous agents, lines of code rose 2,450% while releases rose just 30%. We’ve gotten very good at producing code with AI, but haven’t figured out how to ship it with confidence. A typical response to ensuring code is ready to ship is having a “human in the loop” to check it. Many business leaders I talk to still require a human to review every line of code, and some regulations mandate it. But when AI agents create 10 or 100 times the code, reviewers can’t read everything, and they start deferring to AI to check it for them. In Wharton research , participants followed AI’s advice 93% of the time when it was right and still followed it 80% of the time when it was wrong. Human review alone can’t be the safety net. Engineer Addy Osmani describes two ends of a spectrum. In what’s known as a light factory, people stay in the loop and review the work, which slows everything down and doesn&#8217;t hold up at agent volume. In a dark factory, agents ship code that nobody reads, which can be a serious concern in regulated industries. While only 5% of developers and engineering managers use agentic software factories today, 34% expect their teams to adopt them within a year. Most of those teams will end up building what I call a “dim” factory: people are involved at the key stages, where they can make a difference, and quality is engineered into everything else. This design scales with agents and still leaves someone accountable for what ships. Toyota’s factory floor had another practice that carries over: anyone could stop the line. A worker who spotted a problem could pull a cord and halt production. It looked expensive, but it actually made the factory faster, because a defect caught at its station never compounded at the next one. Agents need this practice even more than people do. They don’t hesitate and they don’t get tired, so they keep building on whatever came before, and small errors pile up. Short benchmark tasks hide this problem, which is why a recent analysis found that benchmarks overstate how well agents perform on real-world codebases by 20x or more. Because errors build on one another, the line has to stop the moment an error is introduced, instead of at the end of the process. We can’t rely on the agent’s own judgment to catch these defects. In a dim factory, people decide up front what the software must do and what an agent is authorized to change. As the agent works, checks verify it stays within those limits, and any failed check can stop the line. Three things make that work. 1. Be explicit about what stops the line. Define clear triggers up front: a breaking change that affects other teams or customers, an attempt to modify something the agent isn’t authorized to touch, or a failed check the agent can’t fix. Those are the key stages where a human needs to weigh in, because they’re decisions about risk, not code. 2. Make sure the checks are credible. Using another AI to confirm the check isn’t reliable: researchers have found that AI judges change their verdicts 7% to 17% of the time on identical reruns. Instead, use deterministic checks, which follow fixed rules and give the same verdict every time, for everything a rule can catch. Reserve agentic review for what rules can’t evaluate, such as intent and business logic, and use a different model from the one that wrote the code. Most importantly, keep the checks out of the agent’s reach: an agent that can edit the tests can pass them without fixing the underlying problem. 3. Leave an audit trail for the reviewer. When the line stops, give the human reviewer a clear record of what was checked, what failed, and what the agent tried. That lets them make an informed decision in minutes instead of rereading the code. Meanwhile, boards, auditors, and regulators get proof that the factory works as designed. How dim you can run a factory depends on the stakes. Where failure is costly or the work is regulated, add more stops and keep more lights on. In today’s agentic coding landscape, code is abundant and confidence is scarce. A leader may trust the engineer who says a change is ready, but confidence comes from seeing what the factory checked and why the remaining risk is acceptable. That’s a better answer to “Who’s in the loop?” than the name of the last person who clicked approve. To learn more about Sonar and the SonarQube platform, please visit sonar.com . This content was produced by Sonar. It was not written by MIT Technology Review’s editorial staff.",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 64
+      "score": 66
     }
   ]
 }
