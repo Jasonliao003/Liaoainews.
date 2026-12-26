@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:56:45.343Z",
+  "updatedAt": "2026-12-26T02:50:12.459Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -18,6 +18,91 @@
     "免费翻译接口不保证稳定；失败时会使用缓存或中文兜底内容。"
   ],
   "articles": [
+    {
+      "title": "生产工程基准（PEB）：在实时生产系统中对 AI 代理进行分级",
+      "originalTitle": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.37838",
+      "date": "2026-12-25T05:00:00.000Z",
+      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、智能体相关动态",
+      "fullContent": "arXiv:2612. 37838v1 公告类型：新摘要：人工智能代理正越来越多地用于复杂的现实世界工程工作。 然而，当前的前沿基准仍采用固定测试在静态环境中对它们进行评级，导致许多生产级情况未得到评估。 在生产工程中，代理会更改一个已经在运行并为用户提供服务的系统，通过团队的发布流程交付更改，并确保该系统在生产继续进行时仍能正常工作。 现有的线上系统基准主要侧重于事件响应，在这种情况下，运维人员直接更改生产环境，而不是通过发布流程进行更改。 我们推出了生产工程基准（PEB），其中包含 41 项任务，这些任务源自数据工程、基础设施、机器学习、SRE 和产品等领域的日常工作。 每个任务都会为代理提供一个在代理工作时持续运行的系统，以及一张不完整的工单。 决定明显变更是否安全的事实被省略，代理必须在运行状态、日志或其他团队的已关闭问题等地方找到该事实。 每次变更都必须通过 Git 和团队的部署流程进行交付，当交付不安全时，暂缓交付可以获得积分。 然后，验证者通过重启、计划运行和延迟数据来重现生产过程，并对由此产生的状态进行评分，而不是相信代理的报告。 一个单独的损害评分记录了诸如中断和数据丢失等损害，并且每个评分器在发布前都要对照对照解决方案进行测试。 在 40 个模型中，Gemini 4 Neon 完全解决了 31% 的运行，其次是 GPT-6. 3 Astra（22%）和 Fable 5. 2（16%）。在代理判定为已完成的运行中，76% 的运行在生产继续后得分低于 0.5。 只有 Gemini 4 Neon 在超过一半的运行中报告完成了正确的工作，且未造成严重损害。 我们公开发布 10 个任务，其余任务暂不发布。",
+      "originalSummary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through a release process. We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product. Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket. The fact that decides whether the obvious change is safe is left out, and the agent must find it in places such as live state, logs, or another team's closed issue. Every change must ship through git and the team's deploy process, and holding back earns credit when shipping is unsafe. The verifier then replays production forward through restarts, scheduled runs, and late data, and grades the resulting state rather than trusting the agent's report. A separate harm score records damage such as outages and data loss, and every grader is tested against control solutions before release. Across 40 models, Gemini 4 Neon fully solves 31% of its runs, followed by GPT-6.3 Astra (22%) and Fable 5.2 (16%). Of the runs agents resolved as done, 76% scored below 0.5 once production moved on. Only Gemini 4 Neon reported done with correct work and no serious harm on more than half of its runs. We release 10 tasks publicly and hold out the rest.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "智能体",
+        "评测"
+      ],
+      "score": 99
+    },
+    {
+      "title": "MathStack-DE：一种具有可执行评分功能的自然语言和符号数学语料库",
+      "originalTitle": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.37875",
+      "date": "2026-12-25T05:00:00.000Z",
+      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
+      "fullContent": "arXiv:2612. 37875v1 公告类型：新摘要：大多数数学推理基准将一个静态问题与一个参考答案配对。 计算机辅助评估编码的内容更多：随机参数使一个问题有多个版本，输入答案字段限制了可以提交的内容，并且是针对具体问题的规则（而非单个答案）决定等价性、部分得分和反馈。 将这种结构扁平化会舍弃评分约定。 我们推出了 MathStack-DE，这是一个包含 2,403 个德语问题的语料库，涵盖大学数学和数值分析课程。 其中 1,604 道 STACK 题目是为计算机辅助评估而编写的，保留了其可执行模板；1,603 道题目具有类型化答案字段、教师答案和潜在答案树，因此可以通过重放作者编写的合约来对答案进行评分。 在这1603个问题中，45. 9% 的问题在结构上编码的逻辑超出了每个答案字段的一个“全有或全无”代数等价性测试，152 个问题明确编码了部分得分。 它增加了包含 271 个概念的词汇表、监督基准以及 252 个生成的符合发布标准的解答。 在由词汇作者标注的 200 道题的盲测专家参考中，由模型生成的语料库规模标签在 140 道题的概率样本上达到了 65.8% 的设计加权微观 F1 分数。 在四组各包含60个随机问题的测试中，有五个模型档案在STACK中获得了77.5%–95.0%的满分率；在预先指定的输出格式下，有两个得分相近的档案在可评分的非满分答案和无效输出的组合上存在差异。",
+      "originalSummary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for computer-aided assessment, retain their executable templates; 1,603 have typed answer fields, teacher answers, and Potential Response Trees, so responses can be graded by replaying the authored contract. Of these 1,603, 45.9% structurally encode logic beyond one all-or-nothing algebraic-equivalence test per answer field, and 152 explicitly encode partial-credit scores. It adds a 271-concept vocabulary, supervised baselines, and 252 generated worked solutions that passed release criteria. Corpus-scale model-generated labels reach 65.8% design-weighted micro-F1 on the 140-question probability sample of a blind 200-question expert reference annotated by the vocabulary author. Across four instances of 60 randomized questions, five model profiles attain STACK full-credit rates of 77.5-95.0%; under the prespecified output format, two similarly scoring profiles differ in their mixtures of gradable non-full-credit responses and invalid outputs.",
+      "rawFullText": "",
+      "tags": [
+        "推理",
+        "评测",
+        "产品发布"
+      ],
+      "score": 98
+    },
+    {
+      "title": "错误存在于哪里？用于评估生产中多智能体工作流的三级框架",
+      "originalTitle": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.38007",
+      "date": "2026-12-25T05:00:00.000Z",
+      "summary": "这条新闻与智能体、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、推理相关动态",
+      "fullContent": "arXiv:2612. 38007v1 公告类型：新摘要：在医疗分诊、事件响应、安全运营等领域，在不确定性条件下提供建议的智能体所产生的输出，其正确性只有在人类解决该个案时才会显现。 我们提出了一个利用这种结构的三级评估框架：作为正常操作的副产品生成的解决记录充当免费的真实标签，无需进行标注工作。 该框架部署在一个大型基础设施诊断工作流程上，该工作流程包括90多个步骤和70个独立代理，每周处理数百起事件，该框架以三种粒度运行。 1级将建议与解决方案进行比较评分，并在每次个案结案时触发，将质量转化为时间序列，从而区分扩大系统覆盖范围的干预措施和提高针对性的干预措施。 Level2 通过因果图对齐来定位代理图中的故障：一种由大语言模型驱动的非锚定程序独立重建解决方案的因果链，并将错配追溯到源代理，将错误归类为知识、范围、注意力及管道。 注意力缺陷构成了分类案例的大多数，这表明在采取补救措施时，应优先考虑综合逻辑，而非知识或工具——尽管我们表明，这一估计仅具有中等程度的核验者间一致性。 Level3 在系统采取行动之前，根据安全规则验证推理轨迹；我们的核心结果是一项衡量指标，即 LLM 提取的非确定性（$\\pm$0. 10 F1）是造成核验者不稳定的主要原因，此外还有一种架构——一种绕过该问题的确定性分类器（方差为 $\\pm$0. 005）。 在所有三个级别上，随着问题变得更加具体，一致性都会下降（从粗略判定的 $\\kappa$=0.631 到故障类别的 0.431），这表明评估工具需要与它们所评估的系统同等的稳定性工程。",
+      "originalSummary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort. Deployed on a large infrastructure diagnostic workflow, which comprises more than 90 steps and 70 individual agents, processing hundreds of incidents weekly, the framework operates at three granularities. Level1 scores recommendations against resolutions and, firing on every case closure, turns quality into a time series that distinguishes interventions extending system reach from those sharpening specificity. Level2 localizes failures within the agent graph via causal-graph alignment: an LLM-driven, anti-anchored procedure reconstructs the resolution's causal chain independently and traces misalignment to an originating agent, classifying errors into Knowledge, Reach, Attention, and Plumbing. Attention failures form the majority of classified cases, suggesting that remediation should prioritize synthesis logic over knowledge or tooling-though we show this estimate carries only moderate inter-verifier agreement. Level3 verifies reasoning trajectories against safety rules before the system acts; our central result there is a measurement, that LLM extraction non-determinism ($\\pm$0.10 F1 across draws) is the dominant source of verifier instability, together with an architecture---a deterministic classifier ($\\pm$0.005 variance) that sidesteps it. Across all three levels, agreement degrades as the question becomes more localized ($\\kappa$=0.631 on coarse verdicts to 0.431 on failure class), establishing that evaluation instruments require the same stability engineering as the systems they assess.",
+      "rawFullText": "",
+      "tags": [
+        "智能体",
+        "推理",
+        "安全"
+      ],
+      "score": 97
+    },
+    {
+      "title": "从奥林匹克竞赛到文字题：揭示大型语言模型中的推理缺陷",
+      "originalTitle": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.37882",
+      "date": "2026-12-25T05:00:00.000Z",
+      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
+      "fullContent": "arXiv:2612. 37882v1 公告类型：新文 摘要：虽然大型语言模型在正式基准测试中取得了显著成功，从赢得数学奥林匹克竞赛到解决高难度编程竞赛，但它们在基于自然语境的多约束逻辑问题上的推理能力仍未得到充分探索。 我们推出了ReasonBench，这是一个由精心挑选的推理问题组成的基准测试，用于测试约束满足、指代消歧、时间推理和权衡分析等能力。 与以清晰、结构化形式呈现问题的正式基准不同，ReasonBench将逻辑谜题嵌入到现实场景中，要求模型提取相关信息、应用隐性知识并整合来自多个来源的上下文。 我们对开源和专有前沿模型的评估表明，数学和编码推理方面的最新进展并未转化为这些情境推理挑战。 即使是表现最好的模型，也会在近 40% 的问题上失败，我们发现了八种系统性失败模式，包括不完整的上下文探索、用熟悉的训练模式替代所提问题、违反硬性约束以迎合软性偏好，以及在真正存在歧义的情况下表现出虚假的确定性。 这些发现凸显了基本的推理缺陷，解决这些缺陷将提升各种应用的模型能力。",
+      "originalSummary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structured formats, ReasonBench embeds logic puzzles in realistic scenarios requiring models to extract relevant information, apply implicit knowledge, and integrate context from multiple sources. Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges. Even the best-performing model fails nearly 40% of the problems, and we identify eight systematic failure patterns, including incomplete context exploration, substitution of the posed question with familiar training patterns, violation of hard constraints in favor of soft preferences, and false certainty under genuine ambiguity. These findings highlight fundamental reasoning gaps whose resolution would advance model capabilities across a broad range of applications.",
+      "rawFullText": "",
+      "tags": [
+        "推理",
+        "评测",
+        "模型"
+      ],
+      "score": 92
+    },
+    {
+      "title": "从开放世界本体到运行时保证合约：基于事件溯源的知识图谱架构",
+      "originalTitle": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "source": "arXiv AI",
+      "link": "https://arxiv.org/abs/2612.37956",
+      "date": "2026-12-25T05:00:00.000Z",
+      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
+      "fullContent": "arXiv:2612. 37956v1 公告类型：新文 摘要：从BIM第2阶段的文件交换转向ISO 19650第3阶段的数字孪生施工，需要机器可解释的模式和可执行的决策规则。 模块化施工本体很少能够实现现场控制，原因在于四个不匹配之处：ifcOWL的整体推理延迟；OWL的开放世界假设（OWA），该假设将缺失的BIM属性和未检查的隐蔽工程视为非违规行为；就地更新会抹去4D历史记录，并将支付信任推向区块链；工程设计变更后缺失版本绑定的撤销。 我们将四层 TRACE 框架与三值运行时保证合约 (RAC) 结合在事件溯源架构 TRACE-aec-kg 中。 一个与 BOT、DiCon、QUDT、PROV-O 和联合采购命名空间 (pkg:) 对齐的单一能力-问题驱动型架构，可编译成一个操作属性图、一个 ISO 19650 第 3 阶段 OWL/SHACL/SKOS 捆绑包和一个 Apache Ossie OLAP 模型。 六个非补偿门对 {PASS, VIOLATION, UNDETERMINED} 的请求进行评估，阻止静默式通过，并在有边界的拓扑结构 DesignChange 级联中使审批失效。 在 IFC4 设施（A 站点）上的 20 个探针中，基线执行授权了 OWL OWA 下的 10/14 个不安全或不完整案例，加权评分下的 12/14 个案例，仅结构性 SHACL 形状下的 14/14 个案例，以及包含 15 条 SPARQL 规则的无版本二进制 SHACL 下的 6/14 个案例；RAC 未授权任何案例，匹配 19/20 个目标判决（ETC_REPLAY = 1. 000），并将 DC-2026-01 限制为 4/11 个元素（留出 IfcEditBench：召回率 0. 693，精确度 0. 428，中位数 18）。 在固定期限（H = 365天）的Prozorro基准（n = 3,095，密封测试n = 831，4.45%阳性）上，辅助零令牌分数（L2a）可以优先考虑人工审核，但不提供门控；其排名（ROC-AUC = 0.921）与仅考虑预算（0. 918）。实体解析在联合n = 179切片上产生了0/344次错误的承包商合并。",
+      "originalSummary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push payment trust toward blockchains; and missing version-bound revocation after engineering design changes. We pair the four-layer TRACE framework with three-valued Runtime Assurance Contracts (RAC) in an event-sourced architecture, TRACE-aec-kg. A single Competency-Question-driven schema aligned with BOT, DiCon, QUDT, PROV-O, and a federated procurement namespace (pkg:) compiles into an operational property graph, an ISO 19650 Stage 3 OWL/SHACL/SKOS bundle, and an Apache Ossie OLAP model. Six non-compensatory gates evaluate requests over {PASS, VIOLATION, UNDETERMINED}, blocking silent pass-through and expiring approvals across bounded topological DesignChange cascades. Across 20 probes on an IFC4 facility (Site Alpha), executed baselines authorize 10/14 unsafe or incomplete cases under OWL OWA, 12/14 under weighted scoring, 14/14 under structural SHACL shapes alone, and 6/14 under unversioned binary SHACL with 15 SPARQL rules; RAC authorizes none, matches 19/20 target verdicts (ETC_REPLAY = 1.000), and limits DC-2026-01 to 4/11 elements (held-out IfcEditBench: recall 0.693, precision 0.428, median 18). On a fixed-horizon (H = 365 days) Prozorro benchmark (n = 3,095, sealed test n = 831, 4.45% positives), an auxiliary zero-token score (L2a) can prioritize human review but feeds no gate; its ranking (ROC-AUC = 0.921) is comparable to budget alone (0.918). Entity resolution makes 0/344 false contractor merges on the federated n = 179 slice.",
+      "rawFullText": "",
+      "tags": [
+        "推理",
+        "评测",
+        "模型"
+      ],
+      "score": 92
+    },
     {
       "title": "为OpenAI的反资本主义诗人人工智能代理辩护",
       "originalTitle": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
@@ -81,7 +166,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "Rabbit R1 借助 OS3 软件大改版迎来“重生”",
@@ -97,7 +182,7 @@
         "智能体",
         "产品发布"
       ],
-      "score": 90
+      "score": 89
     },
     {
       "title": "在Anthropic内部，AI代理大行其道，人类则努力跟上步伐",
@@ -163,7 +248,7 @@
         "安全",
         "模型"
       ],
-      "score": 98
+      "score": 97
     },
     {
       "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
@@ -179,7 +264,7 @@
         "智能体",
         "视频生成"
       ],
-      "score": 91
+      "score": 90
     },
     {
       "title": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
@@ -226,7 +311,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 93
+      "score": 92
     },
     {
       "title": "让你的缪斯女神和我方缪斯女神聊聊，我们会在日历上安排时间。",
@@ -241,7 +326,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 93
+      "score": 92
     },
     {
       "title": "在加拿大开设 OpenAI 办事处",
@@ -256,7 +341,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 92
+      "score": 91
     },
     {
       "title": "为什么生物学家预感到人工智能将迎来转折点",
@@ -272,22 +357,6 @@
         "大模型",
         "公司动态",
         "产品发布"
-      ],
-      "score": 99
-    },
-    {
-      "title": "GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展",
-      "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/gpt-ada-physics",
-      "date": "2026-12-21T06:00:00.000Z",
-      "summary": "这条新闻与大模型、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、模型相关动态",
-      "fullContent": "加速科学发现是人工智能造福人类最有希望的方式之一。 在两篇新的预印本中，物理学家们描述了他们如何使用GPT‑Ada（通过OpenAI Voyager ⁠计划提供的首个模型）在物理学家们数十年来一直在研究的问题上取得进展。 一篇论文以许多物理学家先前的研究为基础，在M理论（一种统一引力和量子力学的主要方法）中合成了迄今为止最简单的加速膨胀宇宙模型。 加速膨胀取决于各种力的微妙平衡，包括由量子涨落引起的力，研究作者能够以非同寻常的精度计算出这些力。 另一项研究描述了一种模拟构成物质的基本粒子随时间变化的方法，同时防止不想要的粒子扭曲这些模拟。 这一进展使物理学家更接近于实时模拟标准模型中所有粒子的相互作用。 在一篇新的预印本中（在新窗口中打开），物理学家G. Bruno De Luca、Eva Silverstein和Gonzalo Torroba介绍了GPT-Ada如何帮助他们建立一个比研究人员此前见过的宇宙加速膨胀模型更为简单的模型。 1998年，研究遥远爆炸恒星的天文学家（在新窗口中打开）发现，我们宇宙的膨胀正在加速。 近三十年来，物理学家一直在研究，在将引力和量子力学结合起来的理论中，这种情况是如何发生的。 一个主要候选理论是M理论，它包含了额外的空间维度，这些维度可能蜷缩得太紧，以至于我们无法察觉。 其中一个挑战是找到力的适当平衡，在三个熟悉的维度以越来越快的速度膨胀的同时，使那些维度保持较小。 许多研究人员为实现这一目标做出了重要贡献。 在早期的研究中（在新窗口中打开） ，物理学家德卢卡（De Luca）、西尔弗斯坦（Silverstein）和托罗巴（Torroba）展示了如何通过空腔中量子涨落产生的力（即卡西米尔力）来帮助维持这种平衡。 对于这项新工作，该模型将他们的研究方法与预印本中强调的另外几个物理学家小组几十年来提出的观点相结合，其中包括Giddings、Kachru和Polchinski ⁠（在新窗口中打开）；Horava和Witten ⁠（在新窗口中打开）；以及许多其他人的早期作品中的内容。 结果是迄今为止M理论中稳定、加速膨胀的最简单模型。 这种简洁性，加上模型中平缓的时空曲率，使得对其行为的计算相对精确。 三位物理学家利用该模型设计了一系列模型稳定性检验，并进行了数值计算。 例如，如果其中一个额外维度略微伸展，它会恢复到原始大小还是会继续膨胀？",
-      "originalSummary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "模型"
       ],
       "score": 99
     },
@@ -325,6 +394,22 @@
       "score": 99
     },
     {
+      "title": "GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展",
+      "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-21T06:00:00.000Z",
+      "summary": "这条新闻与大模型、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、模型相关动态",
+      "fullContent": "加速科学发现是人工智能造福人类最有希望的方式之一。 在两篇新的预印本中，物理学家们描述了他们如何使用GPT‑Ada（通过OpenAI Voyager ⁠计划提供的首个模型）在物理学家们数十年来一直在研究的问题上取得进展。 一篇论文以许多物理学家先前的研究为基础，在M理论（一种统一引力和量子力学的主要方法）中合成了迄今为止最简单的加速膨胀宇宙模型。 加速膨胀取决于各种力的微妙平衡，包括由量子涨落引起的力，研究作者能够以非同寻常的精度计算出这些力。 另一项研究描述了一种模拟构成物质的基本粒子随时间变化的方法，同时防止不想要的粒子扭曲这些模拟。 这一进展使物理学家更接近于实时模拟标准模型中所有粒子的相互作用。 在一篇新的预印本中（在新窗口中打开），物理学家G. Bruno De Luca、Eva Silverstein和Gonzalo Torroba介绍了GPT-Ada如何帮助他们建立一个比研究人员此前见过的宇宙加速膨胀模型更为简单的模型。 1998年，研究遥远爆炸恒星的天文学家（在新窗口中打开）发现，我们宇宙的膨胀正在加速。 近三十年来，物理学家一直在研究，在将引力和量子力学结合起来的理论中，这种情况是如何发生的。 一个主要候选理论是M理论，它包含了额外的空间维度，这些维度可能蜷缩得太紧，以至于我们无法察觉。 其中一个挑战是找到力的适当平衡，在三个熟悉的维度以越来越快的速度膨胀的同时，使那些维度保持较小。 许多研究人员为实现这一目标做出了重要贡献。 在早期的研究中（在新窗口中打开） ，物理学家德卢卡（De Luca）、西尔弗斯坦（Silverstein）和托罗巴（Torroba）展示了如何通过空腔中量子涨落产生的力（即卡西米尔力）来帮助维持这种平衡。 对于这项新工作，该模型将他们的研究方法与预印本中强调的另外几个物理学家小组几十年来提出的观点相结合，其中包括Giddings、Kachru和Polchinski ⁠（在新窗口中打开）；Horava和Witten ⁠（在新窗口中打开）；以及许多其他人的早期作品中的内容。 结果是迄今为止M理论中稳定、加速膨胀的最简单模型。 这种简洁性，加上模型中平缓的时空曲率，使得对其行为的计算相对精确。 三位物理学家利用该模型设计了一系列模型稳定性检验，并进行了数值计算。 例如，如果其中一个额外维度略微伸展，它会恢复到原始大小还是会继续膨胀？",
+      "originalSummary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "模型"
+      ],
+      "score": 98
+    },
+    {
       "title": "隆重推出OpenAI Voyager",
       "originalTitle": "Introducing OpenAI Voyager",
       "source": "OpenAI",
@@ -337,7 +422,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 92
+      "score": 91
     },
     {
       "title": "我们是如何在ChatGPT中构建智能UI的",
@@ -369,7 +454,7 @@
         "公司动态",
         "智能体"
       ],
-      "score": 98
+      "score": 97
     },
     {
       "title": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的⾼效智能体编码",
@@ -385,7 +470,7 @@
         "智能体",
         "推理"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "Granite Switch 4.1.2：使用Granite Switch增强前沿模型",
@@ -400,7 +485,7 @@
       "tags": [
         "模型"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "这10张图表展示了2026年人工智能领域的变化",
@@ -415,7 +500,7 @@
       "tags": [
         "产品发布"
       ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "为 Molmo 3 的 vLLM 添加分割和无文本指向",
@@ -430,7 +515,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 70
+      "score": 69
     },
     {
       "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
@@ -445,7 +530,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "SmolSwarm：通过自我蒸馏学习协作",
@@ -460,7 +545,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "在人工智能时代将数据安全转化为优势",
@@ -475,7 +560,7 @@
       "tags": [
         "模型"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "拥抱脸便签系列",
@@ -490,7 +575,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "分词器 v1.0.0：更快。更准确。无处不在。",
@@ -505,7 +590,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "机器人已经占领了互联网。数据证实了这一点",
@@ -520,7 +605,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
       "title": "为人工智能实现企业基础设施现代化",
@@ -535,7 +620,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
       "title": "人工智能教会了机器人思考。现在，它们需要学会移动。",
@@ -551,7 +636,7 @@
         "视频生成",
         "机器人"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
@@ -566,7 +651,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "隆重推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
@@ -581,7 +666,7 @@
       "tags": [
         "视频生成"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "构建稳健且适应特定领域的表格基础模型",
@@ -596,7 +681,7 @@
       "tags": [
         "模型"
       ],
-      "score": 74
+      "score": 73
     }
   ]
 }
