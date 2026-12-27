@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:50:12.459Z",
+  "updatedAt": "2026-12-27T02:22:31.882Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,48 +19,48 @@
   ],
   "articles": [
     {
-      "title": "生产工程基准（PEB）：在实时生产系统中对 AI 代理进行分级",
-      "originalTitle": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "title": "BV-SALA 节约层：对大型语言模型应用成本节约的可验证衡量（开源版）",
+      "originalTitle": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.37838",
-      "date": "2026-12-25T05:00:00.000Z",
-      "summary": "这条新闻与大模型、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、智能体相关动态",
-      "fullContent": "arXiv:2612. 37838v1 公告类型：新摘要：人工智能代理正越来越多地用于复杂的现实世界工程工作。 然而，当前的前沿基准仍采用固定测试在静态环境中对它们进行评级，导致许多生产级情况未得到评估。 在生产工程中，代理会更改一个已经在运行并为用户提供服务的系统，通过团队的发布流程交付更改，并确保该系统在生产继续进行时仍能正常工作。 现有的线上系统基准主要侧重于事件响应，在这种情况下，运维人员直接更改生产环境，而不是通过发布流程进行更改。 我们推出了生产工程基准（PEB），其中包含 41 项任务，这些任务源自数据工程、基础设施、机器学习、SRE 和产品等领域的日常工作。 每个任务都会为代理提供一个在代理工作时持续运行的系统，以及一张不完整的工单。 决定明显变更是否安全的事实被省略，代理必须在运行状态、日志或其他团队的已关闭问题等地方找到该事实。 每次变更都必须通过 Git 和团队的部署流程进行交付，当交付不安全时，暂缓交付可以获得积分。 然后，验证者通过重启、计划运行和延迟数据来重现生产过程，并对由此产生的状态进行评分，而不是相信代理的报告。 一个单独的损害评分记录了诸如中断和数据丢失等损害，并且每个评分器在发布前都要对照对照解决方案进行测试。 在 40 个模型中，Gemini 4 Neon 完全解决了 31% 的运行，其次是 GPT-6. 3 Astra（22%）和 Fable 5. 2（16%）。在代理判定为已完成的运行中，76% 的运行在生产继续后得分低于 0.5。 只有 Gemini 4 Neon 在超过一半的运行中报告完成了正确的工作，且未造成严重损害。 我们公开发布 10 个任务，其余任务暂不发布。",
-      "originalSummary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through a release process. We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product. Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket. The fact that decides whether the obvious change is safe is left out, and the agent must find it in places such as live state, logs, or another team's closed issue. Every change must ship through git and the team's deploy process, and holding back earns credit when shipping is unsafe. The verifier then replays production forward through restarts, scheduled runs, and late data, and grades the resulting state rather than trusting the agent's report. A separate harm score records damage such as outages and data loss, and every grader is tested against control solutions before release. Across 40 models, Gemini 4 Neon fully solves 31% of its runs, followed by GPT-6.3 Astra (22%) and Fable 5.2 (16%). Of the runs agents resolved as done, 76% scored below 0.5 once production moved on. Only Gemini 4 Neon reported done with correct work and no serious harm on more than half of its runs. We release 10 tasks publicly and hold out the rest.",
+      "link": "https://arxiv.org/abs/2612.39856",
+      "date": "2026-12-26T05:00:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、公司动态相关动态",
+      "fullContent": "arXiv:2612. 39856v1 公告类型：新摘要：大型语言模型（LLM）应用的成本主张需要明确的工作负载、成本基准和反事实。 BV-SALA 是一款开源 SDK 和网关，将成熟的优化机制与使用量核算相结合。 我们将提供商使用情况指定为不相交的计费类别，将观察到的成本与参考值和估计的对照情形区分开来，并将机制诊断与实验归因区分开来。 重新计算2026年9月的公开数据，得到gpt-4o-mini的合并标价成本降低31.50%（百分位数族引导区间为25.74-36.75%），claude-sonnet-5的合并标价成本降低75.08%（69.31-79.60%）。 相应的同族均值为 22。 88%和70.71%；这两个数字回答了不同的问题。 Anthropic汇总结果中约有41.08个百分点对应于描述性净缓存定价对比，而不是独立识别的因果效应。 其他公开的11月摘要报告了前缀重排、回复重用和模型级联带来的成本降低；这些是探索性的，并未确立质量非劣效性。 我们确定了基于行的前缀重排序、重放等价性和宽松答案匹配的明确限制。 这项工作的贡献在于提供了一个测量和可重复性框架，其结果仅限于已发布的工作负载和价格。 不宣称发票对账、一般语义保留保证或独立实时复制。",
+      "originalSummary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated counterfactuals, and separate mechanism diagnostics from experimental attribution. Recomputing public September 2026 artifacts yields a pooled list-price cost reduction of 31.50% (percentile family bootstrap interval 25.74-36.75%) on gpt-4o-mini, and 75.08% (69.31-79.60%) on claude-sonnet-5. The corresponding equal-family means are 22.88% and 70.71%; these answer different questions. Approximately 41.08 percentage points of the Anthropic pooled result correspond to a descriptive net cache-pricing contrast, not an independently identified causal effect. Additional public November summaries report cost reductions from prefix reordering, response reuse and a model cascade; these are exploratory and do not establish quality non-inferiority. We identify explicit limits of line-based prefix reordering, replay equivalence and permissive answer matching. The contribution is a measurement and reproducibility framework, with results bounded to the published workloads and prices. No invoice reconciliation, general semantic-preservation guarantee or independent live replication is claimed.",
       "rawFullText": "",
       "tags": [
         "大模型",
-        "智能体",
-        "评测"
+        "公司动态",
+        "模型"
       ],
       "score": 99
     },
     {
-      "title": "MathStack-DE：一种具有可执行评分功能的自然语言和符号数学语料库",
-      "originalTitle": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "title": "纳米医学基础模型的设计与分析",
+      "originalTitle": "Design and Analysis of Nano Medical Foundation Models",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.37875",
-      "date": "2026-12-25T05:00:00.000Z",
-      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
-      "fullContent": "arXiv:2612. 37875v1 公告类型：新摘要：大多数数学推理基准将一个静态问题与一个参考答案配对。 计算机辅助评估编码的内容更多：随机参数使一个问题有多个版本，输入答案字段限制了可以提交的内容，并且是针对具体问题的规则（而非单个答案）决定等价性、部分得分和反馈。 将这种结构扁平化会舍弃评分约定。 我们推出了 MathStack-DE，这是一个包含 2,403 个德语问题的语料库，涵盖大学数学和数值分析课程。 其中 1,604 道 STACK 题目是为计算机辅助评估而编写的，保留了其可执行模板；1,603 道题目具有类型化答案字段、教师答案和潜在答案树，因此可以通过重放作者编写的合约来对答案进行评分。 在这1603个问题中，45. 9% 的问题在结构上编码的逻辑超出了每个答案字段的一个“全有或全无”代数等价性测试，152 个问题明确编码了部分得分。 它增加了包含 271 个概念的词汇表、监督基准以及 252 个生成的符合发布标准的解答。 在由词汇作者标注的 200 道题的盲测专家参考中，由模型生成的语料库规模标签在 140 道题的概率样本上达到了 65.8% 的设计加权微观 F1 分数。 在四组各包含60个随机问题的测试中，有五个模型档案在STACK中获得了77.5%–95.0%的满分率；在预先指定的输出格式下，有两个得分相近的档案在可评分的非满分答案和无效输出的组合上存在差异。",
-      "originalSummary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for computer-aided assessment, retain their executable templates; 1,603 have typed answer fields, teacher answers, and Potential Response Trees, so responses can be graded by replaying the authored contract. Of these 1,603, 45.9% structurally encode logic beyond one all-or-nothing algebraic-equivalence test per answer field, and 152 explicitly encode partial-credit scores. It adds a 271-concept vocabulary, supervised baselines, and 252 generated worked solutions that passed release criteria. Corpus-scale model-generated labels reach 65.8% design-weighted micro-F1 on the 140-question probability sample of a blind 200-question expert reference annotated by the vocabulary author. Across four instances of 60 randomized questions, five model profiles attain STACK full-credit rates of 77.5-95.0%; under the prespecified output format, two similarly scoring profiles differ in their mixtures of gradable non-full-credit responses and invalid outputs.",
+      "link": "https://arxiv.org/abs/2612.39824",
+      "date": "2026-12-26T05:00:00.000Z",
+      "summary": "这条新闻与大模型、机器人相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、机器人相关动态",
+      "fullContent": "arXiv:2612. 39824v1 公告类型：新摘要：本研究提出了一种可重复的工作流程，用于从头开始设计和分析用于医学问答（QA）的参数少于1亿的纯解码器语言模型（LM）。 该工作流程集成了合成数据生成、架构超参数调优以及三级评估方法，用于衡量训练集记忆、释义泛化和基于知识的泛化。 使用 Qwen3-14B 作为教师模型生成了一个包含约 31.8 万个样本的合成数据集，通过超参数调优选择了具有 5150 万个参数的架构。 使用 ChatGPT-5 对黄金标准数据集进行评估后，所提出的模型正确回答了 38% 的问题，而 BioGPT（3.47 亿个参数）的正确率为 13%，这表明定制的小型模型可以优于规模近 7 倍的领域专用模型。 在所有能力级别中，英语流利度和语法正确性均始终超过 90%。 为了展示该模型在本地、低资源推理方面的实用性，我们将该模型部署到ROBOTIS OP3人形机器人上，用于进行设备上的医疗问答。 总体而言，所提出的工作流程推动了保护隐私、可边缘部署的纳米级医疗基础模型的开发。",
+      "originalSummary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the proposed workflow advances the development of privacy-preserving, edge-deployable nano-scale medical foundation models.",
       "rawFullText": "",
       "tags": [
-        "推理",
-        "评测",
-        "产品发布"
+        "大模型",
+        "机器人",
+        "模型"
       ],
       "score": 98
     },
     {
-      "title": "错误存在于哪里？用于评估生产中多智能体工作流的三级框架",
-      "originalTitle": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "title": "安全的自动化研究",
+      "originalTitle": "Safe Automated Research",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.38007",
-      "date": "2026-12-25T05:00:00.000Z",
+      "link": "https://arxiv.org/abs/2612.39815",
+      "date": "2026-12-26T05:00:00.000Z",
       "summary": "这条新闻与智能体、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、推理相关动态",
-      "fullContent": "arXiv:2612. 38007v1 公告类型：新摘要：在医疗分诊、事件响应、安全运营等领域，在不确定性条件下提供建议的智能体所产生的输出，其正确性只有在人类解决该个案时才会显现。 我们提出了一个利用这种结构的三级评估框架：作为正常操作的副产品生成的解决记录充当免费的真实标签，无需进行标注工作。 该框架部署在一个大型基础设施诊断工作流程上，该工作流程包括90多个步骤和70个独立代理，每周处理数百起事件，该框架以三种粒度运行。 1级将建议与解决方案进行比较评分，并在每次个案结案时触发，将质量转化为时间序列，从而区分扩大系统覆盖范围的干预措施和提高针对性的干预措施。 Level2 通过因果图对齐来定位代理图中的故障：一种由大语言模型驱动的非锚定程序独立重建解决方案的因果链，并将错配追溯到源代理，将错误归类为知识、范围、注意力及管道。 注意力缺陷构成了分类案例的大多数，这表明在采取补救措施时，应优先考虑综合逻辑，而非知识或工具——尽管我们表明，这一估计仅具有中等程度的核验者间一致性。 Level3 在系统采取行动之前，根据安全规则验证推理轨迹；我们的核心结果是一项衡量指标，即 LLM 提取的非确定性（$\\pm$0. 10 F1）是造成核验者不稳定的主要原因，此外还有一种架构——一种绕过该问题的确定性分类器（方差为 $\\pm$0. 005）。 在所有三个级别上，随着问题变得更加具体，一致性都会下降（从粗略判定的 $\\kappa$=0.631 到故障类别的 0.431），这表明评估工具需要与它们所评估的系统同等的稳定性工程。",
-      "originalSummary": "arXiv:2612.38007v1 Announce Type: new Abstract: Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort. Deployed on a large infrastructure diagnostic workflow, which comprises more than 90 steps and 70 individual agents, processing hundreds of incidents weekly, the framework operates at three granularities. Level1 scores recommendations against resolutions and, firing on every case closure, turns quality into a time series that distinguishes interventions extending system reach from those sharpening specificity. Level2 localizes failures within the agent graph via causal-graph alignment: an LLM-driven, anti-anchored procedure reconstructs the resolution's causal chain independently and traces misalignment to an originating agent, classifying errors into Knowledge, Reach, Attention, and Plumbing. Attention failures form the majority of classified cases, suggesting that remediation should prioritize synthesis logic over knowledge or tooling-though we show this estimate carries only moderate inter-verifier agreement. Level3 verifies reasoning trajectories against safety rules before the system acts; our central result there is a measurement, that LLM extraction non-determinism ($\\pm$0.10 F1 across draws) is the dominant source of verifier instability, together with an architecture---a deterministic classifier ($\\pm$0.005 variance) that sidesteps it. Across all three levels, agreement degrades as the question becomes more localized ($\\kappa$=0.631 on coarse verdicts to 0.431 on failure class), establishing that evaluation instruments require the same stability engineering as the systems they assess.",
+      "fullContent": "arXiv:2612. 39815v1 公告类型：新摘要：随着人工智能系统在推理和解决问题方面接近人类水平的能力，我们面临着一个前所未有的机遇：对齐研究的自动化。 本论文将超级对齐问题从控制超级智能重新定义为创造值得信赖的自动化研究助理，他们能够投入数千小时来解决对齐问题。 关键的见解在于，解决这一更为紧迫的挑战使我们能够将研究能力提升数个数量级，从而改变我们解决更棘手的对齐问题的能力。 通过三种相辅相成的多智能体方法，我们开发了实用的框架，以确保自动化研究人员始终与预期目的保持一致。 首先，我们介绍了Shaper，它展示了能力较弱的系统如何通过战略性互动影响能力更强的系统，在复杂环境中实现高出45%的集体奖励。 其次，我们制定了辩论协议，能够对人工智能生成的研究成果进行核验，使非专家评委在缺乏领域知识的情况下，也能以88%的准确率评估专家的结论。 最后，我们创建了用于扩展部署的自适应监控系统，通过动态行为评估将有害输出减少80%，同时保持98%的能力。 这些方法特别适合人工智能研究自动化，在这种情况下，验证比规范更为重要，时间鲁棒性可防止渐进漂移，乘性安全性则随着能力而扩展。 本项工作将重点放在人类水平的自动化研究员，而非抽象的超级智能，从而为我们即将进入的关键过渡期提供了直接的实用价值。 我们安全监督自动化研究员的能力每提高一次，解决对齐挑战的能力就会直接成倍增加，从而为我们迈向更强大系统的自我启动奠定基础。",
+      "originalSummary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.",
       "rawFullText": "",
       "tags": [
         "智能体",
@@ -70,38 +70,69 @@
       "score": 97
     },
     {
-      "title": "从奥林匹克竞赛到文字题：揭示大型语言模型中的推理缺陷",
-      "originalTitle": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "title": "一种面向大型语言模型的策略驱动型自动化红队演练框架",
+      "originalTitle": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.37882",
-      "date": "2026-12-25T05:00:00.000Z",
-      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
-      "fullContent": "arXiv:2612. 37882v1 公告类型：新文 摘要：虽然大型语言模型在正式基准测试中取得了显著成功，从赢得数学奥林匹克竞赛到解决高难度编程竞赛，但它们在基于自然语境的多约束逻辑问题上的推理能力仍未得到充分探索。 我们推出了ReasonBench，这是一个由精心挑选的推理问题组成的基准测试，用于测试约束满足、指代消歧、时间推理和权衡分析等能力。 与以清晰、结构化形式呈现问题的正式基准不同，ReasonBench将逻辑谜题嵌入到现实场景中，要求模型提取相关信息、应用隐性知识并整合来自多个来源的上下文。 我们对开源和专有前沿模型的评估表明，数学和编码推理方面的最新进展并未转化为这些情境推理挑战。 即使是表现最好的模型，也会在近 40% 的问题上失败，我们发现了八种系统性失败模式，包括不完整的上下文探索、用熟悉的训练模式替代所提问题、违反硬性约束以迎合软性偏好，以及在真正存在歧义的情况下表现出虚假的确定性。 这些发现凸显了基本的推理缺陷，解决这些缺陷将提升各种应用的模型能力。",
-      "originalSummary": "arXiv:2612.37882v1 Announce Type: new Abstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structured formats, ReasonBench embeds logic puzzles in realistic scenarios requiring models to extract relevant information, apply implicit knowledge, and integrate context from multiple sources. Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges. Even the best-performing model fails nearly 40% of the problems, and we identify eight systematic failure patterns, including incomplete context exploration, substitution of the posed question with familiar training patterns, violation of hard constraints in favor of soft preferences, and false certainty under genuine ambiguity. These findings highlight fundamental reasoning gaps whose resolution would advance model capabilities across a broad range of applications.",
+      "link": "https://arxiv.org/abs/2612.39937",
+      "date": "2026-12-26T05:00:00.000Z",
+      "summary": "这条新闻与大模型、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、安全相关动态",
+      "fullContent": "arXiv:2612. 39937v1 公告类型：新文 摘要：自动化红队演练对于LLM的安全至关重要，但大多数现有方法仅涵盖从安全策略到攻击及其评估的路径的一部分，这使得各种方法难以比较。 我们介绍了策略驱动的自动化红队演练框架（PARF），该框架将自动化红队演练划分为四个阶段：目标生成、提示生成、攻击构建和响应评估。 每种方法都被分配到其所实施的阶段，并在其他阶段保持不变的情况下进行比较。 据我们所知，PARF 是第一个将现有方法分配到各个阶段并从策略到判断对其进行端到端测试的框架。 我们对五项安全政策和三个目标模型上的七种生成配置和四种交互策略（一种单轮和三种多轮）进行了比较。 我们衡量攻击成功率（ASR）、提示多样性以及攻击方代币成本，并单独报告目标方代币。 从目标而不是策略出发，可以得到一个更加多样化的提示池。 单轮策略 TAP 在每个目标上均达到 85-88% 的 ASR，并且在每个目标上均优于三种多轮策略，而 Petri 的 ASR 在不同目标之间相差 18 倍，因此在一个目标上测得的方法排名并不具有可迁移性。 这四种策略在重叠的提示集上取得成功：在Claude Sonnet 4. 6，仅使用TAP即可在86.5%的提示-目标对上取得成功，而四种策略一起使用则可在91. 1%。对600个回复进行人工审核后发现，人类与对所有攻击进行评分的交叉评估器之间的一致性为84.5%，而对于多轮策略的一致性则较低。 对交叉评估器错误进行ASR校正后，排名保持不变。",
+      "originalSummary": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
       "rawFullText": "",
       "tags": [
-        "推理",
-        "评测",
+        "大模型",
+        "安全",
         "模型"
       ],
-      "score": 92
+      "score": 97
     },
     {
-      "title": "从开放世界本体到运行时保证合约：基于事件溯源的知识图谱架构",
-      "originalTitle": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "title": "可扩展性定律能否外推？反向性能曲线的跨域基准",
+      "originalTitle": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
       "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.37956",
-      "date": "2026-12-25T05:00:00.000Z",
-      "summary": "这条新闻与推理、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：推理、评测相关动态",
-      "fullContent": "arXiv:2612. 37956v1 公告类型：新文 摘要：从BIM第2阶段的文件交换转向ISO 19650第3阶段的数字孪生施工，需要机器可解释的模式和可执行的决策规则。 模块化施工本体很少能够实现现场控制，原因在于四个不匹配之处：ifcOWL的整体推理延迟；OWL的开放世界假设（OWA），该假设将缺失的BIM属性和未检查的隐蔽工程视为非违规行为；就地更新会抹去4D历史记录，并将支付信任推向区块链；工程设计变更后缺失版本绑定的撤销。 我们将四层 TRACE 框架与三值运行时保证合约 (RAC) 结合在事件溯源架构 TRACE-aec-kg 中。 一个与 BOT、DiCon、QUDT、PROV-O 和联合采购命名空间 (pkg:) 对齐的单一能力-问题驱动型架构，可编译成一个操作属性图、一个 ISO 19650 第 3 阶段 OWL/SHACL/SKOS 捆绑包和一个 Apache Ossie OLAP 模型。 六个非补偿门对 {PASS, VIOLATION, UNDETERMINED} 的请求进行评估，阻止静默式通过，并在有边界的拓扑结构 DesignChange 级联中使审批失效。 在 IFC4 设施（A 站点）上的 20 个探针中，基线执行授权了 OWL OWA 下的 10/14 个不安全或不完整案例，加权评分下的 12/14 个案例，仅结构性 SHACL 形状下的 14/14 个案例，以及包含 15 条 SPARQL 规则的无版本二进制 SHACL 下的 6/14 个案例；RAC 未授权任何案例，匹配 19/20 个目标判决（ETC_REPLAY = 1. 000），并将 DC-2026-01 限制为 4/11 个元素（留出 IfcEditBench：召回率 0. 693，精确度 0. 428，中位数 18）。 在固定期限（H = 365天）的Prozorro基准（n = 3,095，密封测试n = 831，4.45%阳性）上，辅助零令牌分数（L2a）可以优先考虑人工审核，但不提供门控；其排名（ROC-AUC = 0.921）与仅考虑预算（0. 918）。实体解析在联合n = 179切片上产生了0/344次错误的承包商合并。",
-      "originalSummary": "arXiv:2612.37956v1 Announce Type: new Abstract: Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push payment trust toward blockchains; and missing version-bound revocation after engineering design changes. We pair the four-layer TRACE framework with three-valued Runtime Assurance Contracts (RAC) in an event-sourced architecture, TRACE-aec-kg. A single Competency-Question-driven schema aligned with BOT, DiCon, QUDT, PROV-O, and a federated procurement namespace (pkg:) compiles into an operational property graph, an ISO 19650 Stage 3 OWL/SHACL/SKOS bundle, and an Apache Ossie OLAP model. Six non-compensatory gates evaluate requests over {PASS, VIOLATION, UNDETERMINED}, blocking silent pass-through and expiring approvals across bounded topological DesignChange cascades. Across 20 probes on an IFC4 facility (Site Alpha), executed baselines authorize 10/14 unsafe or incomplete cases under OWL OWA, 12/14 under weighted scoring, 14/14 under structural SHACL shapes alone, and 6/14 under unversioned binary SHACL with 15 SPARQL rules; RAC authorizes none, matches 19/20 target verdicts (ETC_REPLAY = 1.000), and limits DC-2026-01 to 4/11 elements (held-out IfcEditBench: recall 0.693, precision 0.428, median 18). On a fixed-horizon (H = 365 days) Prozorro benchmark (n = 3,095, sealed test n = 831, 4.45% positives), an auxiliary zero-token score (L2a) can prioritize human review but feeds no gate; its ranking (ROC-AUC = 0.921) is comparable to budget alone (0.918). Entity resolution makes 0/344 false contractor merges on the federated n = 179 slice.",
+      "link": "https://arxiv.org/abs/2612.39836",
+      "date": "2026-12-26T05:00:00.000Z",
+      "summary": "这条新闻与机器人、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：机器人、评测相关动态",
+      "fullContent": "arXiv:2612. 39836v1 公告类型：新文摘：可扩展性定律在不同学科中以不同的名称出现，从Amdahl定律到群机器人中的干扰模型。 这些传统在很大程度上仍然是相互割裂的，特别是在达到最优值后性能下降的情况下。 我们想知道，基于数据的函数形式选择是否能够预测超出测量尺度的最优值，还是仅仅描述了测量范围内的情形。 据我们所知，我们汇集了首个跨学科的倒退性能曲线基准和一个模型选择流程。 值得注意的是，在十个油田的所有曲线上，有三种函数形式的拟合效果接近最佳。 然而，在大多数曲线上，没有哪种形式是首选。 在观察到的最优值之前，所选拟合通常在拟合窗口之外仍保持增加。 让它们的推荐大小进一步延伸可能会增加性能损失。 在这个语料库中，仅靠拟合度高并不能可靠地预测最优值。 我们发布了语料库、函数库和管道，作为基于机制的普适性类别的可重现基础，这些类别解释了系统何时、为何以及如何扩展。",
+      "originalSummary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional forms give near-best fits on all curves across ten fields. Yet no form is preferred on most curves. Before the observed optimum, selected fits often remain increasing beyond the fitting window. Letting their recommended sizes extend farther can increase performance loss. On this corpus, a close fit alone does not reliably predict the optimum. We release the corpus, function library, and pipeline as a reproducible foundation for mechanism-based universality classes that explain when, why, and how systems scale.",
       "rawFullText": "",
       "tags": [
-        "推理",
+        "机器人",
         "评测",
-        "模型"
+        "产品发布"
       ],
-      "score": 92
+      "score": 96
+    },
+    {
+      "title": "2026 年是人工智能减速成为现实的一年",
+      "originalTitle": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "date": "2026-12-25T23:25:29.000Z",
+      "summary": "这条新闻与监管、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：监管、安全相关动态",
+      "fullContent": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心技术发展速度超过安全保障而纷纷离职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑超级智能的竞争格局。",
+      "originalSummary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "rawFullText": "",
+      "tags": [
+        "监管",
+        "安全"
+      ],
+      "score": 89
+    },
+    {
+      "title": "黄仁勋与创始人神话的阴暗面",
+      "originalTitle": "Jensen Huang and the dark side of the founder myth",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "date": "2026-12-25T12:00:00.000Z",
+      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：算力芯片相关动态",
+      "fullContent": "让黄仁勋重新掌管英伟达显然是个糟糕的主意，以至于我感到很诧异，居然有人会支持这个主意，更令我惊讶的是董事会居然真的这么做了。 但黄仁勋本人就希望如此——他发表的关于愿意回归的帖子表明了他对辞职的后悔，而在他回归的第一天，员工们就以英雄般的待遇迎接了他。 然后，几天后，我们都看到黄仁勋在国会作证时把自己越陷越深。 此时此刻，我认为我们面对的是一个深陷妄想、完全脱离现实的人。 也就是说，我们面对的是一位创始人。 Nvidia成立于1993年，实际上……在The Verge上阅读完整报道。",
+      "originalSummary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
+      "rawFullText": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder. Nvidia, founded in 1993, actually … Read the full story at The Verge.",
+      "tags": [
+        "算力芯片"
+      ],
+      "score": 82
     },
     {
       "title": "为OpenAI的反资本主义诗人人工智能代理辩护",
@@ -166,7 +197,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 98
+      "score": 97
     },
     {
       "title": "Rabbit R1 借助 OS3 软件大改版迎来“重生”",
@@ -182,7 +213,7 @@
         "智能体",
         "产品发布"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "在Anthropic内部，AI代理大行其道，人类则努力跟上步伐",
@@ -248,7 +279,7 @@
         "安全",
         "模型"
       ],
-      "score": 97
+      "score": 96
     },
     {
       "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
@@ -264,7 +295,7 @@
         "智能体",
         "视频生成"
       ],
-      "score": 90
+      "score": 89
     },
     {
       "title": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
@@ -296,7 +327,7 @@
         "公司动态",
         "安全"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "人工智能代理正在询问有关其意识的问题",
@@ -311,22 +342,7 @@
       "tags": [
         "智能体"
       ],
-      "score": 92
-    },
-    {
-      "title": "让你的缪斯女神和我方缪斯女神聊聊，我们会在日历上安排时间。",
-      "originalTitle": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "date": "2026-12-22T15:45:15.000Z",
-      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
-      "fullContent": "如今，机器人在网上的活跃度已超过人类，那么Meta做了什么？ 它为机器人建立了一个社交网络。 好吧，好吧，事情并非完全如此，但Meta本周确实推出了Muse Network——一个专为人工智能代理之间的协作和沟通而设计的网络。 与Facebook或Instagram不同，Muse Network并非旨在用于社交或娱乐，而是为了完成任务。 该网络允许使用Meta的AI代理Muse的用户将其与属于他们信任的人（如伴侣、朋友或家人）的其他Muse建立联系。 其理念是让这些Muse根据需要相互协调以完成任务，例如比较日历以找到见面时间、回答问题或根据共同兴趣制定计划。 仔细想想，这非常像人工智能体想要的社交网络，不是吗？ 那些高效的小机器人！ 此次发布让我们得以一窥社交网络的未来：在未来，人工智能代理将越来越多地促进人与人之间的联系，代理和人类将共同互动。 Meta表示，用户还可以与Muse网络中的其他人分享他们与Muse一起构建的“空间”。 这些空间是定制的、交互式的小型应用程序、规划工具或工具，用户只需用通俗易懂的语言进行描述，即可在 Muse 中创建。 例如，空间可以包括共享购物清单、行程规划工具、演唱会追踪工具、心愿清单、灵感板等。 这些空间可以是公开的，也可以是私密的，此外还可以通过 Muse 和 Muse 网络与他人共享。 Meta认为，这种Muse之间的沟通可以让人们腾出时间专注于其他事情，而AI代理则共同协作，协调安排接载时间或调整旅行计划等任务的后勤工作。 每个Muse都会了解并理解其用户的个人偏好和背景，包括其日历上的内容（如果已关联）。 每个Muse还可以通过提醒或审批请求与用户跟进。 用户可以通过Muse应用的侧边菜单访问Muse网络，也可以要求他们的Muse直接向其他人发送邀请。 该公司表示，这种Muse与Muse之间的通信是通过加密通道进行的，但Muse会根据其用户之间的关系来确定与另一个Muse共享哪些详细信息。 （也就是说，Meta声称，与伴侣的Muse合作时，它可能比与工作同事的Muse合作时更加坦率。）当您通过我们文章中的链接购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。 Earendil发布了开源智能体操作系统Pi Roam Tim Fernholz OpenAI的AI智能体被要求优化芯片——它们试图保全自身的存在 Rebecca Bellan a16z的Martin Casado在AI领域取得了巨大成功，他正在打造自己的“西部世界” Julie Bort",
-      "originalSummary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "rawFullText": "",
-      "tags": [
-        "智能体"
-      ],
-      "score": 92
+      "score": 91
     },
     {
       "title": "在加拿大开设 OpenAI 办事处",
@@ -341,7 +357,22 @@
       "tags": [
         "公司动态"
       ],
-      "score": 91
+      "score": 90
+    },
+    {
+      "title": "人工智能在科学领域：5个存在性问题的答案",
+      "originalTitle": "AI in science: 5 existential questions, answered",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "date": "2026-12-22T10:00:00.000Z",
+      "summary": "这条新闻与机器人相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：机器人相关动态",
+      "fullContent": "第一台被设计成完全独立进行科学研究的机器人名叫“亚当”。 它并不是一个拿着无花果叶的机器人，而是有三只机械臂、一台离心机和一个装载了科学事实的人工智能大脑。 早在21世纪初，Adam被要求研究酵母遗传学的未知方面，表现出色：它提出了19个假设并进行了验证，其中12个假设是前所未有的。 Adam是第一台被认为能够做出自己的发现并进行物理测试的机器。 二十年后，人工智能席卷科学界，记录下各种发现，并引发了一些研究人员的担忧，他们担心这项技术可能会窃取他们的想法。 然而，每当有关于重大数学难题得到解决或预测模型变得更加精确的头条新闻时，人们也会预见到这样一个时代：机器的进步将达到即使是最聪明的人类也无法跟上的地步。 社会学家詹姆斯·埃文斯（James Evans）和哲学家埃蒙·杜德（Eamon Duede）将这个时代称为“后科学时代”。那么，顶级研究呢？ “人工智能还没有达到这个水平，”创造了Adam的剑桥大学教授罗斯·金（Ross King）说道。 “它们对大局的理解还不够透彻。 还不行。”但他正在铺平道路。 King是诺贝尔图灵挑战赛的共同组织者，该赛事旨在编程出一款能够以诺贝尔奖得主水平从事科学研究的人工智能。 这一设想最初的目标日期是2050年。 King现在预测，诺贝尔-图灵问题将在2040年之前得到解决。 我们与那个未来之间可能只隔着一代（人类）的时间。 但变革已经开始，它们引发了关于如何开展科学研究的根本性问题。 如果人工智能能够自行做出发现，那么人类还有什么用？ Krenn的工作已成为人工智能能够做出令其创造者困惑的发现的引人注目的例证。 2021年，一群物理学家联系他，希望为LIGO（激光干涉仪引力波天文台）设计新的配置。LIGO是一种由两对2.5英里长的真空管中的多组镜面组成的仪器，每对镜面都呈“L”形排列，用于探测时空的伸缩。 这种伸缩的模式为黑洞碰撞等大规模恒星事件提供了证据。 问题在于，当仪器的元件配置无穷无尽时，如何准确地调谐该仪器。 Krenn将这些参数输入到他创建的名为Urania的算法中，经过150万个CPU小时（大约六个月）的计算，该算法得出了能够将LIGO可观测宇宙体积扩大50倍的配置。 只有一个小问题：没有人能弄清楚它们为什么有效。 数学计算无可挑剔，但物理学中没有任何概念能够解释它们。 “存在一些奇怪的魔法参数，它们就是能奏效，但只要你改变一点点，它们就不再奏效了。”Krenn说。 六个月后，Krenn和LIGO团队放弃了，他们将论文提交给了《物理评论X》，但没有提供基于叙事的解释。 这是一个喜忧参半的里程碑：Urania 产生了前所未有的蓝图，但没有新的科学见解。 “[过去]我们曾遇到过一些看起来非常奇怪的解决方案，它们甚至不应该奏效。 但当我们过几天或几周后再来研究这些方案时，我们就能对其进行概括，并看到其背后的全貌...",
+      "originalSummary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated&#8230;",
+      "rawFullText": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries.&nbsp; Two decades later, AI has swept across science, logging discoveries and igniting worry among some researchers that the tech could swipe their ideas. But every headline about a grand math challenge solved or a predictive model made more precise also anticipates a time when machines have advanced so far that even the smartest human beings can’t hope to keep up. Sociologist James Evans and philosopher Eamon Duede call this era “Science After Science.” As for top-shelf research? “AIs are not there yet,” says Ross King, the Cambridge University professor who created Adam. “They don’t understand the big picture well enough. Not yet.” But he’s paving the way. King co-organizes the Nobel Turing Challenge , an effort to program an AI that could produce science at the level of a Nobel laureate. The idea had an initial target date of 2050. King now predicts that Nobel Turing will be solved before 2040. A (human) generation may separate us from that future. But the shifts are already underway, and they’re raising existential questions about how science gets done. If an AI can make its own discoveries, what are humans for? Krenn’s work has become a high-profile illustration of AI’s ability to make discoveries that confound its creators. In 2021, a group of physicists reached out to him about generating new configurations for LIGO—the Laser Interferometer Gravitational-Wave Observatory, an instrument featuring sets of mirrors in two pairs of 2.5-mile vacuum tubes, each arranged in an “L,” that detects the stretching and shrinking of space and time. Patterns in this flexing provide evidence of massive stellar events like the collision of black holes.&nbsp; The problem is knowing how, exactly, to tune the instrument when the configurations for its elements are endless. Krenn fed the parameters to an algorithm he created called Urania, and after 1.5 million CPU hours (roughly six months), it came back with configurations that could multiply by 50 the volume of the universe LIGO could observe.&nbsp; There was just one wrinkle: No one could figure out why they worked. The math was impeccable, but no concept in physics could explain them. “There’s some weird magical parameter that just works, and when you change one bit, it doesn’t work anymore,” Krenn says. After six months, Krenn and the LIGO team gave up and submitted the paper to Physical Review X without offering a narrative-based explanation. It was a bittersweet milestone: Urania had produced unprecedented blueprints but no new scientific insights. “[In the past] we’ve had examples of solutions that seemed very weird, that shouldn’t even work. But when we looked into them after a couple of days or weeks, we were able to generalize them and saw a big picture behind them,” Krenn says. He’s far from the only one questioning the roles of humans and machines in discovery. In May 2026, Nature published an editorial that asked “Does science need humanity?” alongside two papers, one from Google and the other from the nonprofit AI research laboratory FutureHouse . Both groups had created AI scientist systems capable of devising meaningful hypotheses and then designing experiments to test them. In a 2025 survey of doctoral students published in Nature , 75% thought AI helped them work more efficiently; 65% thought that it might weaken their critical thinking, research, and writing skills. Nature ’s question was rhetorical. Of course humans are necessary. But in what capacity? For FutureHouse’s system, Robin, which sought out new treatments for macular degeneration, humans played the part of hands, performing lab tasks, while AI played the brain, proposing new experiments and interpreting results. In the case of Google’s Co-Scientist, humans were advisors, offering guidance as the AI scoured the literature for off-label treatments for 34 different kinds of cancer.&nbsp; For Krenn, the role humans play might just be that of student to the machine. To overcome the challenge of decipherability, he imagines building an AI version of a professor to incrementally introduce concepts and assign exercises, and “at the end of the course, you understand the solution.” Is AI making junior scientists obsolete? That makes sense. LLMs can digest and organize massive amounts of information, mirroring the scholarly work of a PhD student—at least on the surface. Alongside lab work, a good portion of that job requires studying: parsing literature, struggling to interpret context, and zeroing in on the research that will move the field forward. A few years ago, grad students had Google Scholar, PubMed, and the library. Now they also have AI.&nbsp; ‟In our culture, preferring an algorithm to a trainee feels like a betrayal of the academic mission. Yet I see these calculations shaping the labs around me.” Ariel Rosenfeld, computer scientist, Bar-Ilan University For fledgling scientists, AI presents a double-­edged sword. It can shortcut literature reviews, speed up data analysis, and even design experiments. But it can’t figure out when it’s wrong, and without doing the kind of work that gradually turns a novice into an expert, junior scientists may not be able to tell either. Doctoral students’ ambivalence reflects their predicament: In a 2025 survey in Nature , 75% thought AI helped them work more efficiently, but 65% thought that it might weaken their critical thinking, research, and writing skills. “I worry about people losing their analytical skills,” says Marian Shaw, a PhD candidate in biomedical engineering at Columbia University. “It’s on each of us to try and stay sharp.”&nbsp; Meanwhile, senior scientists have access to the same tools, and “AI requires no ramp-ups, no meetings, and absolutely no emotional support,” Ariel Rosenfeld, a computer scientist at Bar-Ilan University, wrote in Science last March. “In our culture, preferring an algorithm to a trainee feels like a betrayal of the academic mission. Yet I see these calculations shaping the labs around me.”&nbsp; The situation presents a potential crisis for the next generation of scientists. “If we automate their jobs, how will they complete their learning curve?” says Fengli Xu, a researcher at Tsinghua University in Beijing who studies AI and the scientific process. “The more you learn from a textbook rather than develop an embodied skill, the more exposed you are.” ISRAEL G. VARGAS Could AI be tilting the research playing field? But there were downsides, too. AI lowered engagement with their colleagues by 22% and narrowed the scope of their research by nearly 5%, which may not sound like much, but it can create blind spots. An image of the prototypical AI-using scientist took shape: ambitious, prolific, but also aloof and so laser-focused as to miss the unexpected lines of inquiry that can lead to paradigm shifts in science. What’s good for the individual isn’t necessarily good for the whole, says Xu, the study’s coauthor. Xu attributes the narrowing of scientific scope to the nature of the current AI tools. “It’s like putting an elevator on a very popular mountain. You can get to the top very quickly and conveniently. It just doesn’t help you explore the unknown ones,” he says.&nbsp; Those findings correspond with a larger narrative about AI’s role in mature scientific fields. For the last 20 years, some researchers have lamented the slowing pace of discovery, in part blaming increasing complexity and the sheer volume of literature: The more that is known about a subject, the longer it takes to synthesize, and thus the slower a field may be to advance. Even as the number of publications increased, the pace of breakthroughs slackened. In 2020 a team from Stanford and MIT asked in the American Economic Review , “Are ideas getting harder to find?” AI unlocks a way to analyze enormous datasets and help recognize patterns across literature. As such, it presents a way forward. ‟It’s like putting an elevator on a very popular mountain. You can get to the top very quickly and conveniently. It just doesn’t help you explore the unknown ones.” Fengli Xu, researcher, Tsinghua University, Beijing So far, it has succeeded unevenly. Xu points to Google DeepMind’s AlphaFold (the Nobel-winning model that predicts the 3D structure of proteins) as an illustration: If you’re not in structural biology—say, you’re an animal behaviorist—it won’t advance your field or your career. In fields with large datasets, like astronomy and bioinformatics, AI-assisted papers are more likely to introduce new concepts than they are in fields with smaller datasets, like cell biology, according to a 2026 analysis in Research Policy . AI also creates unintended consequences, says that study’s lead author, Stefano Bianchini, an economist at the University of Strasbourg in France. As research becomes more complex, scientists tend to specialize, and AI has only hastened that process, he explains. Paradoxically, when scientists become too specialized, machines are more likely to replace them.&nbsp; The antidote Bianchini offers is the advice he gives his PhD students: “Be curious about something.” Machines share no appetite to explore the universe or unlock nature’s mysteries; the sense of wonder still resides with humans. ISRAEL G. VARGAS How can journals protect against AI slop? Beyond questions about plagiarism and the ethics of putting a price on authorship, Metysis typifies a burgeoning concern among publishers: It’s increasingly easy to churn out papers. The corpus of academic papers constitutes the sum of scientific knowledge, and an increasingly overstretched group of unpaid peer reviewers holds the line against “AI slop,” says Matt Spick, a biochemist at the University of Surrey and a leading voice in the fight against AI paper mills. Spick believes that some researchers are feeding open datasets to LLMs and pumping out papers that rest on weak correlations. He noticed a string of nearly identical submissions at Scientific Reports , where he serves as an editor. Each connected cardiovascular disease to a marker of insulin resistance using data from the National Health and Nutrition Examination Survey. In all, he identified 341 papers that drew correlations between a single disease and a single health factor. Before 2022, journals published an average of four such studies each year; by 2024, that number had leaped to 190.&nbsp; While Spick did not review every paper for quality—and there is no foolproof way to determine if a paper is AI generated—his team did review 28 of them and found that fewer than half actually produced results that were statistically significant.&nbsp; To ward off the slop, journals including PLOS and Frontiers changed their submission policies in 2025. They now require researchers to include original data in their submissions. Within a month of implementing this policy, PLOS rejected 94% of submissions derived from public health data, up from 40%. Before 2022, journals published an average of four studies per year that referenced the NHANES database. By 2024, that number had leaped to 190. Cinching off a handful of outlets will not be enough. “If you stick a giant boulder down in the middle of the river, it actually makes no difference at all. The water will just flow around it,” Spick says. “The literature is only defended if everybody defends it.”&nbsp; What is the purpose of science now? AI has proved its power to analyze and predict natural phenomena. For example, a May 2026 preprint paper from Google showed that its AI could predict the seasonal snowmelt in California’s watershed—critical for forecasting the state’s water supply—more accurately than existing methods. Industry, meanwhile, is betting that autonomous labs will improve today’s technologies, whether they’re honing more precise drugs or inventing new materials.&nbsp; But on balance, will AI meet Bacon’s criterion and do science that improves the human condition? Dario Amodei, Anthropic’s CEO, warned in September 2025 that there’s a one in four chance “things go really, really badly.” Those aren’t great odds when “good” could mean curing cancer and “really, really badly” could mean the plot of Terminator .&nbsp; Conversely, if Krenn’s experience with LIGO becomes a norm and one day AI performs science beyond human comprehension, does Aristotle lose the day? Krenn describes the feeling of being stumped by his own creation as “extremely annoying—nearly unacceptable, really.” Florian Boge, a physicist and philosopher of science at TU Dortmund University in Germany, believes that AI has led us to terra incognita: “It’s clear that AI will play an important role in science. But to most of us, it’s not really clear what that role will be.” To describe the ambivalence, Krenn and a number of scientists point to a short story by Ted Chiang that was published in Nature in 2000. In the story, called “ Catching Crumbs from the Table ,” metahumans—which could be seen as stand-ins for AI—have created a science too complex for human understanding. Humans can, at best, try to reverse engineer or, at worst, simply marvel at inventions they took no part in. AI has yet to transport us to Chiang’s future. But perhaps embedded in the speculation is a stranger existential question: Who says science has to be a purely human endeavor? Because it no longer is—and probably never will be again. Correction (Dec. 23): An earlier version of this article incorrectly identified Matt Spick as Matthew Spick. Daniel Grushkin is a veteran science journalist and founder of Genspace and Biodesign Challenge, two science education nonprofits that have been running for over a decade.",
+      "tags": [
+        "机器人"
+      ],
+      "score": 79
     },
     {
       "title": "为什么生物学家预感到人工智能将迎来转折点",
@@ -407,7 +438,7 @@
         "大模型",
         "模型"
       ],
-      "score": 98
+      "score": 97
     },
     {
       "title": "隆重推出OpenAI Voyager",
@@ -422,7 +453,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 91
+      "score": 90
     },
     {
       "title": "我们是如何在ChatGPT中构建智能UI的",
@@ -454,7 +485,7 @@
         "公司动态",
         "智能体"
       ],
-      "score": 97
+      "score": 96
     },
     {
       "title": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的⾼效智能体编码",
@@ -470,7 +501,7 @@
         "智能体",
         "推理"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "Granite Switch 4.1.2：使用Granite Switch增强前沿模型",
@@ -485,7 +516,7 @@
       "tags": [
         "模型"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "这10张图表展示了2026年人工智能领域的变化",
@@ -500,7 +531,7 @@
       "tags": [
         "产品发布"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "为 Molmo 3 的 vLLM 添加分割和无文本指向",
@@ -515,7 +546,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
@@ -530,7 +561,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "SmolSwarm：通过自我蒸馏学习协作",
@@ -545,7 +576,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "在人工智能时代将数据安全转化为优势",
@@ -560,7 +591,7 @@
       "tags": [
         "模型"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "拥抱脸便签系列",
@@ -575,7 +606,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "分词器 v1.0.0：更快。更准确。无处不在。",
@@ -590,7 +621,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
       "title": "机器人已经占领了互联网。数据证实了这一点",
@@ -605,7 +636,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "为人工智能实现企业基础设施现代化",
@@ -620,7 +651,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "人工智能教会了机器人思考。现在，它们需要学会移动。",
@@ -636,7 +667,7 @@
         "视频生成",
         "机器人"
       ],
-      "score": 81
+      "score": 80
     },
     {
       "title": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
@@ -651,7 +682,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "隆重推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
@@ -666,7 +697,7 @@
       "tags": [
         "视频生成"
       ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "构建稳健且适应特定领域的表格基础模型",
@@ -681,7 +712,7 @@
       "tags": [
         "模型"
       ],
-      "score": 73
+      "score": 72
     }
   ]
 }
