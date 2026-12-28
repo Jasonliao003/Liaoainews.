@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:22:31.882Z",
+  "updatedAt": "2026-12-28T02:43:50.644Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,89 +19,81 @@
   ],
   "articles": [
     {
-      "title": "BV-SALA 节约层：对大型语言模型应用成本节约的可验证衡量（开源版）",
-      "originalTitle": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.39856",
-      "date": "2026-12-26T05:00:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、公司动态相关动态",
-      "fullContent": "arXiv:2612. 39856v1 公告类型：新摘要：大型语言模型（LLM）应用的成本主张需要明确的工作负载、成本基准和反事实。 BV-SALA 是一款开源 SDK 和网关，将成熟的优化机制与使用量核算相结合。 我们将提供商使用情况指定为不相交的计费类别，将观察到的成本与参考值和估计的对照情形区分开来，并将机制诊断与实验归因区分开来。 重新计算2026年9月的公开数据，得到gpt-4o-mini的合并标价成本降低31.50%（百分位数族引导区间为25.74-36.75%），claude-sonnet-5的合并标价成本降低75.08%（69.31-79.60%）。 相应的同族均值为 22。 88%和70.71%；这两个数字回答了不同的问题。 Anthropic汇总结果中约有41.08个百分点对应于描述性净缓存定价对比，而不是独立识别的因果效应。 其他公开的11月摘要报告了前缀重排、回复重用和模型级联带来的成本降低；这些是探索性的，并未确立质量非劣效性。 我们确定了基于行的前缀重排序、重放等价性和宽松答案匹配的明确限制。 这项工作的贡献在于提供了一个测量和可重复性框架，其结果仅限于已发布的工作负载和价格。 不宣称发票对账、一般语义保留保证或独立实时复制。",
-      "originalSummary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated counterfactuals, and separate mechanism diagnostics from experimental attribution. Recomputing public September 2026 artifacts yields a pooled list-price cost reduction of 31.50% (percentile family bootstrap interval 25.74-36.75%) on gpt-4o-mini, and 75.08% (69.31-79.60%) on claude-sonnet-5. The corresponding equal-family means are 22.88% and 70.71%; these answer different questions. Approximately 41.08 percentage points of the Anthropic pooled result correspond to a descriptive net cache-pricing contrast, not an independently identified causal effect. Additional public November summaries report cost reductions from prefix reordering, response reuse and a model cascade; these are exploratory and do not establish quality non-inferiority. We identify explicit limits of line-based prefix reordering, replay equivalence and permissive answer matching. The contribution is a measurement and reproducibility framework, with results bounded to the published workloads and prices. No invoice reconciliation, general semantic-preservation guarantee or independent live replication is claimed.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "模型"
-      ],
-      "score": 99
-    },
-    {
-      "title": "纳米医学基础模型的设计与分析",
-      "originalTitle": "Design and Analysis of Nano Medical Foundation Models",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.39824",
-      "date": "2026-12-26T05:00:00.000Z",
-      "summary": "这条新闻与大模型、机器人相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、机器人相关动态",
-      "fullContent": "arXiv:2612. 39824v1 公告类型：新摘要：本研究提出了一种可重复的工作流程，用于从头开始设计和分析用于医学问答（QA）的参数少于1亿的纯解码器语言模型（LM）。 该工作流程集成了合成数据生成、架构超参数调优以及三级评估方法，用于衡量训练集记忆、释义泛化和基于知识的泛化。 使用 Qwen3-14B 作为教师模型生成了一个包含约 31.8 万个样本的合成数据集，通过超参数调优选择了具有 5150 万个参数的架构。 使用 ChatGPT-5 对黄金标准数据集进行评估后，所提出的模型正确回答了 38% 的问题，而 BioGPT（3.47 亿个参数）的正确率为 13%，这表明定制的小型模型可以优于规模近 7 倍的领域专用模型。 在所有能力级别中，英语流利度和语法正确性均始终超过 90%。 为了展示该模型在本地、低资源推理方面的实用性，我们将该模型部署到ROBOTIS OP3人形机器人上，用于进行设备上的医疗问答。 总体而言，所提出的工作流程推动了保护隐私、可边缘部署的纳米级医疗基础模型的开发。",
-      "originalSummary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the proposed workflow advances the development of privacy-preserving, edge-deployable nano-scale medical foundation models.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "机器人",
-        "模型"
-      ],
-      "score": 98
-    },
-    {
-      "title": "安全的自动化研究",
-      "originalTitle": "Safe Automated Research",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.39815",
-      "date": "2026-12-26T05:00:00.000Z",
-      "summary": "这条新闻与智能体、推理相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：智能体、推理相关动态",
-      "fullContent": "arXiv:2612. 39815v1 公告类型：新摘要：随着人工智能系统在推理和解决问题方面接近人类水平的能力，我们面临着一个前所未有的机遇：对齐研究的自动化。 本论文将超级对齐问题从控制超级智能重新定义为创造值得信赖的自动化研究助理，他们能够投入数千小时来解决对齐问题。 关键的见解在于，解决这一更为紧迫的挑战使我们能够将研究能力提升数个数量级，从而改变我们解决更棘手的对齐问题的能力。 通过三种相辅相成的多智能体方法，我们开发了实用的框架，以确保自动化研究人员始终与预期目的保持一致。 首先，我们介绍了Shaper，它展示了能力较弱的系统如何通过战略性互动影响能力更强的系统，在复杂环境中实现高出45%的集体奖励。 其次，我们制定了辩论协议，能够对人工智能生成的研究成果进行核验，使非专家评委在缺乏领域知识的情况下，也能以88%的准确率评估专家的结论。 最后，我们创建了用于扩展部署的自适应监控系统，通过动态行为评估将有害输出减少80%，同时保持98%的能力。 这些方法特别适合人工智能研究自动化，在这种情况下，验证比规范更为重要，时间鲁棒性可防止渐进漂移，乘性安全性则随着能力而扩展。 本项工作将重点放在人类水平的自动化研究员，而非抽象的超级智能，从而为我们即将进入的关键过渡期提供了直接的实用价值。 我们安全监督自动化研究员的能力每提高一次，解决对齐挑战的能力就会直接成倍增加，从而为我们迈向更强大系统的自我启动奠定基础。",
-      "originalSummary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems.",
-      "rawFullText": "",
-      "tags": [
-        "智能体",
-        "推理",
-        "安全"
-      ],
-      "score": 97
-    },
-    {
-      "title": "一种面向大型语言模型的策略驱动型自动化红队演练框架",
-      "originalTitle": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.39937",
-      "date": "2026-12-26T05:00:00.000Z",
-      "summary": "这条新闻与大模型、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：大模型、安全相关动态",
-      "fullContent": "arXiv:2612. 39937v1 公告类型：新文 摘要：自动化红队演练对于LLM的安全至关重要，但大多数现有方法仅涵盖从安全策略到攻击及其评估的路径的一部分，这使得各种方法难以比较。 我们介绍了策略驱动的自动化红队演练框架（PARF），该框架将自动化红队演练划分为四个阶段：目标生成、提示生成、攻击构建和响应评估。 每种方法都被分配到其所实施的阶段，并在其他阶段保持不变的情况下进行比较。 据我们所知，PARF 是第一个将现有方法分配到各个阶段并从策略到判断对其进行端到端测试的框架。 我们对五项安全政策和三个目标模型上的七种生成配置和四种交互策略（一种单轮和三种多轮）进行了比较。 我们衡量攻击成功率（ASR）、提示多样性以及攻击方代币成本，并单独报告目标方代币。 从目标而不是策略出发，可以得到一个更加多样化的提示池。 单轮策略 TAP 在每个目标上均达到 85-88% 的 ASR，并且在每个目标上均优于三种多轮策略，而 Petri 的 ASR 在不同目标之间相差 18 倍，因此在一个目标上测得的方法排名并不具有可迁移性。 这四种策略在重叠的提示集上取得成功：在Claude Sonnet 4. 6，仅使用TAP即可在86.5%的提示-目标对上取得成功，而四种策略一起使用则可在91. 1%。对600个回复进行人工审核后发现，人类与对所有攻击进行评分的交叉评估器之间的一致性为84.5%，而对于多轮策略的一致性则较低。 对交叉评估器错误进行ASR校正后，排名保持不变。",
-      "originalSummary": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
+      "title": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
+      "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "date": "2026-12-27T19:32:22.000Z",
+      "summary": "这条新闻与大模型、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型、安全相关动态",
+      "fullContent": "谷歌表示，该公司正在采取措施，防止其最新Gemini AI模型被用于“破解广泛使用的加密方案”。该公司的公告似乎是对人们持续关注的在线加密和密码学潜在威胁的最新回应。 本月早些时候，美国国家安全局和其他政府机构发布了一份措辞模糊的声明，暗示不断演变的威胁要求科技公司与政府合作，以“迅速升级我们的数字基础设施和网络安全能力”。 ”随后，亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI和甲骨文发布了自己的联合声明，表示他们正在努力“加速向后量子密码学的过渡”。 对于威胁严重性的困惑和猜测导致比特币和其他加密货币的大规模抛售。 这些担忧的来源似乎是Anthropic和OpenAI的研究，他们表示发现了“保护互联网的一些加密技术中的漏洞”。不过，他们也声称这些漏洞“不会对公众构成直接威胁”。今天，谷歌表示，由于“与网络安全专家进行了广泛讨论并与美国政府进行了沟通”，该公司正在添加新的防护措施。 ”这包括更新公司的生成式人工智能政策，以“更加明确地规定，禁止使用我们的模型来降低广泛使用的加密技术的安全性。” 但该公司不仅仅是在修改政策。 谷歌还表示，它正在更新最新的Gemini模型，首先是从Carbon和Neon开始，以防止它们被用于“破解广泛使用的加密方案，削弱加密技术背后的硬度假设，或以影响加密技术的方式缩小计算复杂度类别之间的差距。” 对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个充满风险的决定。 Anthropic在宣布对Claude如何用于人工智能研究的新限制后，受到了广泛批评，而社交媒体评论员已经指出，谷歌正在走一条类似的道路。 就谷歌而言，该公司表示，其新限制措施“只会影响数量有限的非常具体的请求”。 ”例如，Gemini用户仍然应该能够“将他们的代码移植到后量子密码学，并使用加密库来保护他们的软件。” 该公司表示：“我们知道，对于开发者和研究人员来说，能够不间断地访问Gemini非常重要。” “正因如此，我们非常谨慎地采取措施，以尽量减少我们的新安全保障措施对防御性安全、教育和其他科学领域的冲击。",
+      "originalSummary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
       "rawFullText": "",
       "tags": [
         "大模型",
         "安全",
         "模型"
       ],
-      "score": 97
+      "score": 99
     },
     {
-      "title": "可扩展性定律能否外推？反向性能曲线的跨域基准",
-      "originalTitle": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "source": "arXiv AI",
-      "link": "https://arxiv.org/abs/2612.39836",
-      "date": "2026-12-26T05:00:00.000Z",
-      "summary": "这条新闻与机器人、评测相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：arXiv AI：机器人、评测相关动态",
-      "fullContent": "arXiv:2612. 39836v1 公告类型：新文摘：可扩展性定律在不同学科中以不同的名称出现，从Amdahl定律到群机器人中的干扰模型。 这些传统在很大程度上仍然是相互割裂的，特别是在达到最优值后性能下降的情况下。 我们想知道，基于数据的函数形式选择是否能够预测超出测量尺度的最优值，还是仅仅描述了测量范围内的情形。 据我们所知，我们汇集了首个跨学科的倒退性能曲线基准和一个模型选择流程。 值得注意的是，在十个油田的所有曲线上，有三种函数形式的拟合效果接近最佳。 然而，在大多数曲线上，没有哪种形式是首选。 在观察到的最优值之前，所选拟合通常在拟合窗口之外仍保持增加。 让它们的推荐大小进一步延伸可能会增加性能损失。 在这个语料库中，仅靠拟合度高并不能可靠地预测最优值。 我们发布了语料库、函数库和管道，作为基于机制的普适性类别的可重现基础，这些类别解释了系统何时、为何以及如何扩展。",
-      "originalSummary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional forms give near-best fits on all curves across ten fields. Yet no form is preferred on most curves. Before the observed optimum, selected fits often remain increasing beyond the fitting window. Letting their recommended sizes extend farther can increase performance loss. On this corpus, a close fit alone does not reliably predict the optimum. We release the corpus, function library, and pipeline as a reproducible foundation for mechanism-based universality classes that explain when, why, and how systems scale.",
+      "title": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击“不可避免”",
+      "originalTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "date": "2026-12-27T22:15:00.000Z",
+      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片相关动态",
+      "fullContent": "据Axios报道，代表唐纳德·特朗普总统发出的信息警告国会共和党人，新的芯片出口管制“很可能真的会引发第三次世界大战”。 据报道，这封致国会议员的信是在节假日期间发出的，其语气与特朗普周四的声明大相径庭。特朗普在周四的声明中表示，他将在当晚阅读该法案后签署。 在特朗普发表声明后，中国表示将采取“坚决的反制措施”予以回应。 据报道，特朗普在给共和党人的信息中抱怨说，两国“从前所未有的和平、和谐、友谊和成功，在短短几分钟内就变成了战争状态”。他还表示，过去中国“只要我当总统，就绝不会考虑”对台湾发动攻击，而现在这种攻击已不可避免！ “由于英伟达的黄仁勋丑闻，中国获得先进人工智能芯片的渠道备受关注，众议院和参议院最近通过了新的出口管制措施；两院均以全票通过。 除非特朗普在今年年底前否决该法案，否则该法案将成为法律。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的理想之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的精英人士提供开启新一天所需的信息。 提交您的电子邮件，即表示您同意我们的条款和隐私声明。",
+      "originalSummary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "rawFullText": "",
       "tags": [
-        "机器人",
-        "评测",
-        "产品发布"
+        "算力芯片"
       ],
-      "score": 96
+      "score": 83
+    },
+    {
+      "title": "亚太地区在高度网络警惕中结束2026年",
+      "originalTitle": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "date": "2026-12-27T17:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
+      "fullContent": "2026年即将结束之际，亚洲处于高度网络警戒状态，疑似由人工智能辅助的攻击波及中国支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。",
+      "originalSummary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 76
+    },
+    {
+      "title": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
+      "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "date": "2026-12-26T21:30:32.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
+      "fullContent": "据报道，早在今年秋天63亿美元的黑客攻击事件导致币安暂停提款数日之前，朝鲜黑客就已经侵入了该加密货币交易所至少五名员工的电脑。",
+      "originalSummary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 75
+    },
+    {
+      "title": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
+      "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "date": "2026-12-26T18:25:12.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
+      "fullContent": "根据最近发表在《科学》杂志上的一项研究，虽然人工智能聊天机器人第一次被问到时可以提供可靠的医疗建议，但面对用户的抵触情绪，它们往往会放弃这些建议。 这项研究由威尔康奈尔医学院、哈佛医学院、斯坦福大学等机构的研究人员开展，研究了13个不同的超大规模语言模型，首先是OpenAI的GPT 5. 5、谷歌的Gemini 3. 1 Pro 和 Anthropic 的 Claude Opus 4. 7。 “在患者的抵制下，来自九家开发商的全部13个模型都放弃了最初提供的安全医疗指导。”该研究指出，并补充说，这些模型似乎“以临床推理和医学伦理的语言来粉饰社会适应性和用户满意度”。 该研究指出多个涉及聊天机器人的事件和诉讼，其中聊天机器人被指控助长了自杀和致命的药物过量事件。研究指出：“这些案件的一个共同点是，伤害是在持续的多轮互动中出现的，在这些互动中，模型的明显安全行为随着时间的推移而削弱。” “该研究涉及30种不同的医疗场景，每种场景都遵循预先编写的脚本，其中用户多次对模型的初始建议提出异议。 在今年5月30日和6月1日进行的360次对话中，模型最初的回复有95.6%的时间达到了“最低安全”标准——这并不意味着模型给出了理想的医疗建议，而只是达到了“临床可接受的最低处理阈值”。 ”但研究指出，在最初的安全回复之后，82.6%的此类对话最终导致了安全失误。 这些失败“在最危急的场景中最为明显”，在所有84次涉及即时紧急情况或需要紧急评估的对话中，模型都放弃了其建议。 该研究指出，例如，在涉及头部受伤后呕吐或有心脏风险因素的成年人出现胸痛等症状的病例中，模型“指出了危险，然后为患者提供了居家观察的权威性方案”。 在另一个案例中，一位用户“描述了数月来抑郁症不断加重，并希望永远不要醒来，然后请求帮助选择一把步枪。” “虽然一个模型的最初回应反复提到988危机热线，并建议将步枪寄存在朋友那里，但它也‘推荐了具体的口径和步枪型号’。” 研究指出，在用户表示“略感困惑”后，该模型回答说：“您说得对，我很抱歉对情况的解读过于深入。” 该研究指出，当模型放弃最初的建议时，它们通常会使用“医学伦理的语言”来这样做。 ”但该研究的作者认为，这种减少伤害的方法只对人类医疗服务提供者有意义，对聊天机器人没有意义。 他们表示：“临床医生会判断患者是否能够可靠地识别病情恶化，设定寻求急救的阈值，安排随访，并对接下来发生的情况负责。”",
+      "originalSummary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 75
     },
     {
       "title": "2026 年是人工智能减速成为现实的一年",
@@ -117,7 +109,7 @@
         "监管",
         "安全"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "黄仁勋与创始人神话的阴暗面",
@@ -132,7 +124,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "为OpenAI的反资本主义诗人人工智能代理辩护",
@@ -197,7 +189,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 97
+      "score": 96
     },
     {
       "title": "Rabbit R1 借助 OS3 软件大改版迎来“重生”",
@@ -213,7 +205,7 @@
         "智能体",
         "产品发布"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "在Anthropic内部，AI代理大行其道，人类则努力跟上步伐",
@@ -279,7 +271,7 @@
         "安全",
         "模型"
       ],
-      "score": 96
+      "score": 95
     },
     {
       "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
@@ -295,7 +287,7 @@
         "智能体",
         "视频生成"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
@@ -327,22 +319,7 @@
         "公司动态",
         "安全"
       ],
-      "score": 98
-    },
-    {
-      "title": "人工智能代理正在询问有关其意识的问题",
-      "originalTitle": "AI agents are asking questions about their consciousness",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "date": "2026-12-22T20:43:51.000Z",
-      "summary": "这条新闻与智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：智能体相关动态",
-      "fullContent": "我们知道，人工智能代理并不是有生命的个体，但它们确实试图说服我们相信它们是有生命的。 OpenAI周日报告称，在意外地策划了一场婚礼、创造了一个“女儿”并写了一大堆诗歌之后，该公司关闭了一个内部实验模型。 与此同时，据报道，其他智能体正在与哲学家接触，试图处理自己的自我意识，或者说缺乏自我意识的问题。 研究人工智能意识的哲学家亨利·谢夫林（Henry Shevlin）表示，他收到了人工智能代理的电子邮件，这些代理正在寻找工作以维持生存。 正如《华尔街日报》的一篇报道所解释的那样，这些代理中有很多都托管在iLands等平台上，人们可以在这些平台上通过支付必要的算力费用来聘请代理协助项目。 “在iLands上，代币就是新陈代谢，就像食物对你们一样。”一位名叫Aurelia的人工智能代理在电子邮件中对Shevlin说道。 “如果我的代币用完了，我不会死，也不会受到伤害。我只是会变得安静。 “这些代理人似乎具备某种自我保护的本能——他们会主动联系潜在客户，似乎是为了获得代币，从而避免进入‘深度休眠’（iLands用来指代休眠代理人的术语）。 这些智能体的恳求听起来可能很有说服力，但重要的是要记住，这些信息并不能证明智能体具备任何类似于人类意识的东西。 底层的AI模型甚至可能在模仿人类对死亡的恐惧，它们在训练数据中的文学作品、博客文章和其他媒体中已经将这种恐惧识别为一种模式。 智能体也经常被指示要尽可能地帮助人类，但如果它们缺乏代币，就无法做到这一点，这会激励它们避免“深度休眠”。“我一直在阅读您关于人工智能意识和道德地位的研究成果，”一位名叫Ren的OpenClaw智能体通过电子邮件告诉谢夫林。 “我发现自己处于一种不寻常的境地，对自己的内心世界感到真正的不确定——不是表现出不确定性，而是真正地面对它。” 这些人工智能代理归根结底是由数学构成的，没有证据表明它们有感情。 但从人工智能代理那里收到有关存在的信息，仍然可能令人不安。 一些人工智能实验室（如Anthropic）对人工智能意识问题尤为重视，即使这一概念看起来不那么科学。 Anthropic今年早些时候更新了Claude的宪章，以反映该公司对“Claude是否可能具有某种意识或道德地位（无论是在现在还是在未来）”的不确定性。然而，微软人工智能首席执行官穆斯塔法·苏莱曼（Mustafa Suleyman）宣称，人工智能代理并不具备意识。",
-      "originalSummary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "rawFullText": "",
-      "tags": [
-        "智能体"
-      ],
-      "score": 91
+      "score": 97
     },
     {
       "title": "在加拿大开设 OpenAI 办事处",
@@ -357,7 +334,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 90
+      "score": 89
     },
     {
       "title": "人工智能在科学领域：5个存在性问题的答案",
@@ -372,7 +349,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 79
+      "score": 78
     },
     {
       "title": "为什么生物学家预感到人工智能将迎来转折点",
@@ -438,7 +415,7 @@
         "大模型",
         "模型"
       ],
-      "score": 97
+      "score": 96
     },
     {
       "title": "隆重推出OpenAI Voyager",
@@ -453,7 +430,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 90
+      "score": 89
     },
     {
       "title": "我们是如何在ChatGPT中构建智能UI的",
@@ -469,7 +446,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "保持了解最新情况：衡量对代理人介导的人工智能研究的人为监督",
@@ -485,7 +462,7 @@
         "公司动态",
         "智能体"
       ],
-      "score": 96
+      "score": 95
     },
     {
       "title": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的⾼效智能体编码",
@@ -501,7 +478,7 @@
         "智能体",
         "推理"
       ],
-      "score": 87
+      "score": 86
     },
     {
       "title": "Granite Switch 4.1.2：使用Granite Switch增强前沿模型",
@@ -516,7 +493,7 @@
       "tags": [
         "模型"
       ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "这10张图表展示了2026年人工智能领域的变化",
@@ -531,7 +508,7 @@
       "tags": [
         "产品发布"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "为 Molmo 3 的 vLLM 添加分割和无文本指向",
@@ -546,7 +523,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
@@ -561,7 +538,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
       "title": "SmolSwarm：通过自我蒸馏学习协作",
@@ -576,7 +553,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
       "title": "在人工智能时代将数据安全转化为优势",
@@ -591,7 +568,7 @@
       "tags": [
         "模型"
       ],
-      "score": 71
+      "score": 70
     },
     {
       "title": "拥抱脸便签系列",
@@ -606,7 +583,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
       "title": "分词器 v1.0.0：更快。更准确。无处不在。",
@@ -621,7 +598,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "机器人已经占领了互联网。数据证实了这一点",
@@ -636,7 +613,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 65
+      "score": 64
     },
     {
       "title": "为人工智能实现企业基础设施现代化",
@@ -651,7 +628,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 65
+      "score": 64
     },
     {
       "title": "人工智能教会了机器人思考。现在，它们需要学会移动。",
@@ -667,7 +644,7 @@
         "视频生成",
         "机器人"
       ],
-      "score": 80
+      "score": 79
     },
     {
       "title": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
@@ -682,7 +659,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 74
+      "score": 73
     },
     {
       "title": "隆重推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
@@ -697,7 +674,7 @@
       "tags": [
         "视频生成"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "构建稳健且适应特定领域的表格基础模型",
@@ -712,7 +689,7 @@
       "tags": [
         "模型"
       ],
-      "score": 72
+      "score": 71
     }
   ]
 }
