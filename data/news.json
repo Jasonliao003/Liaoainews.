@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T02:43:50.644Z",
+  "updatedAt": "2026-12-29T04:35:46.673Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -18,6 +18,82 @@
     "免费翻译接口不保证稳定；失败时会使用缓存或中文兜底内容。"
   ],
   "articles": [
+    {
+      "title": "当 OpenAI 发布其路线图时：2027 年人工智能创始人的 5 大经验教训",
+      "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "date": "2026-12-28T20:33:01.000Z",
+      "summary": "这条新闻与公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态相关动态",
+      "fullContent": "随着OpenAI和Anthropic进军新市场，一位风险投资家和两位科技公司高管分享了五条经验，供希望在2027年保持竞争力并取得成功的AI初创企业创始人借鉴。",
+      "originalSummary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "rawFullText": "",
+      "tags": [
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "人工智能颠覆我们对文字世界信心的一年",
+      "originalTitle": "The year AI broke our faith in the written world",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "date": "2026-12-28T12:30:00.000Z",
+      "summary": "这条新闻与论文、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：论文、模型相关动态",
+      "fullContent": "人工智能写作无处不在：在同人小说网站和各大报纸的评论版上，在你从未听说过的小型文学期刊上，以及在你听说过的杂志上。 出版商正在召回那些作者被确凿指控使用人工智能的书籍；文学奖项正在颁发给那些可能由大型语言模型生成或在大型语言模型的协助下创作的故事。 这一切的核心是Pangram，这是一家成立于2023年的AI检测初创公司，其使命是“在生成式AI内容日益增多的情况下重建信任”。这确实是一项崇高的使命。 但Pangram并没有重建信任，反而正成为一个象征，代表着在无可救药的分裂中出现的裂痕……在The Verge上阅读完整报道。",
+      "originalSummary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
+      "rawFullText": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge.",
+      "tags": [
+        "论文",
+        "模型"
+      ],
+      "score": 86
+    },
+    {
+      "title": "猜词游戏能否让人工智能保持在可控范围内？",
+      "originalTitle": "Can a word-guessing game keep AI under control?",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "date": "2026-12-28T21:27:00.000Z",
+      "summary": "这条新闻与模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：模型相关动态",
+      "fullContent": "当OpenAI在2024年发布o1时，该模型在处理复杂的数学和编程问题方面明显优于GPT-4o。 然而，根据OpenAI现在希望用来衡量人工智能发展速度的一项指标，这两个模型看起来是相同的。 这种被称为困惑度的指标可以衡量人工智能模型对一段文本的后续内容预测得有多好。 根据人工智能评估小组METR的初步分析，尽管GPT-4o和o1背后的基础模型在推理能力上存在显著差异，但它们在第一阶段的训练中获得了完全相同的困惑度得分。 这是一个令人困惑的结果，也是随着研究人员开始认真对待这一概念作为人工智能安全工具而出现的众多奇怪盲点之一。 自OpenAI首席科学家Jakub Pachocki于11月提出使用困惑度来衡量人工智能的发展速度以来，困惑度已经成为人工智能安全领域最令人兴奋且最容易被误解的理念之一。 在最理想的情况下，困惑度提供了一种准确衡量尖端人工智能模型能力的方法，也许还能对其施加足够的限制，以使人类保持掌控。 但是，随着研究人员探索这在实践中如何运作，他们正在努力解决该指标本身存在的严重缺陷。 根据Pachocki的提议，人工智能公司可以基于困惑度商定共同的限制，从而有效地将它们约束在对研究速度的集体限制之下。 这是OpenAI和Anthropic一直在期望的事情，因为这两家公司都在寻找一种方法，既能掌控前沿发展步伐，又不放弃自身在尖端领域的地位。 除了该提案外，OpenAI还发布了多年的内部测量数据。 首席执行官萨姆·阿尔特曼称帕乔基的文章是“OpenAI一段时间以来发布的最重要的内容”。不到两周后，Anthropic也发布了自己的数据。 总体而言，这些披露信息提供了迄今为止最详细的视角之一，让我们得以了解人工智能在世界上两家顶级实验室中的发展速度。 但它们也表明，要让两家公司就划定界限达成一致有多么困难。 假设您正在阅读一个以“Jane wants an（简想要一个）”开头的句子。如果下一个词是“苹果”或“iPhone”，您可能不会眨一下眼睛。但如果下一个词是“星盘”，您可能会感到有点困惑。 “人工智能模型会进行类似的计算，为接下来可能出现的任何内容赋予概率。 困惑度衡量的是，在大量文本中，模型平均而言对实际出现的后续内容感到多大程度的意外。 越不感到意外，得分就越低。 这种猜测游戏就是当今的大型语言模型在一个名为“预训练”的过程中是如何起步的。 OpenAI 使用困惑度的对数版本（也称为预训练损失）来跟踪它们的表现。 多年来，随着这些得分的下降，OpenAI的模型在从编写代码到解决数学问题等各个方面都变得更加出色。",
+      "originalSummary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "rawFullText": "",
+      "tags": [
+        "模型"
+      ],
+      "score": 82
+    },
+    {
+      "title": "特朗普拒绝签署更严厉的人工智能出口管制法案，但将让其成为法律",
+      "originalTitle": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "date": "2026-12-28T15:13:10.000Z",
+      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：算力芯片相关动态",
+      "fullContent": "正如CNBC早些时候报道的那样，唐纳德·特朗普总统表示，他不会签署一项限制中国获得先进人工智能芯片的出口管制法案，但他将允许该法案成为法律。 特朗普周日在Truth Social上发帖称，这项新立法“方向错误”，将“对我们与中国的关系造成严重损害”。 “上周，由于对人工智能芯片走私的担忧加剧，以及英伟达首席执行官黄仁勋与一名疑似中国间谍的绯闻，国会一致通过了《2026年出口管制现代化法案》。 该法案包含一系列规则，禁止向中国销售英伟达最先进的Blackwell芯片，并要求特朗普……在The Verge上阅读全文。",
+      "originalSummary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" [&#8230;]",
+      "rawFullText": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC . In a Truth Social post on Sunday , Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" Congress unanimously passed the Export Controls Modernization Act of 2026 last week, driven by heightened AI chip smuggling concerns and Nvidia CEO Jensen Huang's affair with an alleged Chinese spy. It consists of a package of rules that bans the sale of Nvidia's most advanced Blackwell chips to China and requires the Trump a … Read the full story at The Verge.",
+      "tags": [
+        "算力芯片"
+      ],
+      "score": 82
+    },
+    {
+      "title": "人工智能竞赛将走向何方？",
+      "originalTitle": "The AI race to where?",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "date": "2026-12-28T12:00:00.000Z",
+      "summary": "这条新闻与安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：安全相关动态",
+      "fullContent": "无论我们试图通过人工智能实现什么目标，感觉我们的进展都不够快。 我们听到了很多关于这场浩大的AI竞赛的说法——这是一个妙不可言的万能借口，可以用来解释各种行为，从在计算上投入巨额资金和释放大量垃圾数据，到放松安全标准和加速开发一项就连其创造者都认为有不容忽视的几率会毁灭人类的技术。 人工智能公司、投资者和政界人士都希望您明白：这件事刻不容缓。 但究竟要争先恐后地做什么呢？ 一个被用来解释人工智能领域众多现象的概念，其本身却如此……在The Verge上阅读全文。",
+      "originalSummary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
+      "rawFullText": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity. AI companies, investors, and politicians all need you to understand: This is urgent. But a race to what , exactly? It's almost comical that a concept invoked to explain so much of what happens in AI is itself so po … Read the full story at The Verge.",
+      "tags": [
+        "安全"
+      ],
+      "score": 82
+    },
     {
       "title": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
       "originalTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -42,13 +118,13 @@
       "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
       "date": "2026-12-27T22:15:00.000Z",
       "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：算力芯片相关动态",
-      "fullContent": "据Axios报道，代表唐纳德·特朗普总统发出的信息警告国会共和党人，新的芯片出口管制“很可能真的会引发第三次世界大战”。 据报道，这封致国会议员的信是在节假日期间发出的，其语气与特朗普周四的声明大相径庭。特朗普在周四的声明中表示，他将在当晚阅读该法案后签署。 在特朗普发表声明后，中国表示将采取“坚决的反制措施”予以回应。 据报道，特朗普在给共和党人的信息中抱怨说，两国“从前所未有的和平、和谐、友谊和成功，在短短几分钟内就变成了战争状态”。他还表示，过去中国“只要我当总统，就绝不会考虑”对台湾发动攻击，而现在这种攻击已不可避免！ “由于英伟达的黄仁勋丑闻，中国获得先进人工智能芯片的渠道备受关注，众议院和参议院最近通过了新的出口管制措施；两院均以全票通过。 除非特朗普在今年年底前否决该法案，否则该法案将成为法律。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的理想之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的精英人士提供开启新一天所需的信息。 提交您的电子邮件，即表示您同意我们的条款和隐私声明。",
+      "fullContent": "据Axios报道，代表唐纳德·特朗普总统发出的信息警告国会共和党人，新的芯片出口管制“很可能真的导致第三次世界大战”。 据报道，这封致国会议员的信是在节假日期间发出的，其语气与特朗普周四的声明大相径庭。特朗普在周四的声明中表示，他将在当晚阅读该法案后签署。 在特朗普发表声明后，中国表示将采取“坚决的反制措施”予以回应。 据报道，特朗普在给共和党人的信息中抱怨说，两国“从前所未有的和平、和谐、友谊和成功，在短短几分钟内就变成了战争状态”。他还表示，过去中国“只要我当总统，就绝不会考虑”对台湾发动攻击，而现在这种攻击已不可避免！ “由于英伟达的黄仁勋丑闻，中国获得先进人工智能芯片的渠道备受关注，众议院和参议院最近通过了新的出口管制措施；两院均以全票通过。 除非特朗普在今年年底前否决该法案，否则该法案将成为法律。 每周工作日和周日，您都可以获得TechCrunch的精彩报道。 TechCrunch Mobility是您获取交通运输新闻和见解的理想之地。 初创企业是TechCrunch的核心，因此请每周接收我们最精彩的报道。 为有影响力的人物提供他们开始新一天所需的信息。 提交您的电子邮件，即表示您同意我们的条款和隐私声明。",
       "originalSummary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
       "rawFullText": "",
       "tags": [
         "算力芯片"
       ],
-      "score": 83
+      "score": 82
     },
     {
       "title": "亚太地区在高度网络警惕中结束2026年",
@@ -63,7 +139,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
@@ -72,13 +148,13 @@
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "date": "2026-12-26T21:30:32.000Z",
       "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "据报道，早在今年秋天63亿美元的黑客攻击事件导致币安暂停提款数日之前，朝鲜黑客就已经侵入了该加密货币交易所至少五名员工的电脑。",
-      "originalSummary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "fullContent": "据报道，早在今年秋天63亿美元的黑客攻击事件导致币安暂停提款数日之前，朝鲜黑客就已经攻破了该加密货币交易所至少五名员工的电脑。",
+      "originalSummary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "rawFullText": "",
       "tags": [
         "AI 热点"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
@@ -93,7 +169,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "2026 年是人工智能减速成为现实的一年",
@@ -109,7 +185,7 @@
         "监管",
         "安全"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "黄仁勋与创始人神话的阴暗面",
@@ -124,7 +200,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 81
+      "score": 80
     },
     {
       "title": "为OpenAI的反资本主义诗人人工智能代理辩护",
@@ -156,7 +232,7 @@
       "tags": [
         "大模型"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "OpenAI恢复测试曾写诗和举办婚礼的模型",
@@ -173,7 +249,7 @@
         "智能体",
         "模型"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "人工智能正在给人们带来极端的未来冲击",
@@ -189,7 +265,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 96
+      "score": 95
     },
     {
       "title": "Rabbit R1 借助 OS3 软件大改版迎来“重生”",
@@ -205,40 +281,7 @@
         "智能体",
         "产品发布"
       ],
-      "score": 87
-    },
-    {
-      "title": "在Anthropic内部，AI代理大行其道，人类则努力跟上步伐",
-      "originalTitle": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "date": "2026-12-23T18:51:10.000Z",
-      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、智能体相关动态",
-      "fullContent": "据员工和两份来自嵌入Frontier实验室的独立研究人员的新报告称，Anthropic这家首家上市的人工智能公司由数万名智能体运营，而人类正竭力追赶。",
-      "originalSummary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态",
-        "智能体"
-      ],
-      "score": 99
-    },
-    {
-      "title": "Claude 现在拒绝做大量数学题。",
-      "originalTitle": "Claude is refusing to do a ton of math now",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "date": "2026-12-23T15:13:22.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
-      "fullContent": "周一，Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6，这是该公司有史以来公开发布的两个最智能、最强大的AI模型。 显然，它们的能力如此强大，以至于该公司不得不对其进行限制。 Anthropic已禁止Claude协助预训练新的人工智能模型，并在生物学和数学等潜在风险领域实施了其所称的“保守”保障措施。 后者是现代密码学的基础，Anthropic对此尤为关注，因为它担心自己的模型可能被用于破解有助于保障互联网安全的加密技术。 “这使得Opus 5.6对……毫无用处……在The Verge上阅读全文。",
-      "originalSummary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards [&#8230;]",
-      "rawFullText": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure. \"This renders Opus 5.6 useless for m … Read the full story at The Verge.",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "产品发布"
-      ],
-      "score": 99
+      "score": 86
     },
     {
       "title": "献给另一台机器的十四行诗",
@@ -271,7 +314,7 @@
         "安全",
         "模型"
       ],
-      "score": 95
+      "score": 94
     },
     {
       "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
@@ -287,7 +330,37 @@
         "智能体",
         "视频生成"
       ],
-      "score": 88
+      "score": 87
+    },
+    {
+      "title": "生机勃勃的世界",
+      "originalTitle": "Animating worlds",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23T00:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：AI 热点相关动态",
+      "fullContent": "您即将看到的内容是由人类使用我们的 Voyager 模型之一创作的。 更深入地预览艺术家如何使用人工智能来创作和完善完全可编辑的动画。 我们正在分享更深入的预览，展示艺术家如何使用我们最先进的模型来帮助他们创作完全可编辑的动画。 在构建更智能的模型方面，最令我们兴奋的一点是，这有可能帮助更多人创作出美丽的作品。 编码和工具使用的进步使这些模型能够构建和动画化整个世界，同时让艺术家能够精确控制从场景光照到角色微笑时机的方方面面。 通过OpenAI Voyager ⁠ ，我们将让部分公司和研究机构更早地使用这些最先进的人工智能功能。 该计划中的首批模型之一是GPT‑Ada，这是一款能够编写代码并使用专业3D工具来创作构成动画电影的人物、环境和镜头运动的模型。 由于艺术家可以独立编辑其中的每个元素，因此他们可以在整个制作过程中重新审视自己的创作决策，尝试不同的方向，并保留他们希望保留的场景细节。 开场影片和接下来的案例研究初步展示了艺术家如何使用我们的模型进行动画创作。 每个案例都探索了创作过程的不同方面，从构建细节丰富的环境和为角色赋予生命，到尝试构图、光照和镜头运动。 构建一个动画世界需要思考物体如何运动、光线如何与不同材质相互作用，以及场景中某一部分的变化如何影响周围的一切。 我们的模型可以使用代码来模拟这些相互作用。 相同的底层 3D 世界可以用于其他创意项目。 例如，在游戏开发中，我们使用 GPT‑Ada 将一部动画电影的世界转化为可玩的游戏，让玩家能够自由探索环境，并与原故事之外的角色互动。 将一条红围巾从市场摊位带到山羊的犄角上。 将一条红围巾从市场摊位带到山羊的犄角上。 GPT‑Ada设计了作用在围巾上的力，物理模拟则计算出面料在整个运动过程中的反应。 即使是它挂在山羊角上的那一刻，也发生在同一次连续模拟中。 GPT‑Ada模拟了900万个网格单元的水下洋流，以计算气泡如何在升降机的尾流中移动。 它还追踪了光线如何在玻璃窗的两面发生折射和反射。",
+      "originalSummary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 77
+    },
+    {
+      "title": "查看我们对边境死亡事件调查背后的数据",
+      "originalTitle": "See the data behind our investigation of deaths at the border",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "date": "2026-12-23T17:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：AI 热点相关动态",
+      "fullContent": "我们调查了为什么在一些采用该国最先进的监控技术来监视美墨边境的地区，仍有人员死亡。这项调查意味着我们需要处理大量数据。 现在，《麻省理工科技评论》正在使这些数据可供其他人访问，以便进行分析和进一步研究。 我们认为，这些信息可能对各种研究人员都大有裨益，包括鉴定遗骸的法医人类学家和从事移民政策工作的人员。 我们的数据集包括有关瞭望塔的记录，以及在边境沿线发现的人类遗骸的位置。 我们的瞭望塔记录源自电子前沿基金会的数据。 我们在EFF的记录基础上，对每座塔的卫星图像进行了分析，以确定其建造时间，以及是否曾被搬迁或拆除，以及何时被搬迁或拆除。 本文是《镜头下的死亡》系列报道的一部分，该系列由《麻省理工科技评论》和《圣地亚哥时报》合作推出。 过去一年，两家新闻机构的记者一直在调查边境监视技术的失灵之处，并揭示在边境地区丧生的人的故事。 关于人们在越境时死亡的地点和时间的信息，我们依靠的是现有团体（如非营利组织“No More Deaths”和亚利桑那州皮马县验尸官办公室）收集的记录，但也自行索取了一些记录。 我们从德克萨斯州14个不同的警长办公室收到了超过4000页的文件，该州历来存在移民死亡人数被低估的情况。 新申请的记录帮助我们分析了1000多起未公开记录的死亡事件。 我们现在将对所有这些记录的分析公之于众。 在分析中，《麻省理工科技评论》绘制了自2015年以来所有已知的人在基站覆盖范围内死亡的案例。 其中包含每个案件的详细信息，包括从瞭望塔到发现尸体地点的距离，以及瞭望塔是否被认为能够清楚地看到该人死亡的地点。 这项分析是我们制作边境死亡事件互动地图的基础，但我们现在将其作为独立数据集提供。 其他记录包括从德克萨斯州各县警长办公室收到的原始文件、移民死亡的完整数据库（包括未在瞭望塔附近发现死者的案件），以及显示每座瞭望塔位置、首次建成时间以及其理论监视区域中实际可见且未被附近地形遮挡的范围的记录。 如有需要，可提供这些记录。 据海关和边境保护局的多名官员透露，政府从未进行过类似的分析，以了解有多少人在其摄像头监视的范围内死亡，也未曾识别其虚拟墙系统存在的更广泛的漏洞。",
+      "originalSummary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this information could be broadly useful to a variety of&#8230;",
+      "rawFullText": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data . Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&nbsp; We believe this information could be broadly useful to a variety of researchers, including forensic anthropologists identifying remains and people working on immigration policy. Our dataset includes records on surveillance towers and the locations of human remains found along the border. Our surveillance tower records originated with data from the Electronic Frontier Foundation. We built upon EFF&#8217;s records by analyzing satellite imagery for each tower to determine when it was built and when, if ever, it was moved or taken down. This story is part of&nbsp; Dying on Camera , a collaboration between&nbsp; MIT Technology Review &nbsp;and&nbsp; Times of San Diego . Journalists in both newsrooms spent the past year examining the failures of border surveillance technology and uncovering the stories of the people who die in the borderlands . For information on where and when people died crossing the border, we relied on records collected by existing groups—like the nonprofit No More Deaths and the Pima County Office of the Medical Examiner in Arizona—but also requested some ourselves. We received more than 4,000 pages of documents from 14 different sheriff&#8217;s offices in Texas, a state where migrant deaths have historically been undercounted. The newly requested records helped us analyze more than 1,000 deaths that had not been publicly documented. We are now making public our analysis of all these records. In it, MIT Technology Review plotted every known case where someone died within the range of a tower since 2015. It includes details on each case, including the distance from the tower to the place where a body was found and whether or not the tower is thought to have had a clear view of where the individual died. This analysis is what&#8217;s behind our interactive map of deaths along the border, but we are now making it available as a standalone dataset. Additional records include the original documents received from the various sheriff’s offices in Texas, the full database of migrant deaths (which includes cases where the individual was not found near a tower), and records that indicate where each surveillance tower is located, when it was first built, and how much of its theoretical surveillance area is actually visible and not blocked by the nearby terrain. These can be made available on request. According to several officials at Customs and Border Protection, the government has never performed a comparable analysis to understand how many individuals have died where its cameras watch or to identify the broader gaps in its virtual wall system.&nbsp; In a recent follow-up investigation, we revealed that local law enforcement agencies tasked with investigating these deaths do not request or review footage from the cameras, even when people died in plain view of them. Investigators from more than a dozen agencies across California, Texas, and New Mexico told MIT Technology Review and Times of San Diego that they’ve never reviewed such footage, despite it being typical in other death investigations. Investigators, such as medical examiners or law enforcement officials, can now use records made public by MIT Technology Review to identify which surveillance systems may have been watching a particular death, and then request relevant footage or data from the government.&nbsp; To access the records and view our guide to them, visit our GitHub .",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 70
     },
     {
       "title": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
@@ -319,7 +392,7 @@
         "公司动态",
         "安全"
       ],
-      "score": 97
+      "score": 96
     },
     {
       "title": "在加拿大开设 OpenAI 办事处",
@@ -334,7 +407,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "人工智能在科学领域：5个存在性问题的答案",
@@ -349,24 +422,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 78
-    },
-    {
-      "title": "为什么生物学家预感到人工智能将迎来转折点",
-      "originalTitle": "Why biologists sense an AI reckoning ahead",
-      "source": "MIT Technology Review",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "date": "2026-12-21T19:26:41.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：大模型、公司动态相关动态",
-      "fullContent": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。 如需第一时间在您的收件箱中收到此类报道，请在此处订阅。 上周四，Anthropic发布了250多项科学猜想（未经证实的假设），内容涉及从鲨鱼基因到自身免疫性疾病的方方面面。 它通过指示Claude检查可用的基因组数据，并找出“新颖、不寻常或前所未有的东西，如果属实，将改变我们对生物学的理解，或为我们提供一种新工具的线索。” 上周，所有生物学家都在谈论这些内容。 在有些人看来，这些只是人工智能的垃圾——约翰斯·霍普金斯大学的一位教授称这些猜想是“琐事”，是浪费时间。 Anthropic的竞争对手也纷纷跟进：谷歌DeepMind的一位研究人员在X上写道：“科学并不是因为缺乏未经证实的猜想而受阻。” 但对于纽约大学研究细胞记忆的研究人员Nikolay Kukushkin来说，如此之多的可信想法令人不安。 “这就像有人走进你的家，四处走动，发现你以前没有发现的东西，并指出所有这些问题，”他告诉我。 对于自己是否仍有意义，他感到既敬畏又焦虑：“你会想，好吧，这些问题被指出来是好事。 但我还能住在这里吗？ 这里还是我的家吗？还是说我会被赶出去？ “Anthropic决定向该领域投入大量资源，这显然触动了生物学家的神经。几个月来，他们一直在听人工智能的支持者——包括该公司的首席执行官Dario Amodei——说，今年在数学领域取得的进展现在也即将惠及他们的领域。 一些生物学家持怀疑态度，他们指出自己面临着一个数学家所没有的障碍：数学结果可以在纸上得到证明，但生命科学的突破通常需要对细胞、组织或活生物体进行多年的实验。 换句话说，要想知道Claude是否特别擅长提出科学构想，就必须有人去做实验。 在生物学家中引起最大分歧的并不是对Claude的观点是否好的争论，而是Anthropic现在正出钱让科学家来检验这些观点，并且在这样做过程中，该公司可能会日益主导科学研究的方式。 该公司提出了一项让生物学家们正在争论的交易：是为日益稀少的政府经费而奋斗，以验证自己的想法，还是拿Anthropic的钱为Claude做移液操作？ 这一交易的核心在于有多少科学家认为Claude的近300个线索值得深入研究。 加州大学伯克利分校的遗传学教授Michael Eisen在X上写道，Anthropic实际上已经创造了一种“自动生成一流研究生论文提案的方法”，他称之为“真正酷炫”。其他人则将它们比作博士后第一年可能会提出的那种问题。 换句话说，这些都是尖锐的问题。",
-      "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
-      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp; sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.”&nbsp; They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.&nbsp; But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me.&nbsp; He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?” Anthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters— including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too. Some biologists are skeptical, pointing to a hurdle they face that mathematicians don’t: Math results can be proved, on paper, but breakthroughs in life sciences usually require years of experimentation with cells, tissues, or living organisms . To know whether Claude is exceptionally good at generating scientific ideas, in other words, someone has to do the experiments.&nbsp; What’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done. The company is offering a bargain that biologists are now debating: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude? Central to that bargain will be the number of scientists who think Claude’s nearly 300 leads are worth pursuing. Michael Eisen, a professor of genetics at UC Berkeley, wrote on X that Anthropic has essentially created “an automated way to generate top notch graduate student thesis proposals,” which he described as “legitimately cool.” Others have compared them to the sorts of questions a first-year postdoc might bring. They are, in other words, sharp questions. (Though it’s also worth noting how much whittling down the human scientists at Anthropic did: Claude generated 2.3 million leads and presented 60,000 to human scientists, who showed only 690 to a team of experts.) To test them, scientists outside Anthropic can now apply for grants of up to $120,000 (the company plans to give away one grant per conjecture and spend up to $100 million on the program). Labs can design and run their own experiments, and Anthropic says it won’t dictate what they publish. But biologists have bristled at one provision in particular: Anthropic asks its recipients to publish results within six months.&nbsp; “It’s definitely too short,” Tom Ellis, a genomics researcher at Imperial College London, told me. “I’d guess that 90% of their conjectures won’t be testable in six months with $100K,” he says, simply because most of them are based on “finding weird stuff” in organisms that labs don’t commonly study: “No way our microbial lab could suddenly do a project on hummingbird immunology, for example.” On top of the $120,000, Anthropic is offering $100,000 in credits for Claude. But the release of the conjectures has made some biologists less inclined to use Claude, for fear that their work might become fodder for its discoveries.&nbsp; One researcher at Berkeley noticed similarities between one of the conjectures and what he had been talking about with the chatbot and alleged that Anthropic had allowed Claude to steal from his conversations (an Anthropic researcher denied this). A biologist at MIT suggested that Anthropic might be trying to find novel scientific insights by scouring messages the system flags for potential biosafety risk. A biologist at Seoul National University, among others , wrote on LinkedIn that he’s moving his lab away from Anthropic entirely because he no longer trusts that the company isn’t stealing his ideas. (Anthropic did not immediately respond to my requests for comment.) Here’s how the biologists most skeptical of Anthropic see it: The company is benefiting from open access to scientific data to build increasingly smart models, but then shutting the door behind it, using the smartest models for its own discoveries and making scientists pay to use less capable ones. (The allegations of snooping, coupled with the hubris of Silicon Valley types talking about “solving biology,” have only hardened that animosity.) But Kukushkin at NYU is reluctant to cast Anthropic as the villain when many scientists feel that academia itself is broken. “It’s not like the system that we have is functioning incredibly,” he says. Biologists often cater to the research interests of a select few prestigious for-profit journals. Government funding for science has grown more precarious: Congress blocked the Trump administration’s proposed cuts to the National Institutes of Health, but scientists report funding delays, fewer grants , and shifting research priorities. Anthropic and other AI companies are stepping into the void. Anthropic’s proffered arrangement—an agreement to test Claude’s ideas in what one post called a Y Combinator for science—isn’t Kukushkin’s dream vision of discovery. But increasingly, he told me, “I just don’t think that we have any leverage.&#8221; “What do we have to offer from that world to the frontier labs?” he told me. “I guess just our hands.” Update: This article originally stated that “government funding for science has plummeted under the Trump administration.&#8221; That line has been updated since to more accurately reflect the fact that Congress has blocked proposed cuts to the National Institutes of Health but scientists report funding delays, fewer grants, and shifting research priorities.",
-      "tags": [
-        "大模型",
-        "公司动态",
-        "产品发布"
-      ],
-      "score": 99
+      "score": 77
     },
     {
       "title": "新一代游戏开发",
@@ -402,6 +458,23 @@
       "score": 99
     },
     {
+      "title": "为什么生物学家预感到人工智能将迎来转折点",
+      "originalTitle": "Why biologists sense an AI reckoning ahead",
+      "source": "MIT Technology Review",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "date": "2026-12-21T19:26:41.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：MIT Technology Review：大模型、公司动态相关动态",
+      "fullContent": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。 如需第一时间在您的收件箱中收到此类报道，请在此处订阅。 上周四，Anthropic发布了250多项科学猜想（未经证实的假设），内容涉及从鲨鱼基因到自身免疫性疾病的方方面面。 它通过指示Claude检查可用的基因组数据，并找出“新颖、不寻常或前所未有的东西，如果属实，将改变我们对生物学的理解，或为我们提供一种新工具的线索。” 上周，所有生物学家都在谈论这些内容。 在有些人看来，这些只是人工智能的垃圾——约翰斯·霍普金斯大学的一位教授称这些猜想是“琐事”，是浪费时间。 Anthropic的竞争对手也纷纷跟进：谷歌DeepMind的一位研究人员在X上写道：“科学并不是因为缺乏未经证实的猜想而受阻。” 但对于纽约大学研究细胞记忆的研究人员Nikolay Kukushkin来说，如此之多的可信想法令人不安。 “这就像有人走进你的家，四处走动，发现你以前没有发现的东西，并指出所有这些问题，”他告诉我。 对于自己是否仍有意义，他感到既敬畏又焦虑：“你会想，好吧，这些问题被指出来是好事。 但我还能住在这里吗？ 这里还是我的家吗？还是说我会被赶出去？ “Anthropic决定向该领域投入大量资源，这显然触动了生物学家的神经。几个月来，他们一直在听人工智能的支持者——包括该公司的首席执行官Dario Amodei——说，今年在数学领域取得的进展现在也即将惠及他们的领域。 一些生物学家持怀疑态度，他们指出自己面临着一个数学家所没有的障碍：数学结果可以在纸上得到证明，但生命科学的突破通常需要对细胞、组织或活生物体进行多年的实验。 换句话说，要想知道Claude是否特别擅长提出科学构想，就必须有人去做实验。 在生物学家中引起最大分歧的并不是对Claude的观点是否好的争论，而是Anthropic现在正出钱让科学家来检验这些观点，并且在这样做过程中，该公司可能会日益主导科学研究的方式。 该公司提出了一项让生物学家们正在争论的交易：是为日益稀少的政府经费而奋斗，以验证自己的想法，还是拿Anthropic的钱为Claude做移液操作？ 这一交易的核心在于有多少科学家认为Claude的近300个线索值得深入研究。 加州大学伯克利分校的遗传学教授Michael Eisen在X上写道，Anthropic实际上已经创造了一种“自动生成一流研究生论文提案的方法”，他称之为“真正酷炫”。其他人则将它们比作博士后第一年可能会提出的那种问题。 换句话说，这些都是尖锐的问题。",
+      "originalSummary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "rawFullText": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&nbsp; sign up here . Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that were “novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool.”&nbsp; They were all any biologist could talk about last week. To some they were just AI slop—one professor at Johns Hopkins called the conjectures “ trivialities ” and a waste of time. Anthropic’s competition piled on too: “Science isn’t bottlenecked by a shortage of unverified conjectures,” a researcher at Google DeepMind wrote on X.&nbsp; But to Nikolay Kukushkin, a researcher who studies cell memory at New York University, the sheer number of credible ideas was unsettling. “It’s like somebody walked into your house and is walking around finding stuff that you haven’t found before, and pointing out all these problems,” he told me.&nbsp; He felt a mixture of awe and anxiety about his own relevance: “You’re like, okay, well—great that these problems are being pointed out. But can I still live here? Is this still my house or or am I going to get pushed out?” Anthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters— including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too. Some biologists are skeptical, pointing to a hurdle they face that mathematicians don’t: Math results can be proved, on paper, but breakthroughs in life sciences usually require years of experimentation with cells, tissues, or living organisms . To know whether Claude is exceptionally good at generating scientific ideas, in other words, someone has to do the experiments.&nbsp; What’s generating the most division among biologists is not a dispute over whether Claude’s ideas are good, but the fact Anthropic is now paying scientists to test them and, in doing so, may increasingly dominate how science is done. The company is offering a bargain that biologists are now debating: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do the pipetting for Claude? Central to that bargain will be the number of scientists who think Claude’s nearly 300 leads are worth pursuing. Michael Eisen, a professor of genetics at UC Berkeley, wrote on X that Anthropic has essentially created “an automated way to generate top notch graduate student thesis proposals,” which he described as “legitimately cool.” Others have compared them to the sorts of questions a first-year postdoc might bring. They are, in other words, sharp questions. (Though it’s also worth noting how much whittling down the human scientists at Anthropic did: Claude generated 2.3 million leads and presented 60,000 to human scientists, who showed only 690 to a team of experts.) To test them, scientists outside Anthropic can now apply for grants of up to $120,000 (the company plans to give away one grant per conjecture and spend up to $100 million on the program). Labs can design and run their own experiments, and Anthropic says it won’t dictate what they publish. But biologists have bristled at one provision in particular: Anthropic asks its recipients to publish results within six months.&nbsp; “It’s definitely too short,” Tom Ellis, a genomics researcher at Imperial College London, told me. “I’d guess that 90% of their conjectures won’t be testable in six months with $100K,” he says, simply because most of them are based on “finding weird stuff” in organisms that labs don’t commonly study: “No way our microbial lab could suddenly do a project on hummingbird immunology, for example.” On top of the $120,000, Anthropic is offering $100,000 in credits for Claude. But the release of the conjectures has made some biologists less inclined to use Claude, for fear that their work might become fodder for its discoveries.&nbsp; One researcher at Berkeley noticed similarities between one of the conjectures and what he had been talking about with the chatbot and alleged that Anthropic had allowed Claude to steal from his conversations (an Anthropic researcher denied this). A biologist at MIT suggested that Anthropic might be trying to find novel scientific insights by scouring messages the system flags for potential biosafety risk. A biologist at Seoul National University, among others , wrote on LinkedIn that he’s moving his lab away from Anthropic entirely because he no longer trusts that the company isn’t stealing his ideas. (Anthropic did not immediately respond to my requests for comment.) Here’s how the biologists most skeptical of Anthropic see it: The company is benefiting from open access to scientific data to build increasingly smart models, but then shutting the door behind it, using the smartest models for its own discoveries and making scientists pay to use less capable ones. (The allegations of snooping, coupled with the hubris of Silicon Valley types talking about “solving biology,” have only hardened that animosity.) But Kukushkin at NYU is reluctant to cast Anthropic as the villain when many scientists feel that academia itself is broken. “It’s not like the system that we have is functioning incredibly,” he says. Biologists often cater to the research interests of a select few prestigious for-profit journals. Government funding for science has grown more precarious: Congress blocked the Trump administration’s proposed cuts to the National Institutes of Health, but scientists report funding delays, fewer grants , and shifting research priorities. Anthropic and other AI companies are stepping into the void. Anthropic’s proffered arrangement—an agreement to test Claude’s ideas in what one post called a Y Combinator for science—isn’t Kukushkin’s dream vision of discovery. But increasingly, he told me, “I just don’t think that we have any leverage.&#8221; “What do we have to offer from that world to the frontier labs?” he told me. “I guess just our hands.” Update: This article originally stated that “government funding for science has plummeted under the Trump administration.&#8221; That line has been updated since to more accurately reflect the fact that Congress has blocked proposed cuts to the National Institutes of Health but scientists report funding delays, fewer grants, and shifting research priorities.",
+      "tags": [
+        "大模型",
+        "公司动态",
+        "产品发布"
+      ],
+      "score": 98
+    },
+    {
       "title": "GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展",
       "originalTitle": "GPT-Ada helps physicists make progress on decades-old problems",
       "source": "OpenAI",
@@ -415,7 +488,7 @@
         "大模型",
         "模型"
       ],
-      "score": 96
+      "score": 95
     },
     {
       "title": "隆重推出OpenAI Voyager",
@@ -430,7 +503,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 89
+      "score": 88
     },
     {
       "title": "我们是如何在ChatGPT中构建智能UI的",
@@ -446,7 +519,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 98
+      "score": 97
     },
     {
       "title": "保持了解最新情况：衡量对代理人介导的人工智能研究的人为监督",
@@ -462,7 +535,7 @@
         "公司动态",
         "智能体"
       ],
-      "score": 95
+      "score": 94
     },
     {
       "title": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的⾼效智能体编码",
@@ -478,7 +551,7 @@
         "智能体",
         "推理"
       ],
-      "score": 86
+      "score": 85
     },
     {
       "title": "Granite Switch 4.1.2：使用Granite Switch增强前沿模型",
@@ -493,7 +566,7 @@
       "tags": [
         "模型"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "这10张图表展示了2026年人工智能领域的变化",
@@ -508,7 +581,7 @@
       "tags": [
         "产品发布"
       ],
-      "score": 71
+      "score": 70
     },
     {
       "title": "为 Molmo 3 的 vLLM 添加分割和无文本指向",
@@ -523,7 +596,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 67
+      "score": 66
     },
     {
       "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
@@ -538,7 +611,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "SmolSwarm：通过自我蒸馏学习协作",
@@ -553,7 +626,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "在人工智能时代将数据安全转化为优势",
@@ -568,7 +641,7 @@
       "tags": [
         "模型"
       ],
-      "score": 70
+      "score": 69
     },
     {
       "title": "拥抱脸便签系列",
@@ -583,7 +656,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "分词器 v1.0.0：更快。更准确。无处不在。",
@@ -598,7 +671,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 65
+      "score": 64
     },
     {
       "title": "机器人已经占领了互联网。数据证实了这一点",
@@ -613,7 +686,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 64
+      "score": 63
     },
     {
       "title": "为人工智能实现企业基础设施现代化",
@@ -628,7 +701,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 64
+      "score": 63
     },
     {
       "title": "人工智能教会了机器人思考。现在，它们需要学会移动。",
@@ -644,7 +717,7 @@
         "视频生成",
         "机器人"
       ],
-      "score": 79
+      "score": 78
     },
     {
       "title": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
@@ -659,7 +732,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 73
+      "score": 72
     },
     {
       "title": "隆重推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
@@ -674,7 +747,7 @@
       "tags": [
         "视频生成"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "构建稳健且适应特定领域的表格基础模型",
@@ -689,7 +762,7 @@
       "tags": [
         "模型"
       ],
-      "score": 71
+      "score": 70
     }
   ]
 }
