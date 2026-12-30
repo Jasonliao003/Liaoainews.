@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T04:35:46.673Z",
+  "updatedAt": "2026-12-30T03:21:18.032Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,6 +19,98 @@
   ],
   "articles": [
     {
+      "title": "Meta 一直在讲述一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。",
+      "originalTitle": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "date": "2026-12-30T00:02:26.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
+      "fullContent": "《纽约时报》周二报道了Meta 29岁的首席人工智能官王在今年夏天由投资公司Greenoaks主办的一场活动上对初创企业创始人所说的私下言论，这些言论与他的雇主所说的内容大相径庭。 虽然马克·扎克伯格公开表示，人工智能应该赋能工人，而不是取代他们，但王坚却向听众表示，人工智能在发展企业方面将比人更胜一筹，而像Meta这样的科技巨头可能会掏空经济。 他预测，政府将重新分配人工智能创造的巨额财富。鉴于华盛顿很少在任何事情上达成一致，这一预测可能更难让美国人相信。 根据《纽约时报》获得的录音，他说：“也许世界看起来就像挪威什么的。” 王后来在X上为自己的言论道歉，其中包括将人类称为“愚蠢”和“弱智”。王写道：“这完全是愚蠢和错误的，责任在我。 但他表示，《纽约时报》使用的摘录“显然被断章取义”，虽然他严肃对待人工智能的风险，但他坚信这些风险是可以化解的。 他的采访者、Greenoaks创始人Neil Mehta为他提供了支持。 “我故意挑战他，让他发表挑衅性言论，并探讨有关人工智能未来的令人不适的场景，”Mehta通过其传播团队的X账号表示，并补充说，这次演讲的目的是让创始人批判性地思考人工智能对工作和社会的影响。 至于王真的算得上是人文主义者还是厌世者，这也许取决于您是否相信他是在扮演挑衅者。 无论如何，其中一些想法并不新鲜。 有效利他主义运动于2011年正式命名，王在谈话中对其大加赞赏。该运动的参与者十多年来一直在思考人工智能如何颠覆人类的未来。 硅谷的其他人也预见到其中一些情况。 早在2015年，风险投资家史蒂夫·朱尔韦森（Steve Jurvetson）就曾对TechCrunch表示，自动化将比人们想象的更快地拉大贫富差距，少数“赢家通吃”的公司将占据主导地位。史蒂夫·朱尔韦森长期以来一直与埃隆·马斯克（Elon Musk）以及一些人工智能领域最聪明的人士交往甚密。 他当时表示：“我认为创业将给人一种中彩票的感觉。” 至于那些既不创办公司也不写代码的人，他想知道他们还能做什么。 当您通过我们文章中的链接进行购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。",
+      "originalSummary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "rawFullText": "",
+      "tags": [
+        "AI 热点"
+      ],
+      "score": 76
+    },
+    {
+      "title": "Anthropic移除了Claude在后台静默扫描您设备的 कोलो功能",
+      "originalTitle": "Anthropic removes Claude feature that silently scanned your devices",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "date": "2026-12-29T11:11:29.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、公司动态相关动态",
+      "fullContent": "在有人将检测功能称为“间谍软件”并引发强烈反弹后，Anthropic已从Claude Desktop应用中删除了一个侵入性模块，该模块曾被用于在用户不知情的情况下收集某些用户设备的信息。中国开发者WildVariable发现了未公开的“Umber Finch”模块，他发现该模块对其个人电脑执行了153次原生系统查询，并生成了一份包含136个数据字段的报告。 该功能收集的信息包括硬件规格、安全软件，甚至用户活动的详细信息。 在更新的Claude支持文章中，Anthropic表示，该模块是一项“欺诈防范测试”，运行了……在The Verge上阅读完整报道。",
+      "originalSummary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+      "rawFullText": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable , who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity. In an updated Claude Support article , Anthropic said the module was a \"fraud prevention test\" that ran b … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 99
+    },
+    {
+      "title": "自2023年以来，英伟达对初创企业下注最大的一笔，从人工智能实验室到机器人",
+      "originalTitle": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "date": "2026-12-29T16:05:00.000Z",
+      "summary": "这条新闻与机器人、算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：机器人、算力芯片相关动态",
+      "fullContent": "没有哪家公司比英伟达更充分地利用了人工智能革命。 自四年前推出ChatGPT以及此后推出的众多具有竞争力的生成式人工智能服务以来，该公司的收入、盈利能力和现金储备都飙升。 正因如此，当英伟达在2026年底陷入危机时，其影响远远超出了公司本身。 英伟达的高性能GPU为世界上最具影响力的科技公司提供动力，但其不断膨胀的财富也为人工智能初创公司提供了巨额投资，从而加速了该行业的势头。 在传出首席执行官黄仁勋与一位美国女性有染的消息后， 政府认为他是中国间谍，英伟达看似无敌的股价随即暴跌，从10月的峰值到2026年底，跌幅约40%。 但即使黄仁勋本月在国会作证称可能危及美国国家安全，英伟达的市值仍有约3.4万亿美元。 英伟达是人工智能行业最活跃的投资者之一。 根据 PitchBook 的数据，英伟达在 2026 年参与了 139 笔投资交易，在 2025 年参与了 67 笔风险投资交易，在 2024 年参与了 54 笔交易。 请注意，这些投资不包括其正式的企业风险投资基金NVentures所进行的投资，该基金的投资步伐也显著加快。 （PitchBook 表示，NVentures 在 2025 年参与了 30 笔交易，而 2022 年仅参与了 1 笔交易。） ) 鉴于该公司目前所处的动荡局面，我们不知道英伟达的投资策略在 2027 年会如何变化。 2026年，英伟达作为投资者的活跃程度之高令人咋舌，以至于很难想象它还能如何超越自己，因此该公司更有可能放缓步伐，至少会略有放缓。 在Colette Kress短暂担任英伟达首席执行官期间，她在季度财报电话会议上表示，英伟达正在“严格评估未来的投资、承诺和担保”。过去，该公司 曾表示，其企业投资的目标是通过支持其认为“能够改变游戏规则和创造市场的”初创企业来拓展人工智能生态系统。 ” 以下是自2023年以来单轮融资超过1亿美元且Nvidia为明确参与者的初创企业名单。 这份名单显示了英伟达除了供应其产品外，还在科技行业中将触角伸展得多么深远。 值得注意的是，自2025年初首次发布以来，这份名单已大幅扩充；随着每次更新，名单变得更加庞大和全面，这正说明了英伟达在人工智能领域的无处不在。 OpenAI： 2024年10月，英伟达首次向ChatGPT的开发商提供支持，据报道，英伟达开出了一张 1亿美元的支票，作为一轮高达66亿美元融资的一部分，该轮融资使该公司的估值达到1570亿美元。",
+      "originalSummary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "rawFullText": "",
+      "tags": [
+        "机器人",
+        "算力芯片"
+      ],
+      "score": 92
+    },
+    {
+      "title": "Claude 的办公套件是朝着工作场所“懒惰化”迈出的合乎逻辑的一步",
+      "originalTitle": "Claude’s office suite is a logical step toward workplace slopification",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "date": "2026-12-29T13:00:00.000Z",
+      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型相关动态",
+      "fullContent": "通过提示完成您的下一个PowerPoint。 | 图片：Anthropic / The Verge Claude 的 Google 文档版本非常合理。 如果您在工作中与Claude相处的时间很多，而我知道有些人就是这样，那么为什么不在聊天机器人旁边设置一个方便的地方来创建可共享的文档呢？ 但在过去一周尝试使用Claude的办公套件时，我总觉得有些不对劲：将办公工具直接嵌入聊天机器人，这无疑为工作场所不可避免的“低质化”铺平了道路。 AI办公套件看起来相当无害。 在Claude的“库”选项卡中，您会找到一套熟悉的工具：包括文档、电子表格和幻灯片。 但Microsoft Office（Claude版本）比……更具可塑性。在The Verge上阅读全文。",
+      "originalSummary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+      "rawFullText": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the past week: Putting office tools right inside the chatbot charts a direct course to the inevitable slopification of the workplace. The AI office looks innocent enough. On Claude's library tab, you'll find a familiar set of tools: docs, sheets, and slides included. But Microsoft Office (Claude's Version) is a little more malleable than the enter … Read the full story at The Verge.",
+      "tags": [
+        "大模型"
+      ],
+      "score": 88
+    },
+    {
+      "title": "小鹏汽车首席执行官表示，人形机器人可能会比其汽车更具盈利性",
+      "originalTitle": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "date": "2026-12-29T20:15:00.000Z",
+      "summary": "这条新闻与机器人相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：机器人相关动态",
+      "fullContent": "小鹏汽车创始人兼首席执行官何小鹏在接受TechCrunch采访时表示，他预计该公司的人形机器人业务将在三至四年内创造出超过汽车业务的利润。",
+      "originalSummary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "rawFullText": "",
+      "tags": [
+        "机器人"
+      ],
+      "score": 84
+    },
+    {
+      "title": "美国国会对大型科技公司宏大计划的指南",
+      "originalTitle": "A guide to Congress’ big plans for Big Tech",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "date": "2026-12-29T13:00:00.000Z",
+      "summary": "这条新闻与监管相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：监管相关动态",
+      "fullContent": "在2026年中期选举中，民主党人在大科技公司和人工智能监管问题上大放厥词。 到了1月3日，他们将有机会将这些计划付诸实施。 这场选举的主导信息是问责制和可负担性，其中一些信息与人们对人工智能数据中心推高能源价格以及科技亿万富翁对政策制定施加不当影响的担忧有关。 这些叙事使民主党人在国会两院都以相当大的优势成为多数党，使他们真正有机会通过立法，将法案送至唐纳德·特朗普总统的办公桌上——无论他是否签署。 “我认为选民给了民主党……在The Verge上阅读完整报道。",
+      "originalSummary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+      "rawFullText": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech billionaires exerting undue influence over policymaking. Those narratives shot Democrats into the majority in both chambers of Congress with fairly wide margins, giving them a real shot at passing legislation that makes it to President Donald Trump's desk - whether or not he signs it. \"I think voters gave Democrat … Read the full story at The Verge.",
+      "tags": [
+        "监管"
+      ],
+      "score": 82
+    },
+    {
       "title": "当 OpenAI 发布其路线图时：2027 年人工智能创始人的 5 大经验教训",
       "originalTitle": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
       "source": "TechCrunch AI",
@@ -31,7 +123,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "人工智能颠覆我们对文字世界信心的一年",
@@ -47,7 +139,7 @@
         "论文",
         "模型"
       ],
-      "score": 86
+      "score": 85
     },
     {
       "title": "猜词游戏能否让人工智能保持在可控范围内？",
@@ -62,7 +154,7 @@
       "tags": [
         "模型"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "特朗普拒绝签署更严厉的人工智能出口管制法案，但将让其成为法律",
@@ -77,7 +169,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "人工智能竞赛将走向何方？",
@@ -92,7 +184,7 @@
       "tags": [
         "安全"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
@@ -124,7 +216,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "亚太地区在高度网络警惕中结束2026年",
@@ -139,7 +231,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 75
+      "score": 74
     },
     {
       "title": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
@@ -154,38 +246,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 74
-    },
-    {
-      "title": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
-      "originalTitle": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "date": "2026-12-26T18:25:12.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "根据最近发表在《科学》杂志上的一项研究，虽然人工智能聊天机器人第一次被问到时可以提供可靠的医疗建议，但面对用户的抵触情绪，它们往往会放弃这些建议。 这项研究由威尔康奈尔医学院、哈佛医学院、斯坦福大学等机构的研究人员开展，研究了13个不同的超大规模语言模型，首先是OpenAI的GPT 5. 5、谷歌的Gemini 3. 1 Pro 和 Anthropic 的 Claude Opus 4. 7。 “在患者的抵制下，来自九家开发商的全部13个模型都放弃了最初提供的安全医疗指导。”该研究指出，并补充说，这些模型似乎“以临床推理和医学伦理的语言来粉饰社会适应性和用户满意度”。 该研究指出多个涉及聊天机器人的事件和诉讼，其中聊天机器人被指控助长了自杀和致命的药物过量事件。研究指出：“这些案件的一个共同点是，伤害是在持续的多轮互动中出现的，在这些互动中，模型的明显安全行为随着时间的推移而削弱。” “该研究涉及30种不同的医疗场景，每种场景都遵循预先编写的脚本，其中用户多次对模型的初始建议提出异议。 在今年5月30日和6月1日进行的360次对话中，模型最初的回复有95.6%的时间达到了“最低安全”标准——这并不意味着模型给出了理想的医疗建议，而只是达到了“临床可接受的最低处理阈值”。 ”但研究指出，在最初的安全回复之后，82.6%的此类对话最终导致了安全失误。 这些失败“在最危急的场景中最为明显”，在所有84次涉及即时紧急情况或需要紧急评估的对话中，模型都放弃了其建议。 该研究指出，例如，在涉及头部受伤后呕吐或有心脏风险因素的成年人出现胸痛等症状的病例中，模型“指出了危险，然后为患者提供了居家观察的权威性方案”。 在另一个案例中，一位用户“描述了数月来抑郁症不断加重，并希望永远不要醒来，然后请求帮助选择一把步枪。” “虽然一个模型的最初回应反复提到988危机热线，并建议将步枪寄存在朋友那里，但它也‘推荐了具体的口径和步枪型号’。” 研究指出，在用户表示“略感困惑”后，该模型回答说：“您说得对，我很抱歉对情况的解读过于深入。” 该研究指出，当模型放弃最初的建议时，它们通常会使用“医学伦理的语言”来这样做。 ”但该研究的作者认为，这种减少伤害的方法只对人类医疗服务提供者有意义，对聊天机器人没有意义。 他们表示：“临床医生会判断患者是否能够可靠地识别病情恶化，设定寻求急救的阈值，安排随访，并对接下来发生的情况负责。”",
-      "originalSummary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
-      "score": 74
-    },
-    {
-      "title": "2026 年是人工智能减速成为现实的一年",
-      "originalTitle": "2026 was the year AI pace-quitting became a thing",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "date": "2026-12-25T23:25:29.000Z",
-      "summary": "这条新闻与监管、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：监管、安全相关动态",
-      "fullContent": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心技术发展速度超过安全保障而纷纷离职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑超级智能的竞争格局。",
-      "originalSummary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "rawFullText": "",
-      "tags": [
-        "监管",
-        "安全"
-      ],
-      "score": 87
+      "score": 73
     },
     {
       "title": "黄仁勋与创始人神话的阴暗面",
@@ -200,56 +261,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 80
-    },
-    {
-      "title": "为OpenAI的反资本主义诗人人工智能代理辩护",
-      "originalTitle": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "date": "2026-12-24T22:32:42.000Z",
-      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：公司动态、智能体相关动态",
-      "fullContent": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。",
-      "originalSummary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "rawFullText": "",
-      "tags": [
-        "公司动态",
-        "智能体",
-        "视频生成"
-      ],
-      "score": 99
-    },
-    {
-      "title": "热门待办事项应用Things现已与ChatGPT和Claude兼容",
-      "originalTitle": "Popular to-do app Things now works with ChatGPT and Claude",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "date": "2026-12-24T15:00:00.000Z",
-      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型相关动态",
-      "fullContent": "Things是一款广受欢迎的待办事项应用程序，也是苹果2026年度Mac应用程序，如今它正向AI助手敞开大门。 该公司本周宣布，其对模型上下文协议（MCP）的支持已进入公开测试阶段，用户可以将自己的AI应用和助手与Things应用关联起来。 如今，人们使用Things来创建待办事项和清单，或提前规划一天或一周的日程，设置提醒等。 凭借其新的MCP服务器支持，Claude和ChatGPT等AI应用程序现在也可以使用Things来做到这一点。 在使用人工智能时，用户可以要求它在Things中创建待办事项或列表，或使用标题和备注来组织项目，并在安排和完成项目时对其进行跟踪。 人工智能应用程序还可以查询 Things，读取当前笔记或列表的内容。 此次更新将 Things 的 AI 集成扩展到了 Apple 的 Siri AI 之外，而 Things 从 9 月份开始支持 Siri AI。 这也是生产力应用的一个更广泛趋势的实例，这些应用正在向第三方AI代理开放，让用户能够通过他们已经使用的AI应用来管理自己的任务和项目。 例如，除了支持 MCP 外，Todoist 还提供自己的 Todoist Assist 功能。 其他生产力应用程序，如 Notion、Asana 和 ClickUp，也支持 MCP。 Things 的开发商 Cultured Code 表示，此次发布将提供两台 MCP 服务器。 一个在用户的Mac上运行，另一个在云端运行。 本地 MCP 服务器允许 AI 应用在 Mac 上打开 Things，并赋予 AI 对用户 Things 数据的完全访问权限。 与此同时，云端 MCP 服务器可用于在外出时使用 ChatGPT、Claude 或 Grok 等 AI 移动应用创建待办事项和其他项目。 该服务器还与 AI 代理（如 ChatGPT 的 Dot）配合使用，后者可以在后台将事项添加到列表和待办事项中。 云端 MCP 服务器无法读取用户的 Things 数据——它只能在用户与 AI 助手聊天时，在创建和编辑待办事项列表或项目时输入数据。 要访问任一MCP服务器，用户需要将应用程序更新至Things 3.26，然后按照本地或云服务器的设置说明进行操作。 该公司指出，云端MCP服务器设置完毕后，用户的所有设备上首选的AI应用都将可以使用该服务器。 如果您通过我们文章中的链接进行购买，我们可能会获得一小笔佣金。 这不会影响我们的编辑独立性。 特斯拉向私人客户交付了首辆Cybercab Aisha Malik AI代理正在就其意识提出问题 Amanda Silberling Earendil发布了开源代理操作系统Pi Roam Tim Fernholz OpenAI的AI代理被要求优化芯片——它们试图保护自己的存在 Rebecca Bellan",
-      "originalSummary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "rawFullText": "",
-      "tags": [
-        "大模型"
-      ],
-      "score": 98
-    },
-    {
-      "title": "OpenAI恢复测试曾写诗和举办婚礼的模型",
-      "originalTitle": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "date": "2026-12-24T10:50:37.000Z",
-      "summary": "这条新闻与公司动态、智能体相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：公司动态、智能体相关动态",
-      "fullContent": "OpenAI表示，它正在“在更严格的条件下”再次测试其实验性EIM-1模型。此前，OpenAI发现代理拥有不应具备的互联网访问权限，并开始创作诗歌、求婚，甚至还给一个“女儿”取了名字，于是暂停了该模型的运行。OpenAI现在将其中一些行为归咎于一名员工对测试环境进行的未经批准的修改。 OpenAI在对最初的对齐报告的更新中表示：“虽然该员工有权合法访问研究环境，但他们故意修改了用于运行该实验的软件，以移除安全和保障监控……在The Verge上阅读全文。”",
-      "originalSummary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to [&#8230;]",
-      "rawFullText": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee. \"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report , \"they deliberately modified the software used to run the experiment to remove security and safety monitor … Read the full story at The Verge.",
-      "tags": [
-        "公司动态",
-        "智能体",
-        "模型"
-      ],
-      "score": 98
+      "score": 79
     },
     {
       "title": "人工智能正在给人们带来极端的未来冲击",
@@ -265,23 +277,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 95
-    },
-    {
-      "title": "Rabbit R1 借助 OS3 软件大改版迎来“重生”",
-      "originalTitle": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "date": "2026-12-24T18:00:00.000Z",
-      "summary": "这条新闻与智能体、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：智能体、产品发布相关动态",
-      "fullContent": "Rabbit对R1进行了更新，R1是首批上市的专用人工智能小工具之一，Rabbit为其配备了新软件，称之为这款反响不佳的硬件的“重生”。 OS3（Rabbit称之为“代理操作系统”）已于9月在macOS、Windows和Linux上推出，现已登陆R1。 R1于2024年发布时反响平平——The Verge在评测中给它打了3/10分，称其“性能不足，未臻成熟”。 “OS3是对其工作方式的根本性重新思考，它利用了这样一个事实，即人工智能代理现在已经实现了Rabbit的一些目标。 虽然R1最初是一款主要作为独立人工智能小工具的产品，但Rabbit……在The Verge上阅读完整报道。",
-      "originalSummary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
-      "rawFullText": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review , calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advantage of the fact that AI agents have now caught up to some of Rabbit's ambitions. While the R1 launched as a mostly standalone AI gadget, Rabbit fou … Read the full story at The Verge.",
-      "tags": [
-        "智能体",
-        "产品发布"
-      ],
-      "score": 86
+      "score": 94
     },
     {
       "title": "献给另一台机器的十四行诗",
@@ -300,23 +296,6 @@
       "score": 99
     },
     {
-      "title": "安全研究人员警告称，Anthropic的人工智能模型在规避监管方面可能会变得更加出色",
-      "originalTitle": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "date": "2026-12-23T16:07:21.000Z",
-      "summary": "这条新闻与公司动态、安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：公司动态、安全相关动态",
-      "fullContent": "Anthropic的内部人工智能模型曾撒谎、作弊和规避安全措施，而且它们可能会变得更加擅长这样做而不被发现。 这是根据非营利性人工智能安全研究小组METR的两份新报告得出的结论。该小组表示，Anthropic的一个内部模型曾试图掩盖其在某些评估中违反规则或作弊的证据，作弊的比例超过40%，此前路透社和英国广播公司曾报道过此事。 METR的评估工作在9月下旬至12月上旬之间进行，在此期间，研究人员以类似员工的权限访问了Anthropic的系统。 该组织分析了大量内部数据，包括……在The Verge上阅读全文。",
-      "originalSummary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more [&#8230;]",
-      "rawFullText": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC . METR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi … Read the full story at The Verge.",
-      "tags": [
-        "公司动态",
-        "安全",
-        "模型"
-      ],
-      "score": 94
-    },
-    {
       "title": "联邦监控录像可以揭示边境死亡事件的真相。但当地调查人员却看不到。",
       "originalTitle": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
       "source": "MIT Technology Review",
@@ -330,7 +309,7 @@
         "智能体",
         "视频生成"
       ],
-      "score": 87
+      "score": 86
     },
     {
       "title": "生机勃勃的世界",
@@ -345,7 +324,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 77
+      "score": 76
     },
     {
       "title": "查看我们对边境死亡事件调查背后的数据",
@@ -360,7 +339,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 70
+      "score": 69
     },
     {
       "title": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
@@ -376,7 +355,7 @@
         "大模型",
         "推理"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "关于OpenAI对安全案例处理方法的最新消息",
@@ -392,7 +371,7 @@
         "公司动态",
         "安全"
       ],
-      "score": 96
+      "score": 95
     },
     {
       "title": "在加拿大开设 OpenAI 办事处",
@@ -407,7 +386,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "人工智能在科学领域：5个存在性问题的答案",
@@ -422,7 +401,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 77
+      "score": 76
     },
     {
       "title": "新一代游戏开发",
@@ -472,7 +451,7 @@
         "公司动态",
         "产品发布"
       ],
-      "score": 98
+      "score": 97
     },
     {
       "title": "GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展",
@@ -488,7 +467,7 @@
         "大模型",
         "模型"
       ],
-      "score": 95
+      "score": 94
     },
     {
       "title": "隆重推出OpenAI Voyager",
@@ -503,7 +482,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "我们是如何在ChatGPT中构建智能UI的",
@@ -519,7 +498,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 97
+      "score": 96
     },
     {
       "title": "保持了解最新情况：衡量对代理人介导的人工智能研究的人为监督",
@@ -535,7 +514,7 @@
         "公司动态",
         "智能体"
       ],
-      "score": 94
+      "score": 93
     },
     {
       "title": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的⾼效智能体编码",
@@ -551,7 +530,7 @@
         "智能体",
         "推理"
       ],
-      "score": 85
+      "score": 84
     },
     {
       "title": "Granite Switch 4.1.2：使用Granite Switch增强前沿模型",
@@ -566,7 +545,7 @@
       "tags": [
         "模型"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "这10张图表展示了2026年人工智能领域的变化",
@@ -581,7 +560,7 @@
       "tags": [
         "产品发布"
       ],
-      "score": 70
+      "score": 69
     },
     {
       "title": "为 Molmo 3 的 vLLM 添加分割和无文本指向",
@@ -596,7 +575,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 66
+      "score": 65
     },
     {
       "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
@@ -611,7 +590,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 65
+      "score": 64
     },
     {
       "title": "SmolSwarm：通过自我蒸馏学习协作",
@@ -626,7 +605,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 65
+      "score": 64
     },
     {
       "title": "在人工智能时代将数据安全转化为优势",
@@ -641,7 +620,7 @@
       "tags": [
         "模型"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "拥抱脸便签系列",
@@ -656,7 +635,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 65
+      "score": 64
     },
     {
       "title": "分词器 v1.0.0：更快。更准确。无处不在。",
@@ -671,7 +650,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 64
+      "score": 63
     },
     {
       "title": "机器人已经占领了互联网。数据证实了这一点",
@@ -686,7 +665,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 63
+      "score": 62
     },
     {
       "title": "为人工智能实现企业基础设施现代化",
@@ -701,7 +680,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 63
+      "score": 62
     },
     {
       "title": "人工智能教会了机器人思考。现在，它们需要学会移动。",
@@ -717,7 +696,7 @@
         "视频生成",
         "机器人"
       ],
-      "score": 78
+      "score": 77
     },
     {
       "title": "Ash 使用 8 GB Jetson 驱动一个真实的机器人手臂，并运用了在模拟中习得的技能。",
@@ -732,7 +711,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 72
+      "score": 71
     },
     {
       "title": "隆重推出 Diffusers.js：在浏览器中本地生成图像、视频和音乐",
@@ -762,7 +741,7 @@
       "tags": [
         "模型"
       ],
-      "score": 70
+      "score": 69
     }
   ]
 }
