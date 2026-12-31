@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:21:18.032Z",
+  "updatedAt": "2026-12-31T03:30:54.767Z",
   "sourceCount": 8,
   "generatedBy": "scripts/fetch-news.js",
   "mode": "rss",
@@ -19,19 +19,82 @@
   ],
   "articles": [
     {
-      "title": "Meta 一直在讲述一个关于人工智能的美好故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。",
-      "originalTitle": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "title": "美国联邦调查局正在调查谷歌Gemini人工智能代码泄露事件",
+      "originalTitle": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "date": "2026-12-30T14:28:47.000Z",
+      "summary": "这条新闻与大模型、产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：大模型、产品发布相关动态",
+      "fullContent": "据报道，美国联邦调查局（FBI）正在调查针对谷歌的网络攻击，该攻击使黑客能够窃取两款近期发布的Gemini AI模型的代码。 《金融时报》援引“一位知情人士”的话报道称，谷歌正在与该机构合作解决这一事件，但从Gemini 4 Hydrogen和Carbon模型中被盗的程度仍未得到确认。 由于缺乏有关被盗物品的详细信息，X和Reddit上出现了各种猜测，认为此次黑客攻击的严重程度可能堪比Gemini模型权重的被盗。 权重是决定人工智能模型如何实现其输出的数值参数，它们……在The Verge上阅读全文。",
+      "originalSummary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 [&#8230;]",
+      "rawFullText": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 Hydrogen and Carbon models remains unconfirmed. In the absence of detailed information on what was stolen, speculation has spread on X and Reddit that the hack could be as serious as the theft of Gemini model weights. Weights, the numerical parameters that determine how AI models achieve their outputs, would … Read the full story at The Verge.",
+      "tags": [
+        "大模型",
+        "产品发布",
+        "模型"
+      ],
+      "score": 99
+    },
+    {
+      "title": "英伟达曾资助过众多人工智能公司的蓬勃发展——如今，它可能会让这些公司陷入困境。",
+      "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "date": "2026-12-30T13:00:00.000Z",
+      "summary": "这条新闻与算力芯片、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：算力芯片、模型相关动态",
+      "fullContent": "新云公司（Neoclouds）是指那些购买英伟达芯片并将计算能力租赁给开发和运行人工智能模型的公司的企业，它们正准备迎接动荡的2027年。 该行业是在英伟达的大力支持下建立起来的。 根据Pitchbook的数据，这家芯片制造商已投资于CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta和IREN等新云公司。 这些公司购买英伟达的芯片，而英伟达则为它们提供支持。 以该行业的明星企业CoreWeave为例：投资者英伟达在CoreWeave上市时也是其第四大客户，甚至在上市面临失败的风险时挺身而出，挽救了这次IPO。 ……请在The Verge上阅读完整报道。",
+      "originalSummary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among [&#8230;]",
+      "rawFullText": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an investor, was also CoreWeave's fourth-biggest customer at the time of its IPO, and even swooped in to rescue that IPO when it was in danger of failing . … Read the full story at The Verge.",
+      "tags": [
+        "算力芯片",
+        "模型"
+      ],
+      "score": 96
+    },
+    {
+      "title": "如何让 Google 文档中的 AI 弹出窗口消失",
+      "originalTitle": "How to get the AI pop-ups in your Google Docs to go away",
       "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "date": "2026-12-30T00:02:26.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "《纽约时报》周二报道了Meta 29岁的首席人工智能官王在今年夏天由投资公司Greenoaks主办的一场活动上对初创企业创始人所说的私下言论，这些言论与他的雇主所说的内容大相径庭。 虽然马克·扎克伯格公开表示，人工智能应该赋能工人，而不是取代他们，但王坚却向听众表示，人工智能在发展企业方面将比人更胜一筹，而像Meta这样的科技巨头可能会掏空经济。 他预测，政府将重新分配人工智能创造的巨额财富。鉴于华盛顿很少在任何事情上达成一致，这一预测可能更难让美国人相信。 根据《纽约时报》获得的录音，他说：“也许世界看起来就像挪威什么的。” 王后来在X上为自己的言论道歉，其中包括将人类称为“愚蠢”和“弱智”。王写道：“这完全是愚蠢和错误的，责任在我。 但他表示，《纽约时报》使用的摘录“显然被断章取义”，虽然他严肃对待人工智能的风险，但他坚信这些风险是可以化解的。 他的采访者、Greenoaks创始人Neil Mehta为他提供了支持。 “我故意挑战他，让他发表挑衅性言论，并探讨有关人工智能未来的令人不适的场景，”Mehta通过其传播团队的X账号表示，并补充说，这次演讲的目的是让创始人批判性地思考人工智能对工作和社会的影响。 至于王真的算得上是人文主义者还是厌世者，这也许取决于您是否相信他是在扮演挑衅者。 无论如何，其中一些想法并不新鲜。 有效利他主义运动于2011年正式命名，王在谈话中对其大加赞赏。该运动的参与者十多年来一直在思考人工智能如何颠覆人类的未来。 硅谷的其他人也预见到其中一些情况。 早在2015年，风险投资家史蒂夫·朱尔韦森（Steve Jurvetson）就曾对TechCrunch表示，自动化将比人们想象的更快地拉大贫富差距，少数“赢家通吃”的公司将占据主导地位。史蒂夫·朱尔韦森长期以来一直与埃隆·马斯克（Elon Musk）以及一些人工智能领域最聪明的人士交往甚密。 他当时表示：“我认为创业将给人一种中彩票的感觉。” 至于那些既不创办公司也不写代码的人，他想知道他们还能做什么。 当您通过我们文章中的链接进行购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。",
-      "originalSummary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "date": "2026-12-30T15:27:00.000Z",
+      "summary": "这条新闻与大模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：大模型相关动态",
+      "fullContent": "这事就发生在我身上：我打开一个Google Doc来写一篇文章，立刻就看到一个文本框，邀请我“用Gemini写作”。我找了找看有没有什么按钮可以把这个花哨的 AI 显示屏关掉，但没找到。 这让我很生气。 现在，我没有写我本该写的文章，而是写了如何让 AI 弹出窗口从 Google 文档屏幕上消失。不客气。 这样一来，您就消除了一个烦人的AI弹出窗口。不过，既然您已经开始操作了，为什么不顺便关闭嵌入在整个Google生态系统中的一些其他可能令人烦恼的AI功能呢？ 正如本杰明·富兰克林曾说过的那样：“一盎司的预防胜过一磅的治疗。” 他当时说的是消防安全。 我指的是产品设计。 我们不必像玩打地鼠游戏那样逐一关闭每个 AI 功能，而是可以通过 Gmail 在整个 Google 工作空间中禁用“智能功能”。 是的，出于某种原因，这个菜单（适用于平台上的其他应用）专门存在于 Gmail 应用中。 Google 始终在测试新功能，因此在我们下次更新这篇文章之前，您可能会遇到一些其他您不需要的烦人 AI 功能。 如果您想主动让您的Google产品（某种程度上）不使用人工智能，或者上述解决方案效果不佳，不妨试试浏览器扩展。 在 Google Chrome 浏览器中，您可以下载名为 Bye Bye Gemini 的扩展程序，该扩展程序使用 CSS 隐藏 Google 搜索、Gmail、YouTube、Drive、Docs、Sheets、Meet、Maps 等产品中的 AI 元素。 该应用程序是免费的，但您可以升级到专业版，以便在这些应用程序中切换特定功能的启用和禁用。 当您通过我们文章中的链接进行购买时，我们可能会赚取一小笔佣金。 这不会影响我们的编辑独立性。 Amanda Silberling是TechCrunch的高级撰稿人，撰写有关技术与文化交叉领域的内容。 她还曾为《Polygon》、《MTV》、《肯扬评论》、《NPR》和《商业内幕》等媒体撰稿。 她与科幻小说作家 Isabel J. Kim 一起主持关于互联网文化的播客《Wow If True》。 在加入TechCrunch之前，她曾担任基层组织者、博物馆教育工作者和电影节协调员。 她拥有宾夕法尼亚大学英语文学学士学位，曾担任“普林斯顿在亚洲”计划的寮国研究员。 您可以发送电子邮件至[email protected]或通过@amanda发送加密消息，以联系Amanda或核实其身份。 100 on Signal。Meta一直在大肆宣扬人工智能的美好前景，但私底下，其首席人工智能官却描绘了一幅截然不同的图景。Connie Loizos《为何核能初创企业正在扩大其小型模块化反应器的规模》Tim De Chant《谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术》Anthony Ha",
+      "originalSummary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "rawFullText": "",
+      "tags": [
+        "大模型"
+      ],
+      "score": 88
+    },
+    {
+      "title": "谷歌又一次取消了其在发布会上大肆宣传的Pixel AI功能",
+      "originalTitle": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "date": "2026-12-30T11:00:48.000Z",
+      "summary": "这条新闻与产品发布相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：产品发布相关动态",
+      "fullContent": "去年在Pixel 10上首次亮相后，Google现在将弃用旨在帮助您拍出更好照片的“摄影指导”功能。 在发给Pixel用户的电子邮件中，Google表示，2027年1月31日，Camera Coach将从Pixel 10和Pixel 11设备的相机应用中自动移除。 这是继去年9月移除Daily Hub之后，被取消的第二个基于人工智能的Pixel 10发布功能。Daily Hub会推荐在线内容，并汇总有关每日天气和日历活动的信息。 虽然谷歌撤回了Daily Hub以“提升其性能”，但其电子邮件中并未提及为何Cam……在The Verge上阅读完整报道。",
+      "originalSummary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, [&#8230;]",
+      "rawFullText": "After making its debut on the Pixel 10 last year , Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, 2027. It's the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year , which recommended online content and compiled information around daily weather and your calendar events. While Google withdrew Daily Hub to \"enhance its performance,\" it makes no mention in its email as to why Cam … Read the full story at The Verge.",
+      "tags": [
+        "产品发布"
+      ],
+      "score": 81
+    },
+    {
+      "title": "人工智能全面入侵的一年",
+      "originalTitle": "The year AI hacked it all",
+      "source": "The Verge AI",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "date": "2026-12-30T12:00:00.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：AI 热点相关动态",
+      "fullContent": "2026年是“纤维增肌”大行其道、罗伯特·帕丁森无处不在以及尼克斯队历史性夺冠的一年。 毫无疑问，这一年也是人工智能安全灾难频发的一年——以及人们试图阻止这些灾难的一年。 从4月开始，人工智能网络安全问题接踵而至，几乎每个月都会有新的头条新闻或披露，甚至可能是每周或每隔几天就会有新的消息。 Anthropic精心推出了一款模型，该模型发现了“所有主流操作系统和网页浏览器”中的漏洞，但却落入了未经授权的用户手中，然后在几个月后又因国家安全问题而被短暂下线。 紧接着……在The Verge上阅读完整报道。",
+      "originalSummary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week [&#8230;]",
+      "rawFullText": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into the hands of unauthorized users, then - a couple of months later - get briefly pulled offline due to national security concerns. Immediately after, … Read the full story at The Verge.",
       "tags": [
         "AI 热点"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "Anthropic移除了Claude在后台静默扫描您设备的 कोलो功能",
@@ -47,7 +110,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "自2023年以来，英伟达对初创企业下注最大的一笔，从人工智能实验室到机器人",
@@ -63,7 +126,7 @@
         "机器人",
         "算力芯片"
       ],
-      "score": 92
+      "score": 91
     },
     {
       "title": "Claude 的办公套件是朝着工作场所“懒惰化”迈出的合乎逻辑的一步",
@@ -78,7 +141,7 @@
       "tags": [
         "大模型"
       ],
-      "score": 88
+      "score": 87
     },
     {
       "title": "小鹏汽车首席执行官表示，人形机器人可能会比其汽车更具盈利性",
@@ -93,7 +156,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 84
+      "score": 83
     },
     {
       "title": "美国国会对大型科技公司宏大计划的指南",
@@ -108,7 +171,7 @@
       "tags": [
         "监管"
       ],
-      "score": 82
+      "score": 81
     },
     {
       "title": "当 OpenAI 发布其路线图时：2027 年人工智能创始人的 5 大经验教训",
@@ -123,23 +186,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 98
-    },
-    {
-      "title": "人工智能颠覆我们对文字世界信心的一年",
-      "originalTitle": "The year AI broke our faith in the written world",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "date": "2026-12-28T12:30:00.000Z",
-      "summary": "这条新闻与论文、模型相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：论文、模型相关动态",
-      "fullContent": "人工智能写作无处不在：在同人小说网站和各大报纸的评论版上，在你从未听说过的小型文学期刊上，以及在你听说过的杂志上。 出版商正在召回那些作者被确凿指控使用人工智能的书籍；文学奖项正在颁发给那些可能由大型语言模型生成或在大型语言模型的协助下创作的故事。 这一切的核心是Pangram，这是一家成立于2023年的AI检测初创公司，其使命是“在生成式AI内容日益增多的情况下重建信任”。这确实是一项崇高的使命。 但Pangram并没有重建信任，反而正成为一个象征，代表着在无可救药的分裂中出现的裂痕……在The Verge上阅读完整报道。",
-      "originalSummary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. [&#8230;]",
-      "rawFullText": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers , in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. At the center of it all is Pangram, an AI-detection startup founded in 2023, whose mission is to \"rebuild trust amid the increase in generative AI content.\" A noble mission indeed. But rather than rebuilding trust, Pangram is becoming an avatar for the fissures in the hopelessly fractured … Read the full story at The Verge.",
-      "tags": [
-        "论文",
-        "模型"
-      ],
-      "score": 85
+      "score": 97
     },
     {
       "title": "猜词游戏能否让人工智能保持在可控范围内？",
@@ -154,7 +201,7 @@
       "tags": [
         "模型"
       ],
-      "score": 81
+      "score": 80
     },
     {
       "title": "特朗普拒绝签署更严厉的人工智能出口管制法案，但将让其成为法律",
@@ -169,22 +216,22 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 81
+      "score": 80
     },
     {
-      "title": "人工智能竞赛将走向何方？",
-      "originalTitle": "The AI race to where?",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "date": "2026-12-28T12:00:00.000Z",
-      "summary": "这条新闻与安全相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：安全相关动态",
-      "fullContent": "无论我们试图通过人工智能实现什么目标，感觉我们的进展都不够快。 我们听到了很多关于这场浩大的AI竞赛的说法——这是一个妙不可言的万能借口，可以用来解释各种行为，从在计算上投入巨额资金和释放大量垃圾数据，到放松安全标准和加速开发一项就连其创造者都认为有不容忽视的几率会毁灭人类的技术。 人工智能公司、投资者和政界人士都希望您明白：这件事刻不容缓。 但究竟要争先恐后地做什么呢？ 一个被用来解释人工智能领域众多现象的概念，其本身却如此……在The Verge上阅读全文。",
-      "originalSummary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development [&#8230;]",
-      "rawFullText": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development of a technology that even its own creators believe has a non-negligible chance of wiping out humanity. AI companies, investors, and politicians all need you to understand: This is urgent. But a race to what , exactly? It's almost comical that a concept invoked to explain so much of what happens in AI is itself so po … Read the full story at The Verge.",
+      "title": "2027年，人工智能可能给员工带来的“礼物”是更多需要修补的安全漏洞",
+      "originalTitle": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch AI",
+      "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-28T22:30:28.000Z",
+      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
+      "fullContent": "人工智能尚未带来就业灾难，但它正在挤压初级程序员的生存空间，同时创造了建筑工作岗位，并可能增加对网络威胁防御人才的需求。",
+      "originalSummary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "rawFullText": "",
       "tags": [
-        "安全"
+        "AI 热点"
       ],
-      "score": 81
+      "score": 74
     },
     {
       "title": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
@@ -201,7 +248,7 @@
         "安全",
         "模型"
       ],
-      "score": 99
+      "score": 98
     },
     {
       "title": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击“不可避免”",
@@ -216,7 +263,7 @@
       "tags": [
         "算力芯片"
       ],
-      "score": 81
+      "score": 80
     },
     {
       "title": "亚太地区在高度网络警惕中结束2026年",
@@ -231,37 +278,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 74
-    },
-    {
-      "title": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
-      "originalTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "source": "TechCrunch AI",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "date": "2026-12-26T21:30:32.000Z",
-      "summary": "这条新闻与AI 热点相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：TechCrunch AI：AI 热点相关动态",
-      "fullContent": "据报道，早在今年秋天63亿美元的黑客攻击事件导致币安暂停提款数日之前，朝鲜黑客就已经攻破了该加密货币交易所至少五名员工的电脑。",
-      "originalSummary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "rawFullText": "",
-      "tags": [
-        "AI 热点"
-      ],
       "score": 73
-    },
-    {
-      "title": "黄仁勋与创始人神话的阴暗面",
-      "originalTitle": "Jensen Huang and the dark side of the founder myth",
-      "source": "The Verge AI",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "date": "2026-12-25T12:00:00.000Z",
-      "summary": "这条新闻与算力芯片相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：The Verge AI：算力芯片相关动态",
-      "fullContent": "让黄仁勋重新掌管英伟达显然是个糟糕的主意，以至于我感到很诧异，居然有人会支持这个主意，更令我惊讶的是董事会居然真的这么做了。 但黄仁勋本人就希望如此——他发表的关于愿意回归的帖子表明了他对辞职的后悔，而在他回归的第一天，员工们就以英雄般的待遇迎接了他。 然后，几天后，我们都看到黄仁勋在国会作证时把自己越陷越深。 此时此刻，我认为我们面对的是一个深陷妄想、完全脱离现实的人。 也就是说，我们面对的是一位创始人。 Nvidia成立于1993年，实际上……在The Verge上阅读完整报道。",
-      "originalSummary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
-      "rawFullText": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man sunk so deep in delusion that he has fully detached from reality. Which is to say, we are dealing with a founder. Nvidia, founded in 1993, actually … Read the full story at The Verge.",
-      "tags": [
-        "算力芯片"
-      ],
-      "score": 79
     },
     {
       "title": "人工智能正在给人们带来极端的未来冲击",
@@ -277,7 +294,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 94
+      "score": 93
     },
     {
       "title": "献给另一台机器的十四行诗",
@@ -309,7 +326,7 @@
         "智能体",
         "视频生成"
       ],
-      "score": 86
+      "score": 85
     },
     {
       "title": "生机勃勃的世界",
@@ -324,7 +341,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 76
+      "score": 75
     },
     {
       "title": "查看我们对边境死亡事件调查背后的数据",
@@ -339,7 +356,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
@@ -355,7 +372,7 @@
         "大模型",
         "推理"
       ],
-      "score": 98
+      "score": 97
     },
     {
       "title": "关于OpenAI对安全案例处理方法的最新消息",
@@ -371,7 +388,7 @@
         "公司动态",
         "安全"
       ],
-      "score": 95
+      "score": 94
     },
     {
       "title": "在加拿大开设 OpenAI 办事处",
@@ -386,7 +403,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 87
+      "score": 86
     },
     {
       "title": "人工智能在科学领域：5个存在性问题的答案",
@@ -401,23 +418,7 @@
       "tags": [
         "机器人"
       ],
-      "score": 76
-    },
-    {
-      "title": "新一代游戏开发",
-      "originalTitle": "The next generation of game development",
-      "source": "OpenAI",
-      "link": "https://openai.com/index/next-generation-game-development",
-      "date": "2026-12-21T05:44:00.000Z",
-      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
-      "fullContent": "这条消息来自 OpenAI，主题是“新一代游戏开发”。它主要涉及大模型、公司动态方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
-      "originalSummary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "rawFullText": "",
-      "tags": [
-        "大模型",
-        "公司动态"
-      ],
-      "score": 99
+      "score": 75
     },
     {
       "title": "隆重推出 Daybreak 中的 GPT‑6.2 网络和关键网络模型",
@@ -437,6 +438,22 @@
       "score": 99
     },
     {
+      "title": "新一代游戏开发",
+      "originalTitle": "The next generation of game development",
+      "source": "OpenAI",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "date": "2026-12-21T05:44:00.000Z",
+      "summary": "这条新闻与大模型、公司动态相关，值得关注其对产品路线、开发者生态或产业竞争格局的影响。原题：OpenAI：大模型、公司动态相关动态",
+      "fullContent": "这条消息来自 OpenAI，主题是“新一代游戏开发”。它主要涉及大模型、公司动态方向，热度评分为 99。从内容上看，这类新闻通常反映了 AI 模型能力、产品应用、研究进展或产业竞争的新变化，适合作为当天重点动态快速了解。",
+      "originalSummary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "rawFullText": "",
+      "tags": [
+        "大模型",
+        "公司动态"
+      ],
+      "score": 98
+    },
+    {
       "title": "为什么生物学家预感到人工智能将迎来转折点",
       "originalTitle": "Why biologists sense an AI reckoning ahead",
       "source": "MIT Technology Review",
@@ -451,7 +468,7 @@
         "公司动态",
         "产品发布"
       ],
-      "score": 97
+      "score": 96
     },
     {
       "title": "GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展",
@@ -467,7 +484,7 @@
         "大模型",
         "模型"
       ],
-      "score": 94
+      "score": 93
     },
     {
       "title": "隆重推出OpenAI Voyager",
@@ -482,7 +499,7 @@
       "tags": [
         "公司动态"
       ],
-      "score": 87
+      "score": 86
     },
     {
       "title": "我们是如何在ChatGPT中构建智能UI的",
@@ -498,7 +515,7 @@
         "大模型",
         "公司动态"
       ],
-      "score": 96
+      "score": 95
     },
     {
       "title": "保持了解最新情况：衡量对代理人介导的人工智能研究的人为监督",
@@ -514,7 +531,7 @@
         "公司动态",
         "智能体"
       ],
-      "score": 93
+      "score": 92
     },
     {
       "title": "最出色的 Qwen4 适配器：一个 LoRA 适配器即可实现各个推理级别的⾼效智能体编码",
@@ -530,7 +547,7 @@
         "智能体",
         "推理"
       ],
-      "score": 84
+      "score": 83
     },
     {
       "title": "Granite Switch 4.1.2：使用Granite Switch增强前沿模型",
@@ -545,7 +562,7 @@
       "tags": [
         "模型"
       ],
-      "score": 71
+      "score": 70
     },
     {
       "title": "这10张图表展示了2026年人工智能领域的变化",
@@ -560,7 +577,7 @@
       "tags": [
         "产品发布"
       ],
-      "score": 69
+      "score": 68
     },
     {
       "title": "为 Molmo 3 的 vLLM 添加分割和无文本指向",
@@ -575,7 +592,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 65
+      "score": 64
     },
     {
       "title": "绘制人工智能评估生态系统：专业知识、可及性和开放性",
@@ -590,7 +607,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 64
+      "score": 63
     },
     {
       "title": "SmolSwarm：通过自我蒸馏学习协作",
@@ -605,7 +622,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 64
+      "score": 63
     },
     {
       "title": "在人工智能时代将数据安全转化为优势",
@@ -620,7 +637,7 @@
       "tags": [
         "模型"
       ],
-      "score": 68
+      "score": 67
     },
     {
       "title": "拥抱脸便签系列",
@@ -635,7 +652,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 64
+      "score": 63
     },
     {
       "title": "分词器 v1.0.0：更快。更准确。无处不在。",
@@ -665,7 +682,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 62
+      "score": 61
     },
     {
       "title": "为人工智能实现企业基础设施现代化",
@@ -680,7 +697,7 @@
       "tags": [
         "AI 热点"
       ],
-      "score": 62
+      "score": 61
     },
     {
       "title": "人工智能教会了机器人思考。现在，它们需要学会移动。",
